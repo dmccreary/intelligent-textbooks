@@ -1,7 +1,9 @@
 ---
 title: Building Intelligent Textbooks
 description: A step-by-step guide to building intelligent textbooks using LLMs, graphs and agents.
-image: /img/cover-social-media-preview.png
+image: img/cover.png
+social:
+  cards: false
 hide:
   - toc
 ---

@@ -417,7 +417,7 @@ Planned features for the metadata system:
 
 ## See Also
 
-- [Intelligent Textbook Workflows](../workflow/index.md)
-- [Claude Code Skills Documentation](../skills/index.md)
+- [Intelligent Textbook Workflows](../../workflow/index.md)
+- [Claude Code Skills Documentation](../../skills/index.md)
 - [Dublin Core Metadata Guide](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
 - [ISO 11179 Metadata Standard](https://www.iso.org/standard/50340.html)

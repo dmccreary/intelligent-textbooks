@@ -1,7 +1,7 @@
 ---
 title: Book Concept Count Histogram
 description: Histogram showing the distribution of concept counts across 55 intelligent textbooks, binned into 15 ranges.
-image: /sims/concept-count-histogram/concept-count-histogram.png
+image: sims/concept-count-histogram/concept-count-histogram.png
 og:image: /sims/concept-count-histogram/concept-count-histogram.png
 twitter:image: /sims/concept-count-histogram/concept-count-histogram.png
 social:

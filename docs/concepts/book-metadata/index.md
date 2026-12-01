@@ -58,9 +58,9 @@ This interactive demo simulates the complete workflow.
 |------|---------|
 | [book-metadata-quickstart.md](book-metadata-quickstart.md) | 5-minute quick start guide |
 | [book-metadata-guide.md](book-metadata-guide.md) | Complete reference documentation |
-| [skill-dependency-diagram.md](skill-dependency-diagram.md) | Visual dependency graph |
-| [skills/metadata-integration-example.md](skills/metadata-integration-example.md) | Code integration examples |
-| [BOOK_METADATA_SUMMARY.md](../BOOK_METADATA_SUMMARY.md) | Executive summary |
+| [skill-dependency-diagram.md](../skill-dependency-diagram.md) | Visual dependency graph |
+| [skills/metadata-integration-example.md](../../skills/metadata-integration-example.md) | Code integration examples |
+| [BOOK_METADATA_SUMMARY.md](book-metadata-summary.md) | Executive summary |
 
 ## Features
 
@@ -216,7 +216,7 @@ metadata.update_skill_status(
 )
 ```
 
-See [integration examples](skills/metadata-integration-example.md) for complete implementation.
+See [integration examples](../../skills/metadata-integration-example.md) for complete implementation.
 
 ## Skill Dependencies
 
@@ -233,7 +233,7 @@ learning_graph_generator ──┬──▶ glossary_generator
            │               └──▶ microsim_p5        └──▶ faq_generator
 ```
 
-See [dependency diagram](skill-dependency-diagram.md) for complete graph.
+See [dependency diagram](../skill-dependency-diagram.md) for complete graph.
 
 ### Quality Requirements
 
@@ -458,19 +458,19 @@ ls book-metadata.yml
 
 - [Quick Start Guide](book-metadata-quickstart.md) - Get started in 5 minutes
 - [Complete Guide](book-metadata-guide.md) - Full documentation
-- [Dependency Diagram](skill-dependency-diagram.md) - Visual workflow
-- [Integration Examples](skills/metadata-integration-example.md) - Code samples
-- [Summary](../BOOK_METADATA_SUMMARY.md) - Executive overview
+- [Dependency Diagram](../skill-dependency-diagram.md) - Visual workflow
+- [Integration Examples](../../skills/metadata-integration-example.md) - Code samples
+- [Summary](book-metadata-summary.md) - Executive overview
 
 ## Support
 
 Questions or issues?
 1. Check the [troubleshooting](#troubleshooting) section
 2. Review the [complete guide](book-metadata-guide.md)
-3. See [integration examples](skills/metadata-integration-example.md)
-4. Run the [demo](../src/workflow_demo.py) for interactive help
+3. See [integration examples](../../skills/metadata-integration-example.md)
+4. Run the [demo](https://github.com/dmccreary/intelligent-textbooks/blob/main/src/workflow_demo.py) for interactive help
 
 ## License
 
 This metadata system is part of the Intelligent Textbooks project.
-See [LICENSE](../license.md) for details.
+See [LICENSE](../../license.md) for details.

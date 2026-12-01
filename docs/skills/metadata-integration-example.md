@@ -496,6 +496,6 @@ This integration ensures skills run in the correct order and with sufficient pre
 
 ## See Also
 
-- [Book Metadata Guide](../book-metadata-guide.md) - Complete documentation
-- [Python Helper API](../../src/book_metadata_helper.py) - Source code
-- [Workflow Documentation](../../workflow/index.md) - Process overview
+- [Book Metadata Guide](../concepts/book-metadata/book-metadata-guide.md) - Complete documentation
+- [Python Helper API](https://github.com/dmccreary/intelligent-textbooks/blob/main/src/book_metadata_helper.py) - Source code
+- [Workflow Documentation](../workflow/index.md) - Process overview

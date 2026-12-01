@@ -2,6 +2,8 @@
 title: Social Media Preview Test
 description: A test to see if a local image will be used to generate a social media card.
 image: formatting-tests/social-preview-test.png
+social:
+  cards: false
 ---
 # Social Media Test With Local Override
 

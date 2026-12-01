@@ -10,7 +10,7 @@ textbook using [mkdocs](../glossary.md#mkdocs) and [MicroSims](../glossary.md#mi
 
 A classification system for intelligent textbooks inspired by SAE's autonomous vehicle levels.
 Provides a common vocabulary for educators, publishers, and policymakers to evaluate and discuss AI-enhanced learning materials.
-You can read our full academic paper on this topic [here](.https://github.com/dmccreary/intelligent-textbooks/blob/main/papers/five-levels/main.pdf).
+You can read our full academic paper on this topic [here](https://github.com/dmccreary/intelligent-textbooks/blob/main/papers/five-levels/main.pdf).
 
 ## [Learning Graphs](learning-graph.md)
 

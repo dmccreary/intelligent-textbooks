@@ -1,8 +1,10 @@
 ---
 title: From Sage to Guide
 description: Examining the shifting role of the teacher in the age of intelligent textbooks.
-image: /concepts/sage-to-guide-v2.jpg
-og:image: /concepts/sage-to-guide-v2.jpg
+image: concepts/sage-to-guide-v2.jpg
+og:image: concepts/sage-to-guide-v2.jpg
+social:
+  cards: false
 ---
 # From Sage to Guide
 ![Guide though the forest of knowledge](sage-to-guide-v2.jpg)

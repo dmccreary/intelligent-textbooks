@@ -110,10 +110,13 @@ mkdocs build
 # Run local development server
 mkdocs serve
 # Visit http://localhost:8000
-
-# Deploy to GitHub Pages
-mkdocs gh-deploy
 ```
+
+This site also builds with **Zensical**, the Rust-based successor to MkDocs
+from the Material team (`zensical build` / `zensical serve`, same
+`mkdocs.yml`). Deploys happen automatically via GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `main` — there is no manual
+`mkdocs gh-deploy` step anymore.
 
 ## 📚 Content Areas
 

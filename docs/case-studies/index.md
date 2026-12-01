@@ -1,8 +1,10 @@
 ---
 title: "Case Studies"
 description: Case studies about intelligent textbooks created by myself and others.
-image: /case-studies/img/case-studies.jpg
-og:image: /case-studies/img/case-studies.jpg
+image: case-studies/img/case-studies.jpg
+og:image: case-studies/img/case-studies.jpg
+social:
+    cards: false
 hide:
     - toc
 ---

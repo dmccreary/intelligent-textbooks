@@ -56,6 +56,7 @@ nav:
     - Quality Metrics: concepts/quality-metrics.md
     - Iframe Guidelines: concepts/iframe-guidelines.md
     - Scroll Hijacking: concepts/scroll-hijacking.md
+    - Skill Dependency Diagram: concepts/skill-dependency-diagram.md
     - Book Metadata:
       - Book Metadata Intro: concepts/book-metadata/index.md
       - Book Metadata Guide: concepts/book-metadata/book-metadata-guide.md
@@ -94,6 +95,7 @@ nav:
     - Cognitive Load Visualizer MicroSims: sims/cognitive-load/index.md
     - Educational Technology Standards Ecosystem: sims/standards-ecosystem/index.md
     - Flashcards: sims/flashcards/index.md
+    - Spaced Repetition Algorithms Tutorial: sims/flashcards/spaced-repitition.md
     - Graph Viewer: sims/graph-viewer/index.md
     - High School Courses Dependency Graph: sims/high-school-courses/index.md
     - History of Intelligent Textbooks & Interactive Learning Timeline: sims/intelligent-textbook-timeline/index.md
@@ -129,8 +131,12 @@ nav:
   
   - Slides:
     - List of Slides: slides/index.md
-    - Overview of Intelligent Textbooks: slides/overview.md
-  
+    - Overview of Intelligent Textbooks: slides/overview/index.md
+    - 100 Intelligent Textbooks: slides/100th-textbook/index.md
+    - Intelligent Textbooks in 35 Minutes: slides/ibooks-in-35-minutes/index.md
+    - Tracking AI: slides/tracking-ai/index.md
+    - Trends in AI: slides/trends-in-ai/index.md
+
   - Learning Graph:
     - Introduction: learning-graph/index.md
     - Axiom Mascot Test: learning-graph/axiom-mascot-test.md
@@ -164,6 +170,7 @@ nav:
     - Discord Admin: prompts/discord-admin.md
     - Terms to EKG: prompts/terms-to-ekg/index.md
     - Suggest Skills: prompts/suggest-skills.md
+    - Course Description Analyzer Skill Creator: prompts/course-description-analyser.md
     - Generate Glossary Skill: prompts/generate-glossary-skill.md
     - Generate FAQ Skill: prompts/generate-faq-skill.md
     - Generate Quiz Skill: prompts/generate-quiz-skill.md
@@ -181,6 +188,7 @@ nav:
     - Quiz Generator: skills/quiz-generator.md
     - Recommended Skill Summary: skills/recommended-skills-summary.md
     - Social Media Generator: skills/social-media-generator.md
+    - Metadata Integration Example: skills/metadata-integration-example.md
     - Template: skills/template.md
   
   - Formatting Tests:
@@ -211,6 +219,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   logo: img/logo.png
   favicon: img/favicon.ico
   palette:
@@ -244,9 +254,15 @@ plugins:
       auto_caption: false
       caption_position: bottom
 
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  learning-graph/chapter-metrics.md
+
 hooks:
-  - plugins/social_override.py
   - plugins/copy_slide_sources.py
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - admonition

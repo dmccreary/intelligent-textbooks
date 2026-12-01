@@ -1,7 +1,7 @@
 ---
 title: 5Rs of OER Workflow
 description: Interactive Mermaid.js MicroSim exploring David Wiley's 5Rs of Open Educational Resources, plus a proposed 6th R for AI-generated intelligent textbooks.
-image: /sims/five-rs-oer/five-rs-oer.png
+image: sims/five-rs-oer/five-rs-oer.png
 og:image: /sims/five-rs-oer/five-rs-oer.png
 twitter:image: /sims/five-rs-oer/five-rs-oer.png
 social:

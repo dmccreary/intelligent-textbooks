@@ -1,7 +1,7 @@
 ---
 title: "Cognitive Load Visualizer MicroSims"
 description: "Interactive infographic MicroSim of the factors that fill working memory"
-image: /sims/cognitive-load/cognitive-load.png
+image: sims/cognitive-load/cognitive-load.png
 og:image: /sims/cognitive-load/cognitive-load.png
 social:
    cards: false

@@ -1,6 +1,8 @@
 ---
 title: The 6th "R" of Intelligent Textbooks
 image: appendices/five-rs-with-title.png
+social:
+  cards: false
 ---
 
 # The 6th "R" of Intelligent Textbooks

@@ -1,7 +1,7 @@
 ---
 title: "Successive Approximation Model MicroSim"
 description: "Interactive infographic MicroSim of Successive Approximation Model (SAM) used in instructional design."
-image: "/sims/sam-process/sam-process.png"
+image: "sims/sam-process/sam-process.png"
 og:image: "/sims/sam-process/sam-process.png"
 social:
    cards: false

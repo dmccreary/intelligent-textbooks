@@ -36,14 +36,14 @@ generator skill and place it in /skills/quiz.  For the requirement use the file 
 
   The skill explicitly requires using the mkdocs-material question admonition format:
 
-  #### 1. Question text in a full sentence with a question mark?
+#### 1. Question text in a full sentence with a question mark?
 
-  <div class="upper-alpha" markdown>
-  1. Answer 1 text
-  2. Answer 2 text
-  3. Answer 3 text
-  4. Answer 4 text
-  </div>
+<div class="upper-alpha" markdown>
+1. Answer 1 text
+2. Answer 2 text
+3. Answer 3 text
+4. Answer 4 text
+</div>
 
   ??? question "Show Answer"
       The correct answer is **X**. Detailed explanation of answer here.

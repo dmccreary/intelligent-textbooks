@@ -21,10 +21,15 @@ mkdocs build
 # Run local development server
 mkdocs serve
 # Site will be available at http://localhost:8000
-
-# Deploy to GitHub Pages
-mkdocs gh-deploy
 ```
+
+This repo also builds with **Zensical** (`zensical build`/`zensical serve`),
+the Rust-based successor to MkDocs from the Material team. Use the separate
+`zensical` conda env for that (its `pymdown-extensions` requirement conflicts
+with `mkdocs-material`'s pin in the `mkdocs` env). Deploys happen
+automatically via GitHub Actions (`.github/workflows/docs.yml`) on every push
+to `main`, running `zensical build --clean` — there is no manual `mkdocs
+gh-deploy` step anymore.
 
 ### Image Processing Dependencies (macOS)
 For social card generation, install additional dependencies:
@@ -45,7 +50,7 @@ export DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib
 - `*.js` - p5.js simulation code
 - Template structure in `docs/sims/templates/`
 
-**Custom Social Override Plugin**: Python plugin (`plugins/social_override.py`) that allows pages to specify custom Open Graph images via metadata instead of auto-generated social cards.
+**Social Preview Override**: `overrides/main.html` (a Jinja theme override, wired via `theme.custom_dir`) emits custom `og:image`/`twitter:image` tags from a page's `image:` frontmatter instead of the `social` plugin's auto-generated card. Works on both MkDocs and Zensical, unlike the old `plugins/social_override.py` hook it replaced (hooks do not run under Zensical). Pages that set `image:` also need `social: {cards: false}` frontmatter so the `social` plugin doesn't also emit its own `og:image` tag.
 
 **Learning Graphs**: Concept dependency visualizations stored as CSV/JSON data in `docs/sims/learning-graph/` with interactive graph viewer.
 

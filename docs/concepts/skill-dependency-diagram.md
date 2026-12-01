@@ -266,7 +266,7 @@ python src/book_metadata_helper.py status
 
 ## See Also
 
-- [Book Metadata Quick Start](book-metadata-quickstart.md)
-- [Book Metadata Guide](book-metadata-guide.md)
-- [Skill Integration Examples](skills/metadata-integration-example.md)
+- [Book Metadata Quick Start](book-metadata/book-metadata-quickstart.md)
+- [Book Metadata Guide](book-metadata/book-metadata-guide.md)
+- [Skill Integration Examples](../skills/metadata-integration-example.md)
 - [Workflow Documentation](../workflow/index.md)

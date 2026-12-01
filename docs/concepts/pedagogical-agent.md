@@ -1,8 +1,10 @@
 ---
 title: Pedagogical Agents
 description: A pedagogical agent is a visual mascot character embedded in a textbook or learning environment that guides students through activities, provides encouragement, and makes abstract content feel more approachable.
-image: /concepts/pedagogical-agents-infographic.jpg
-og:image: /concepts/pedagogical-agents-infographic.jpg
+image: concepts/pedagogical-agents-infographic.jpg
+og:image: concepts/pedagogical-agents-infographic.jpg
+social:
+  cards: false
 ---
 # Pedagogical Agents
 

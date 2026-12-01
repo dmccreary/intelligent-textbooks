@@ -1,7 +1,7 @@
 ---
 title: Intelligent Textbook Page Views
 description: Interactive Chart.js MicroSim for intelligent textbook page views.
-image: /sims/site-analytics/site-analytics.png
+image: sims/site-analytics/site-analytics.png
 og:image: /sims/site-analytics/site-analytics.png
 twitter:image: /sims/site-analytics/site-analytics.png
 social:

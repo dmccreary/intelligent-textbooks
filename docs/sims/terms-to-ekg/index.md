@@ -1,7 +1,7 @@
 ---
 title: "Terms to Enterprise Knowledge Graph"
 description: "Interactive infographic MicroSim of the ten steps to move from a simple list of business terms to an agentic EKG"
-image: "/sims/terms-to-ekg/terms-to-ekg.png"
+image: "sims/terms-to-ekg/terms-to-ekg.png"
 og:image: "/sims/terms-to-ekg/terms-to-ekg.png"
 social:
    cards: false

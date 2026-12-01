@@ -19,8 +19,8 @@ must understand all the concepts that they point to.
 
 ## Learning Graph Data
 
-- [Intelligent Textbooks CSV](intelligent-textbooks.csv) — The concept dependency list in CSV format with columns for ConceptID, ConceptName, Dependencies, and TaxonomyID. This is the source of truth for the graph data and is easy to edit in a spreadsheet.
-- [Intelligent Textbooks JSON](intelligent-textbooks.json) — The same concept dependency graph in the vis-network JavaScript library format, using `nodes`, `edges`, and `metadata` elements. This file is consumed by the interactive learning graph viewer.
+- [Intelligent Textbooks CSV](../sims/learning-graph/intelligent-textbooks.csv) — The concept dependency list in CSV format with columns for ConceptID, ConceptName, Dependencies, and TaxonomyID. This is the source of truth for the graph data and is easy to edit in a spreadsheet.
+- [Intelligent Textbooks JSON](../sims/learning-graph/intelligent-textbooks.json) — The same concept dependency graph in the vis-network JavaScript library format, using `nodes`, `edges`, and `metadata` elements. This file is consumed by the interactive learning graph viewer.
 
 ## Axiom the Owl Mascot
 

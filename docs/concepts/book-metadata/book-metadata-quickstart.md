@@ -284,9 +284,9 @@ metadata.update_skill_status('my_skill', 'not_started', quality_score=None)
 ## Next Steps
 
 - Read the [complete guide](book-metadata-guide.md)
-- See [integration examples](skills/metadata-integration-example.md)
-- Review [skill documentation](skills/index.md)
-- Check [workflow overview](../workflow/index.md)
+- See [integration examples](../../skills/metadata-integration-example.md)
+- Review [skill documentation](../../skills/index.md)
+- Check [workflow overview](../../workflow/index.md)
 
 ## Quick Reference
 

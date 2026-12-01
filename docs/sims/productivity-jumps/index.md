@@ -1,7 +1,7 @@
 ---
 title: Productivity Jumps Stair-Step Infographic
 description: An interactive stair-step infographic showing how each new AI tool cuts the person-hours needed to build an intelligent textbook — from 3,000 hours by hand down to 10 hours with Claude Code Skills.
-image: /sims/productivity-jumps/productivity-jumps.png
+image: sims/productivity-jumps/productivity-jumps.png
 og:image: /sims/productivity-jumps/productivity-jumps.png
 twitter:image: /sims/productivity-jumps/productivity-jumps.png
 social:

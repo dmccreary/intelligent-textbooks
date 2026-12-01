@@ -1,7 +1,7 @@
 ---
 title: "Kemp Instructional Design Model MicroSim"
 description: "Interactive infographic MicroSim of the Kemp Design Model, developed by Jerrold Kemp in 1977, offers a flexible, holistic approach to instructional design.  The diagram is a circle of tasks."
-image: "/sims/kemp-model/kemp-model.png"
+image: "sims/kemp-model/kemp-model.png"
 og:image: "/sims/kemp-model/kemp-model.png"
 social:
    cards: false

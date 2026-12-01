@@ -1,7 +1,7 @@
 ---
 title: History of Intelligent Textbooks & Interactive Learning Timeline
 description: An interactive vis-timeline tracing the key ideas behind intelligent textbooks, MicroSims, and interactive digital learning — from Piaget's constructivism and knowledge spaces through generative AI, Claude Code, and the 100th open intelligent textbook. Filter by Theory of Learning, Learning Graphs, Generative AI, and Science Fiction.
-image: /sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
+image: sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
 og:image: /sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
 twitter:image: /sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
 social:
