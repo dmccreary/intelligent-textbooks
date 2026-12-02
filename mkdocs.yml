@@ -260,8 +260,16 @@ exclude_docs: |
   **/*cover-prompt*.md
   learning-graph/chapter-metrics.md
 
+# `plugins/copy_slide_sources.py` (an on_post_build hook that copied raw
+# docs/slides/**/*.md into the build for the client-side slide viewer to
+# fetch) has been removed: Zensical never runs `hooks:`, so each deck's
+# raw markdown was silently missing in production. Fixed by committing a
+# `slides.txt` mirror of each deck's `index.md` alongside it -- both
+# builders already copy any non-.md file under docs/ verbatim, no hook
+# needed. If a deck's slide content changes, re-copy its index.md over
+# its slides.txt (same directory, same content, just a non-page
+# extension) before publishing.
 hooks:
-  - plugins/copy_slide_sources.py
   - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:

@@ -9,32 +9,36 @@ the build via `exclude_docs: **/TODO.md`, so this is a working note for the
 author, not a site page. Nothing below was fabricated to "fix" a warning —
 these are genuine pre-existing gaps, documented rather than guessed at.
 
-## Live regression under Zensical: `plugins/copy_slide_sources.py`
+## Live regression under Zensical: `plugins/copy_slide_sources.py` — fixed 2026-12-02
 
 `hooks:` does not run at all under Zensical. Of this repo's two hooks, only
 `plugins/social_override.py` was a social-preview override (replaced by
 `overrides/main.html`, which works on both builders, and removed).
 
-`plugins/copy_slide_sources.py` is a **different kind of hook** — it copies
-every `docs/slides/**/*.md` file verbatim into `site/slides/**/*.md` after
-the build, so `docs/slides/slide-viewer.html` can `fetch()` the raw,
-unrendered markdown client-side (parsed into slides with marked.js in the
-browser). There is no Zensical equivalent for this. Left in `hooks:` for
-MkDocs builds (where it still works), but **once this site cuts over to
-`zensical build` in CI, every slide deck that uses `slide-viewer.html?input=...`
-(the "SLIDES:" links on `docs/slides/index.md`, and the ones embedded in
-`100th-textbook`, `ibooks-in-35-minutes`, `tracking-ai`, and `trends-in-ai`)
-will 404 when it tries to fetch its own source markdown.** The single-page
-`index.md` views of the same decks are unaffected — only the interactive
-`slide-viewer.html` paths are broken.
+`plugins/copy_slide_sources.py` was a **different kind of hook** — it
+copied every `docs/slides/**/*.md` file verbatim into `site/slides/**/*.md`
+after the build, so `docs/slides/slide-viewer.html` could `fetch()` the
+raw, unrendered markdown client-side (parsed into slides with marked.js
+in the browser). There was no Zensical equivalent, so every deck that uses
+`slide-viewer.html?input=...` (`100th-textbook`, `ibooks-in-35-minutes`,
+`overview`, `tracking-ai`, `trends-in-ai`) 404'd when it tried to fetch
+its own source markdown in production. The single-page `index.md` views
+of the same decks were unaffected — only the interactive
+`slide-viewer.html` paths were broken.
 
-This needs a hook-free reimplementation before relying on `zensical build`
-in production for this repo — e.g. committing a pre-rendered copy of each
-deck's markdown as a static asset next to its `index.md`, or having
-`slide-viewer.html` fetch rendered HTML instead of raw markdown. Not
-attempted here; left as the author's own call, per the same precedent as
-`ai-for-ee-research`'s slide-source hook and `book-dashboard`'s
-`sync_books_manifest.py` hook in the wider fleet rollout.
+**Fix:** each deck's own `index.md` doubles as both its rendered page and
+the slide viewer's raw-fetch source (unlike `ai-for-ee-research`, which
+had a dedicated, separate `slides.md`), so a plain rename wasn't an
+option — renaming `index.md` would have broken the normal page too.
+Instead, committed a `slides.txt` mirror of each deck's `index.md`
+(identical content, just a non-`.md` extension) and pointed all 5
+`?input=` links at the mirror instead. Both builders already copy any
+non-`.md` file under `docs/` verbatim — no hook needed. The viewer's own
+`parseFrontmatter()` already strips the leading YAML block, same as
+before. **If a deck's slide content changes, re-copy its `index.md` over
+its `slides.txt` before publishing** — the two are not auto-synced
+without the old hook; this is the one real tradeoff of the fix.
+Verified locally (both builders) and live in production.
 
 ## Genuine pre-existing content gaps (not fabricated)
 

@@ -2,7 +2,7 @@
 
 ## Intelligent Textbooks in 35 Minutes
 
-[SLIDES: Intelligent Textbooks in 35 Minutes](slide-viewer.html?input=ibooks-in-35-minutes/index.md)
+[SLIDES: Intelligent Textbooks in 35 Minutes](slide-viewer.html?input=ibooks-in-35-minutes/slides.txt)
 
 [TEXT: Intelligent Textbooks in 35 Minutes](./ibooks-in-35-minutes/)
 
@@ -10,21 +10,21 @@
 
 ## 100 Intelligent Textbooks
 
-[100 Intelligent Textbooks Slides](slide-viewer.html?input=100th-textbook/index.md)
+[100 Intelligent Textbooks Slides](slide-viewer.html?input=100th-textbook/slides.txt)
 
 [100 Intelligent Textbooks Single page](./100th-textbook/index.md)
 
 ## Intelligent Textbooks
 
-[Overview in 17 Minute TED Format](slide-viewer.html?input=overview/index.md)
+[Overview in 17 Minute TED Format](slide-viewer.html?input=overview/slides.txt)
 
 [Single Page of Overview](./overview/index.md)
 
 ## Tracking AI in 30 Minutes
 
-[Trends in Artificial Intelligence](slide-viewer.html?input=trends-in-ai/index.md)
+[Trends in Artificial Intelligence](slide-viewer.html?input=trends-in-ai/slides.txt)
 
-[Run Tracking AI Presentation](slide-viewer.html?input=tracking-ai/index.md)
+[Run Tracking AI Presentation](slide-viewer.html?input=tracking-ai/slides.txt)
 
 [Attribute Test](./attribute-test.md)
 
