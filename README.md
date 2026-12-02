@@ -1,6 +1,7 @@
 # Building Intelligent Textbooks With AI
 
 [![Built with Material for MkDocs](https://img.shields.io/badge/Material_for_MkDocs-526CFE?style=for-the-badge&logo=MaterialForMkDocs&logoColor=white)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=GitHub%20Pages&logoColor=white)](https://dmccreary.github.io/intelligent-textbooks/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![p5.js](https://img.shields.io/badge/p5.js-ED225D?style=for-the-badge&logo=p5.js&logoColor=white)](https://p5js.org/)
@@ -31,6 +32,7 @@ Traditional textbooks are static. Intelligent textbooks adapt to learners, provi
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for documentation
 - **[Material Theme](https://squidfunk.github.io/mkdocs-material/)** - Modern, responsive theme with advanced features
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** - Interactive simulations and visualizations
 - **[Python](https://www.python.org/)** - Content processing and analytics scripts
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for public educational content
@@ -93,6 +95,7 @@ intelligent-textbooks/
    
    # Install dependencies
    pip install mkdocs "mkdocs-material[imaging]"
+   pip install zensical   # the new, Rust-based builder
    ```
 
 3. **For social card generation (macOS)**
