@@ -31,7 +31,7 @@ hide:
 - Worked for Steve Jobs at **NeXT Computer**
 - Co-founded the **NoSQL Now!** conferences; co-authored *Making Sense of NoSQL*
 - Distinguished Engineer at UnitedHealth Group / Optum — helped build one of the world's largest healthcare knowledge graphs
-- **Head of AI at TigerGraph** (Silicon Valley)
+- Former **Head of AI at TigerGraph** (Silicon Valley)
 - Today: using GenAI and agent skills to generate **interactive intelligent textbooks**
 
 *"The key to artificial intelligence is knowledge representation."*
