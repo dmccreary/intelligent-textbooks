@@ -1,4 +1,9 @@
 ---
+
+## Update 2026-12-04
+
+Fixed in `docs/slides/trends-in-ai/index.md`: `fifteen-agent-desktop.png`, `ollama.png` and `openclaw-logo-on-white.png` were copied from `tracking-ai-course`, and the graph link now points at `sims/learning-graph/graph-viewer.html`.
+
 title: Zensical Migration TODO
 ---
 

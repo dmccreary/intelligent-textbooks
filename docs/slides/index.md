@@ -1,5 +1,11 @@
 # Sample Presentations
 
+## The Next Evolution of OER (LibreTexts OER + AI Panel, 30 min)
+
+[SLIDES: The Next Evolution of OER](slide-viewer.html?input=oer-and-ai/slides.txt)
+
+[TEXT: The Next Evolution of OER](./oer-and-ai/)
+
 ## Intelligent Textbooks in 35 Minutes
 
 [SLIDES: Intelligent Textbooks in 35 Minutes](slide-viewer.html?input=ibooks-in-35-minutes/slides.txt)

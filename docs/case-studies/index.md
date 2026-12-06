@@ -10,7 +10,7 @@ hide:
 ---
 # Case Studies in Building Intelligent Textbooks
 
-This document provides 124 samples of some of the intelligent textbooks that have been created with our workflows.  This list is changing every day, so please check back
+This document provides 131 samples of some of the intelligent textbooks that have been created with our workflows.  This list is changing every day, so please check back
 frequently.
 
 <!-- This is inline CSS for the completion status icons at the end of each case study -->
@@ -195,6 +195,16 @@ document.addEventListener('click', function(e) {
     · <span class="completion completion-5" title="Complete (5/5)"></span>
     · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/ai-strategy-for-education)
 
+- **[AI-Native Schools: Mornings with AI, Afternoons with Each Other](https://dmccreary.github.io/ai-native-schools/)**
+
+    ![AI-Native Schools](./img/ai-native-schools.jpg)
+
+    An interactive intelligent textbook about how AI is enabling more pro-social behaviors in schools, with the theme "Mornings with AI, Afternoons with Each Other." It covers the METR task-horizon evidence, the five-level model of intelligent textbooks, school culture change, and real stories of AI-first schools that worked and failed.
+
+    532 Concepts · 23 Chapters · 81 MicroSims · 394K Words · 532 Glossary Terms · 105 FAQs
+    · <span class="completion completion-5" title="Complete (5/5)"></span>
+    · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/ai-native-schools)
+
 - **[Interactive Infographics with AI](https://dmccreary.github.io/infographics/)**
 
     ![AI Infographics](./img/infographics.jpg)
@@ -257,6 +267,16 @@ document.addEventListener('click', function(e) {
     380 Concepts · 23 Chapters · 123 MicroSims · 243K Words · 230 Glossary Terms · 72 FAQs · 230 Quiz Questions · 230 References
     · <span class="completion completion-5" title="Complete (5/5)"></span>
     · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/calculus)
+
+- **[Challenger Selling: Storytelling for Sales Success](https://dmccreary.github.io/challenger-selling/)**
+
+    ![Challenger Selling](./img/challenger-selling.jpg)
+
+    An interactive intelligent textbook on the Challenger sales methodology, focusing on storytelling to help decision makers remember key product benefits. The course covers AI-assisted story generation, interactive agents for sales simulation, and case studies for graph databases, AI frameworks, and intelligent textbook tools.
+
+    400 Concepts · 17 Chapters · 50 MicroSims · 153K Words · 398 Glossary Terms · 76 FAQs · 170 Quiz Questions
+    · <span class="completion completion-5" title="Complete (5/5)"></span>
+    · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/challenger-selling)
 
 - **[Chemistry](https://dmccreary.github.io/chemistry/)**
 
@@ -396,6 +416,16 @@ document.addEventListener('click', function(e) {
     · <span class="completion completion-4" title="Full chapter content with only 6 MicroSims (4/5)"></span>
     · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/control-systems)
 
+- **[Controlling a Robot Arm: Source, Build and Control](https://dmccreary.github.io/robot-arm/)**
+
+    ![Controlling a Robot Arm](./img/robot-arm.jpg)
+
+    An interactive intelligent textbook on sourcing parts, building, and programming low-cost robot arms in Python, using the open-source SO-ARM100 and the Seeed Studio reBot-DevArm as case studies, and connecting the arms to AI agents.
+
+    537 Concepts · 19 Chapters · 75 MicroSims · 413K Words · 537 Glossary Terms · 106 FAQs
+    · <span class="completion completion-5" title="Complete (5/5)"></span>
+    · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/robot-arm)
+
 - **[Conversational AI](https://dmccreary.github.io/conversational-ai)**
 
     ![Conversational AI](./img/conversational-ai.jpg)
@@ -445,6 +475,16 @@ document.addEventListener('click', function(e) {
     12 MicroSims · 9 Stories · 45K Words · 202 Glossary Terms
     · <span class="completion completion-2" title="Early Development (2/5)"></span>
     · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/deep-learning-course)
+
+- **[DGX Evaluation for Textbook Generation](https://dmccreary.github.io/dgx-eval/)**
+
+    ![DGX Evaluation for Textbook Generation](./img/dgx-eval.jpg)
+
+    An evaluation of NVIDIA DGX hardware for generating interactive intelligent textbooks on a local GPU without going to the cloud. It tests whether a single DGX system running an open-weight small language model can produce a textbook end to end, with measurements and a sanitized, publishable report.
+
+    506 Concepts · 23 Chapters · 36 MicroSims · 487K Words · 507 Glossary Terms · 139 FAQs · 230 Quiz Questions
+    · <span class="completion completion-5" title="Complete (5/5)"></span>
+    · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/dgx-eval)
 
 - **[Digital Citizenship: Building Safe, Kind and Balanced Lives Online](https://dmccreary.github.io/digital-citizenship/)**
 
@@ -991,6 +1031,16 @@ document.addEventListener('click', function(e) {
 
     [:octicons-mark-github-16: Repository](https://github.com/dmccreary/neurodiversity-course) · <span class="completion completion-1" title="Early Development (1/5)"></span>
 
+- **[OER Evaluator](https://dmccreary.github.io/oer-evaluator/)**
+
+    ![OER Evaluator](./img/oer-evaluator.jpg)
+
+    Objective steps for evaluating and improving open educational resources (OER) on quality and reusability, using AI agents for automated assessment and student A/B tests to validate the results.
+
+    352 Concepts · 19 Chapters · 53 MicroSims · 7 Stories · 429K Words · 366 Glossary Terms · 104 FAQs · 190 Quiz Questions
+    · <span class="completion completion-5" title="Complete (5/5)"></span>
+    · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/oer-evaluator)
+
 - **[Organizational Analytics with AI](https://dmccreary.github.io/organizational-analytics)**
 
     ![Organizational Analytics with AI](./img/organizational-analytics.jpg)
@@ -1129,6 +1179,16 @@ document.addEventListener('click', function(e) {
     · <span class="completion completion-3" title="Active Development (3/5)"></span>
     · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/scratch-textbook)
 
+- **[ScreenGrab: Software Bloat and the Generated Alternative](https://dmccreary.github.io/macos-screen-grab/)**
+
+    ![ScreenGrab](./img/macos-screen-grab.jpg)
+
+    An interactive intelligent textbook on how software bloats, and how generative AI makes it possible to replace a paid tool with one that has only the features you need, told through ScreenGrab, a free, single-purpose macOS menu bar app that copies a dragged region of the screen to the clipboard.
+
+    206 Concepts · 15 Chapters · 31 MicroSims · 146K Words · 206 Glossary Terms · 76 FAQs · 150 Quiz Questions
+    · <span class="completion completion-5" title="Complete (5/5)"></span>
+    · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/macos-screen-grab)
+
 - **[Seizure-Safe Schools](https://edanmn.github.io/)**
 
     ![Seizure-Safe Schools](./img/seizure-safe-schools.jpg)
@@ -1229,6 +1289,16 @@ document.addEventListener('click', function(e) {
     600 Concepts · 25 Chapters · 73 MicroSims · 220K Words · 600 Glossary Terms · 89 FAQs · 250 Quiz Questions · 250 References
     · <span class="completion completion-5" title="Complete (5/5)"></span>
     · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/p5-textbook)
+
+- **[The Science of the Built Environment](https://dmccreary.github.io/science-of-the-built-environment/)**
+
+    ![The Science of the Built Environment](./img/science-of-the-built-environment.jpg)
+
+    An interactive intelligent textbook exploring how building materials, structural physics, enclosure assemblies, MEP systems, building codes, and sustainability practices combine to create safe, durable, and energy-efficient buildings. Designed for undergraduate students in construction, architecture, and building systems programs at Dunwoody College of Technology in Minneapolis, with a special emphasis on cold-climate building science.
+
+    448 Concepts · 21 Chapters · 92 MicroSims · 12 Stories · 446K Words · 380 Glossary Terms · 100 FAQs · 380 Quiz Questions
+    · <span class="completion completion-5" title="Complete (5/5)"></span>
+    · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/science-of-the-built-environment)
 
 - **[Theory of Knowledge](https://dmccreary.github.io/theory-of-knowledge/)**
 

@@ -113,7 +113,7 @@ Boris Cherny said his desktop has 15 agents running concurrently.  10 are doing 
 - Real-Time Connected Reasoning
 - AI Agent Memory Layer
 
-[View Graph](../../sims/learning-graph/view-graph.html)
+[View Graph](../../sims/learning-graph/graph-viewer.html)
 
 ## Case Study: Interactive Intelligent Textbooks
 
