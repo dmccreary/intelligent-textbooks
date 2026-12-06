@@ -84,15 +84,25 @@ Every great teacher has a personality. Intelligent textbooks give that personali
 - Is the natural **front door for the Level 4–5 AI tutor**
 - Every book gets its own — **70+ distinct mascots** across our fleet
 
-<div style="display: flex; align-items: flex-end; gap: 1.5%; width: 100%; margin-top: 1.5em;">
-<img src="../../img/mascot/examples/olli-octopus.png" alt="Olli the Octopus, bioinformatics mascot" style="flex: 1.465 1 0; min-width: 0; height: auto; max-height: 20vh; object-fit: contain; object-position: bottom; margin: 0;">
-<img src="../../img/mascot/examples/sage-fox.png" alt="Sage the Fox, Algebra 1 mascot" style="flex: 0.565 1 0; min-width: 0; height: auto; max-height: 20vh; object-fit: contain; object-position: bottom; margin: 0;">
-<img src="../../img/mascot/examples/sparkle-unicorn.png" alt="Sparkle the Unicorn mascot" style="flex: 0.846 1 0; min-width: 0; height: auto; max-height: 20vh; object-fit: contain; object-position: bottom; margin: 0;">
-<img src="../../img/mascot/examples/percy-peacock.png" alt="Percy the Peacock, infographics mascot" style="flex: 1.088 1 0; min-width: 0; height: auto; max-height: 20vh; object-fit: contain; object-position: bottom; margin: 0;">
-<img src="../../img/mascot/examples/sparky-robot.png" alt="Sparky the Robot, STEM robots mascot" style="flex: 1.231 1 0; min-width: 0; height: auto; max-height: 20vh; object-fit: contain; object-position: bottom; margin: 0;">
-<img src="../../img/mascot/examples/vista-giraffe.png" alt="Vista the Giraffe, software architecture mascot" style="flex: 0.904 1 0; min-width: 0; height: auto; max-height: 20vh; object-fit: contain; object-position: bottom; margin: 0;">
-<img src="../../img/mascot/examples/gregor-frog.png" alt="Gregor the Tree Frog, biology mascot" style="flex: 0.969 1 0; min-width: 0; height: auto; max-height: 20vh; object-fit: contain; object-position: bottom; margin: 0;">
-<img src="../../img/mascot/examples/pixel-led.png" alt="Pixel the Addressable LED, Moving Rainbow mascot" style="flex: 1.377 1 0; min-width: 0; height: auto; max-height: 20vh; object-fit: contain; object-position: bottom; margin: 0;">
+<div style="display: flex; align-items: flex-end; gap: 1.5%; width: 100%; margin-top: 1em;">
+<img src="../../img/mascot/examples/olli-octopus.png" alt="Olli the Octopus, bioinformatics mascot" style="flex: 1.465 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/sage-fox.png" alt="Sage the Fox, Algebra 1 mascot" style="flex: 0.565 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/sparkle-unicorn.png" alt="Sparkle the Unicorn mascot" style="flex: 0.846 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/percy-peacock.png" alt="Percy the Peacock, infographics mascot" style="flex: 1.088 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/sparky-robot.png" alt="Sparky the Robot, STEM robots mascot" style="flex: 1.231 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/vista-giraffe.png" alt="Vista the Giraffe, software architecture mascot" style="flex: 0.904 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/gregor-frog.png" alt="Gregor the Tree Frog, biology mascot" style="flex: 0.969 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/pixel-led.png" alt="Pixel the Addressable LED, Moving Rainbow mascot" style="flex: 1.377 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+</div>
+<div style="display: flex; align-items: flex-end; gap: 1.5%; width: 100%; margin-top: 0.5em;">
+<img src="../../img/mascot/examples/rowan-red-panda.png" alt="Rowan the Red Panda, Learning Record Store mascot" style="flex: 0.727 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/liberty-eagle.png" alt="Liberty the Bald Eagle, US History mascot" style="flex: 0.669 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/bloom-elephant.png" alt="Bloom the Elephant, learning sciences mascot" style="flex: 1.135 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/nexus-spider.png" alt="Nexus the Spider, context graph mascot" style="flex: 1.619 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/bounce-ball.png" alt="Bounce the Ball, MicroSims mascot" style="flex: 1.238 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/berry-raspberry.png" alt="Berry the Raspberry, Raspberry Pi STEM mascot" style="flex: 0.665 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/quinn-dolphin.png" alt="Quinn the Dolphin, business mascot" style="flex: 0.542 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
+<img src="../../img/mascot/examples/monty-python.png" alt="Monty the Python, learning Python mascot" style="flex: 0.665 1 0; min-width: 0; height: auto; max-height: 10.5vh; object-fit: contain; object-position: bottom; margin: 0;">
 </div>
 
 ## AI-Native Schools: The Factory Day vs. the AI-Native Day
