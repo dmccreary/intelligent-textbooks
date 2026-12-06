@@ -1,0 +1,83 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID
+1,Textbook Cost Barrier,,OER
+2,Open Educational Resources,1,OER
+3,Five Rs of OER,2,OER
+4,Retain,3,OER
+5,Reuse,3,OER
+6,Revise,3,OER
+7,Remix,3,OER
+8,Redistribute,3,OER
+9,Regenerate (Sixth R),3|35|62,OER
+10,Free Personalized Learning,2|18,OER
+11,Static Printed Textbooks,,LIM
+12,Direct Instruction,,LIM
+13,One-Size-Fits-All Teaching,12,LIM
+14,Passive Reading,11,LIM
+15,Engagement Crisis,14|13,LIM
+16,No Feedback Loop,11,LIM
+17,Teacher Overload,13,LIM
+18,Personalization Barrier,13|16|17,LIM
+19,Learning Sciences,,LSCI
+20,Working Memory,19,LSCI
+21,Cognitive Load,20,LSCI
+22,Active Learning,19|14,LSCI
+23,Factory-Model School Day,12,AINS
+24,Adaptive AI Tutor,18|58,AINS
+25,Human Coach,24,AINS
+26,Projects and Making,22,AINS
+27,AI-Native School Day,23|24|25|26,AINS
+28,Teacher as Mentor,27,AINS
+29,Isolation Risk,27,AINS
+30,Knowledge Representation,,KG
+31,Knowledge Graph,30,KG
+32,Concept,,KG
+33,Prerequisite Dependency,32,KG
+34,Directed Acyclic Graph,31,KG
+35,Learning Graph,34|32|33,KG
+36,ISO 11179 Definition,32,KG
+37,Ground Truth for Generation,35|36,KG
+38,Next Concept Recommendation,35,KG
+39,Hyper-Personalization,38|48|18,KG
+40,Interactive Content,22,ITB
+41,Levels of Interactivity,40,ITB
+42,Intelligent Textbook,40|35,ITB
+43,Intelligent Textbook Movement,42|2,ITB
+44,MicroSim,40,ITB
+45,Iframe Embedding,44,ITB
+46,"Write Once, Reuse Everywhere",44|5,ITB
+47,Five Levels of Textbooks,42,ITB
+48,Learning Event Tracking,16|42,DATA
+49,Open Standards,,DATA
+50,xAPI,48|49,DATA
+51,Actor-Verb-Object Statement,50,DATA
+52,Learning Record Store,50,DATA
+53,Learning Management System,,DATA
+54,LTI,53|49,DATA
+55,Caliper Analytics,52|49,DATA
+56,Comprehensive Learner Record,53|49,DATA
+57,MicroSim Learning Events,44|51,DATA
+58,AI Capability Growth,,GEN
+59,Task Time Horizon,58,GEN
+60,Five-Month Doubling,59,GEN
+61,AI Agent,58,GEN
+62,Agent Skill,61,GEN
+63,Curated Skill Library,62,GEN
+64,Course Description,32,GEN
+65,Textbook Generation Pipeline,64|35|62,GEN
+66,Chapter Generation,65,GEN
+67,MicroSim Generation,65|44,GEN
+68,"Glossary, FAQs, and Quizzes",65|35,GEN
+69,Quality Report,66|67|68,GEN
+70,"10,000 Hours to 10 Hours",60|69,GEN
+71,Textbook Fleet,70|63,GEN
+72,Case Studies,71,GEN
+73,Responsible AI Use,39|65,RESP
+74,Content Accuracy,73,RESP
+75,Bias and Equity,73,RESP
+76,Student Data Privacy,73|48,RESP
+77,FERPA,76,RESP
+78,Privacy Inflection Point,76|47,RESP
+79,AI Transparency,73,RESP
+80,AI Content Licensing,73|3,RESP
+81,Human Accountability,73,RESP
+82,Community Governance,73|49,RESP

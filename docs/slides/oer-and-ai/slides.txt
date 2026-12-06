@@ -101,7 +101,7 @@ Good design manages **cognitive load** — don't overwhelm a learner's working m
 - It is the **ground truth** behind content generation and hyper-personalization
 - It lets the book answer the core question: *what should this student learn next?*
 
-<iframe src="../../sims/learning-graph/graph-viewer.html" height="680px" width="100%" scrolling="no"></iframe>
+<iframe src="graph-viewer.html" height="680px" width="100%" scrolling="no"></iframe>
 
 ## The Interactive Intelligent Textbook Movement
 

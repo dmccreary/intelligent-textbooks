@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concept Graph: The Next Evolution of OER</title>
+    <!-- Custom viewer for the oer-and-ai slide deck. Reads learning-graph.json from this directory. -->
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <style>
+        * { box-sizing: border-box; }
+        html, body { margin: 0; height: 100%; font-family: Arial, Helvetica, sans-serif; background: aliceblue; }
+        body { display: flex; flex-direction: column; }
+
+        #toolbar {
+            display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
+            padding: 6px 10px; background: #fff; border-bottom: 1px solid #cfd8e3;
+        }
+        #title { font-weight: bold; font-size: 15px; color: #234; margin-right: 6px; }
+        #search { width: 150px; padding: 4px 6px; font-size: 13px; border: 1px solid #99a; border-radius: 4px; }
+        .btn {
+            padding: 4px 10px; font-size: 13px; border: 1px solid #667; border-radius: 4px;
+            background: #f4f6fa; cursor: pointer;
+        }
+        .btn:hover { background: #e3e9f4; }
+        .btn.on { background: #234; color: #fff; }
+
+        #legend { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+        .chip {
+            display: inline-flex; align-items: center; gap: 5px;
+            padding: 2px 9px; font-size: 12px; border-radius: 12px; cursor: pointer;
+            border: 2px solid transparent; user-select: none;
+        }
+        .chip.off { opacity: 0.3; text-decoration: line-through; }
+
+        #graph-wrap { position: relative; flex: 1; min-height: 0; }
+        #network { position: absolute; inset: 0; }
+        #info {
+            position: absolute; left: 8px; bottom: 8px; max-width: 46%;
+            padding: 6px 10px; font-size: 13px; background: rgba(255,255,255,0.93);
+            border: 1px solid #99a; border-radius: 6px; display: none; line-height: 1.35;
+        }
+        #info b { color: #234; }
+        #hint {
+            position: absolute; right: 8px; bottom: 8px; font-size: 11px; color: #567;
+            background: rgba(255,255,255,0.8); padding: 2px 6px; border-radius: 4px;
+        }
+        #loading { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); color: #345; }
+    </style>
+</head>
+<body>
+    <div id="toolbar">
+        <span id="title">Concepts in This Talk</span>
+        <input id="search" type="text" placeholder="Find concept..." list="concept-list" autocomplete="off">
+        <datalist id="concept-list"></datalist>
+        <button class="btn" id="fit-btn">Fit</button>
+        <div id="legend"></div>
+    </div>
+    <div id="graph-wrap">
+        <div id="network"></div>
+        <div id="loading">Loading concepts...</div>
+        <div id="info"></div>
+        <div id="hint">Arrows point from a prerequisite to the concept that builds on it. Click a concept to trace its path.</div>
+    </div>
+
+<script>
+(function () {
+    let network, nodes, edges, rawNodes = [], rawEdges = [], groups = {};
+    const visible = new Set();
+    let selected = null;
+
+    // Sizing by Concept Impact Score (CIS): log-scaled so hubs stand out
+    // without crushing the many concepts that sit at CIS = 1.
+    const FONT_MIN = 14, FONT_MAX = 26, MARGIN_MIN = 6, MARGIN_MAX = 12;
+    const norm = (c, max) => (max <= 1 ? 0 : Math.log(c + 1) / Math.log(max + 1));
+
+    const byId = new Map();
+    const prereqs = new Map();    // id -> [prerequisite ids]   (JSON edge: from=dependent, to=prerequisite)
+    const dependents = new Map(); // id -> [dependent ids]
+
+    fetch('learning-graph.json')
+        .then(r => r.json())
+        .then(init)
+        .catch(err => {
+            document.getElementById('loading').textContent = 'Could not load learning-graph.json: ' + err;
+        });
+
+    function init(data) {
+        groups = data.groups || {};
+        rawNodes = data.nodes || [];
+        rawEdges = data.edges || [];
+        rawNodes.forEach(n => { byId.set(n.id, n); prereqs.set(n.id, []); dependents.set(n.id, []); });
+        rawEdges.forEach(e => { prereqs.get(e.from).push(e.to); dependents.get(e.to).push(e.from); });
+        Object.keys(groups).forEach(g => visible.add(g));
+
+        const maxCis = Math.max(1, ...rawNodes.map(n => n.cis || 1));
+        const visGroups = {};
+        Object.entries(groups).forEach(([id, g]) => {
+            visGroups[id] = {
+                color: { background: g.color, border: g.color,
+                         highlight: { background: g.color, border: '#000' },
+                         hover: { background: g.color, border: '#333' } },
+                font: { color: (g.font && g.font.color) || 'black' }
+            };
+        });
+
+        nodes = new vis.DataSet(rawNodes.map(n => {
+            const t = norm(n.cis || 1, maxCis);
+            return {
+                id: n.id, label: n.label, group: n.group,
+                font: { size: Math.round(FONT_MIN + t * (FONT_MAX - FONT_MIN)) },
+                margin: Math.round(MARGIN_MIN + t * (MARGIN_MAX - MARGIN_MIN)),
+                title: n.label
+            };
+        }));
+        // Display direction: prerequisite -> dependent (the order a learner walks the graph).
+        edges = new vis.DataSet(rawEdges.map((e, i) => ({
+            id: i, from: e.to, to: e.from, arrows: 'to',
+            color: { color: '#8a94a6', opacity: 0.7 }
+        })));
+
+        network = new vis.Network(document.getElementById('network'), { nodes, edges }, {
+            groups: visGroups,
+            nodes: { shape: 'box', borderWidth: 2, shadow: true, font: { face: 'Arial' },
+                     scaling: { label: { enabled: false, drawThreshold: 0 } } },
+            edges: { width: 1.5, smooth: { type: 'cubicBezier', roundness: 0.4 } },
+            layout: { randomSeed: 7, improvedLayout: true },
+            physics: forcePhysics(),
+            interaction: { hover: true, tooltipDelay: 200 }
+        });
+
+        network.once('stabilizationIterationsDone', () => {
+            document.getElementById('loading').remove();
+            network.setOptions({ physics: { enabled: false } });
+            network.fit({ animation: false });
+        });
+        network.on('click', p => {
+            if (p.nodes.length) select(p.nodes[0]); else clearSelection();
+        });
+        network.on('dragStart', p => { if (p.nodes.length) network.setOptions({ physics: { enabled: true } }); });
+        network.on('dragEnd', p => { if (p.nodes.length) setTimeout(() => network.setOptions({ physics: { enabled: false } }), 800); });
+
+        buildLegend();
+        buildSearch();
+        document.getElementById('fit-btn').onclick = () => network.fit({ animation: { duration: 400 } });
+        window.addEventListener('resize', () => network.fit());
+    }
+
+    function forcePhysics() {
+        return {
+            enabled: true, solver: 'forceAtlas2Based',
+            forceAtlas2Based: { gravitationalConstant: -140, centralGravity: 0.015, springLength: 140,
+                                springConstant: 0.06, damping: 0.5, avoidOverlap: 1 },
+            stabilization: { enabled: true, iterations: 600, updateInterval: 100 }
+        };
+    }
+
+    // ---- legend chips (click to hide/show a category) ----
+    function buildLegend() {
+        const counts = {};
+        rawNodes.forEach(n => counts[n.group] = (counts[n.group] || 0) + 1);
+        const el = document.getElementById('legend');
+        Object.entries(groups).forEach(([id, g]) => {
+            const chip = document.createElement('span');
+            chip.className = 'chip';
+            chip.style.background = g.color;
+            chip.style.color = (g.font && g.font.color) || 'black';
+            chip.textContent = `${g.classifierName} (${counts[id] || 0})`;
+            chip.title = 'Click to show or hide this category';
+            chip.onclick = () => {
+                if (visible.has(id)) visible.delete(id); else visible.add(id);
+                chip.classList.toggle('off', !visible.has(id));
+                applyVisibility();
+            };
+            el.appendChild(chip);
+        });
+    }
+
+    function applyVisibility() {
+        const ok = new Set(rawNodes.filter(n => visible.has(n.group)).map(n => n.id));
+        nodes.update(rawNodes.map(n => ({ id: n.id, hidden: !ok.has(n.id) })));
+        edges.update(rawEdges.map((e, i) => ({ id: i, hidden: !(ok.has(e.from) && ok.has(e.to)) })));
+    }
+
+    // ---- search ----
+    function buildSearch() {
+        const dl = document.getElementById('concept-list');
+        rawNodes.slice().sort((a, b) => a.label.localeCompare(b.label)).forEach(n => {
+            const o = document.createElement('option'); o.value = n.label; dl.appendChild(o);
+        });
+        const input = document.getElementById('search');
+        const go = () => {
+            const q = input.value.trim().toLowerCase();
+            const hit = rawNodes.find(n => n.label.toLowerCase() === q) ||
+                        rawNodes.find(n => n.label.toLowerCase().includes(q));
+            if (q && hit) { select(hit.id); network.focus(hit.id, { scale: 1.1, animation: { duration: 500 } }); }
+        };
+        input.addEventListener('change', go);
+        input.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+    }
+
+    // ---- selection: trace all upstream prerequisites and downstream dependents ----
+    function walk(start, map) {
+        const seen = new Set(), stack = [start];
+        while (stack.length) for (const n of map.get(stack.pop()) || []) if (!seen.has(n)) { seen.add(n); stack.push(n); }
+        return seen;
+    }
+
+    function select(id) {
+        selected = id;
+        const up = walk(id, prereqs), down = walk(id, dependents);
+        const keep = new Set([id, ...up, ...down]);
+        nodes.update(rawNodes.map(n => ({ id: n.id, opacity: keep.has(n.id) ? 1 : 0.15 })));
+        edges.update(rawEdges.map((e, i) => {
+            const on = keep.has(e.from) && keep.has(e.to);
+            return { id: i, color: { color: on ? '#234' : '#8a94a6', opacity: on ? 1 : 0.1 }, width: on ? 2.5 : 1 };
+        }));
+        const info = document.getElementById('info');
+        const direct = prereqs.get(id).map(p => byId.get(p).label);
+        info.innerHTML = `<b>${byId.get(id).label}</b> &mdash; ${up.size} prerequisite${up.size === 1 ? '' : 's'} (all levels), ` +
+                         `${down.size} concept${down.size === 1 ? '' : 's'} built on it` +
+                         (direct.length ? `<br>Learn first: ${direct.join(', ')}` : '<br>A foundational concept: no prerequisites.');
+        info.style.display = 'block';
+    }
+
+    function clearSelection() {
+        selected = null;
+        nodes.update(rawNodes.map(n => ({ id: n.id, opacity: 1 })));
+        edges.update(rawEdges.map((e, i) => ({ id: i, color: { color: '#8a94a6', opacity: 0.7 }, width: 1.5 })));
+        document.getElementById('info').style.display = 'none';
+    }
+})();
+</script>
+</body>
+</html>

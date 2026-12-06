@@ -1,0 +1,1026 @@
+{
+  "metadata": {
+    "title": "OER and AI: Concepts in the Talk",
+    "description": "The concepts discussed in 'The Next Evolution of OER' (LibreTexts OER + AI panel), and the learning dependencies between them.",
+    "creator": "Dan McCreary",
+    "date": "2026-12-06",
+    "version": "1.0",
+    "format": "Learning Graph JSON v1.0",
+    "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+    "license": "CC BY-NC-SA 4.0 DEED"
+  },
+  "groups": {
+    "OER": {
+      "classifierName": "OER Foundations",
+      "color": "SteelBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "LIM": {
+      "classifierName": "Limits of Traditional Books",
+      "color": "DarkRed",
+      "font": {
+        "color": "white"
+      }
+    },
+    "LSCI": {
+      "classifierName": "Learning Sciences",
+      "color": "MediumPurple",
+      "font": {
+        "color": "white"
+      }
+    },
+    "AINS": {
+      "classifierName": "AI-Native Schools",
+      "color": "Teal",
+      "font": {
+        "color": "white"
+      }
+    },
+    "KG": {
+      "classifierName": "Learning Graph",
+      "color": "Gold",
+      "font": {
+        "color": "black"
+      }
+    },
+    "ITB": {
+      "classifierName": "Intelligent Textbooks",
+      "color": "DarkGreen",
+      "font": {
+        "color": "white"
+      }
+    },
+    "DATA": {
+      "classifierName": "Feedback and Standards",
+      "color": "DodgerBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "GEN": {
+      "classifierName": "AI Generation and Skills",
+      "color": "Orange",
+      "font": {
+        "color": "black"
+      }
+    },
+    "RESP": {
+      "classifierName": "Responsible Use",
+      "color": "Crimson",
+      "font": {
+        "color": "white"
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "label": "Textbook Cost Barrier",
+      "group": "OER",
+      "shape": "box",
+      "cis": 13
+    },
+    {
+      "id": 2,
+      "label": "Open Educational Resources",
+      "group": "OER",
+      "cis": 12
+    },
+    {
+      "id": 3,
+      "label": "Five Rs of OER",
+      "group": "OER",
+      "cis": 9
+    },
+    {
+      "id": 4,
+      "label": "Retain",
+      "group": "OER",
+      "cis": 1
+    },
+    {
+      "id": 5,
+      "label": "Reuse",
+      "group": "OER",
+      "cis": 2
+    },
+    {
+      "id": 6,
+      "label": "Revise",
+      "group": "OER",
+      "cis": 1
+    },
+    {
+      "id": 7,
+      "label": "Remix",
+      "group": "OER",
+      "cis": 1
+    },
+    {
+      "id": 8,
+      "label": "Redistribute",
+      "group": "OER",
+      "cis": 1
+    },
+    {
+      "id": 9,
+      "label": "Regenerate (Sixth R)",
+      "group": "OER",
+      "cis": 1
+    },
+    {
+      "id": 10,
+      "label": "Free Personalized Learning",
+      "group": "OER",
+      "cis": 1
+    },
+    {
+      "id": 11,
+      "label": "Static Printed Textbooks",
+      "group": "LIM",
+      "shape": "box",
+      "cis": 85
+    },
+    {
+      "id": 12,
+      "label": "Direct Instruction",
+      "group": "LIM",
+      "shape": "box",
+      "cis": 50
+    },
+    {
+      "id": 13,
+      "label": "One-Size-Fits-All Teaching",
+      "group": "LIM",
+      "cis": 45
+    },
+    {
+      "id": 14,
+      "label": "Passive Reading",
+      "group": "LIM",
+      "cis": 42
+    },
+    {
+      "id": 15,
+      "label": "Engagement Crisis",
+      "group": "LIM",
+      "cis": 1
+    },
+    {
+      "id": 16,
+      "label": "No Feedback Loop",
+      "group": "LIM",
+      "cis": 42
+    },
+    {
+      "id": 17,
+      "label": "Teacher Overload",
+      "group": "LIM",
+      "cis": 22
+    },
+    {
+      "id": 18,
+      "label": "Personalization Barrier",
+      "group": "LIM",
+      "cis": 21
+    },
+    {
+      "id": 19,
+      "label": "Learning Sciences",
+      "group": "LSCI",
+      "shape": "box",
+      "cis": 43
+    },
+    {
+      "id": 20,
+      "label": "Working Memory",
+      "group": "LSCI",
+      "cis": 2
+    },
+    {
+      "id": 21,
+      "label": "Cognitive Load",
+      "group": "LSCI",
+      "cis": 1
+    },
+    {
+      "id": 22,
+      "label": "Active Learning",
+      "group": "LSCI",
+      "cis": 40
+    },
+    {
+      "id": 23,
+      "label": "Factory-Model School Day",
+      "group": "AINS",
+      "cis": 4
+    },
+    {
+      "id": 24,
+      "label": "Adaptive AI Tutor",
+      "group": "AINS",
+      "cis": 8
+    },
+    {
+      "id": 25,
+      "label": "Human Coach",
+      "group": "AINS",
+      "cis": 4
+    },
+    {
+      "id": 26,
+      "label": "Projects and Making",
+      "group": "AINS",
+      "cis": 4
+    },
+    {
+      "id": 27,
+      "label": "AI-Native School Day",
+      "group": "AINS",
+      "cis": 3
+    },
+    {
+      "id": 28,
+      "label": "Teacher as Mentor",
+      "group": "AINS",
+      "cis": 1
+    },
+    {
+      "id": 29,
+      "label": "Isolation Risk",
+      "group": "AINS",
+      "cis": 1
+    },
+    {
+      "id": 30,
+      "label": "Knowledge Representation",
+      "group": "KG",
+      "shape": "box",
+      "cis": 73
+    },
+    {
+      "id": 31,
+      "label": "Knowledge Graph",
+      "group": "KG",
+      "cis": 72
+    },
+    {
+      "id": 32,
+      "label": "Concept",
+      "group": "KG",
+      "shape": "box",
+      "cis": 171
+    },
+    {
+      "id": 33,
+      "label": "Prerequisite Dependency",
+      "group": "KG",
+      "cis": 71
+    },
+    {
+      "id": 34,
+      "label": "Directed Acyclic Graph",
+      "group": "KG",
+      "cis": 71
+    },
+    {
+      "id": 35,
+      "label": "Learning Graph",
+      "group": "KG",
+      "cis": 70
+    },
+    {
+      "id": 36,
+      "label": "ISO 11179 Definition",
+      "group": "KG",
+      "cis": 2
+    },
+    {
+      "id": 37,
+      "label": "Ground Truth for Generation",
+      "group": "KG",
+      "cis": 1
+    },
+    {
+      "id": 38,
+      "label": "Next Concept Recommendation",
+      "group": "KG",
+      "cis": 12
+    },
+    {
+      "id": 39,
+      "label": "Hyper-Personalization",
+      "group": "KG",
+      "cis": 11
+    },
+    {
+      "id": 40,
+      "label": "Interactive Content",
+      "group": "ITB",
+      "cis": 35
+    },
+    {
+      "id": 41,
+      "label": "Levels of Interactivity",
+      "group": "ITB",
+      "cis": 1
+    },
+    {
+      "id": 42,
+      "label": "Intelligent Textbook",
+      "group": "ITB",
+      "cis": 24
+    },
+    {
+      "id": 43,
+      "label": "Intelligent Textbook Movement",
+      "group": "ITB",
+      "cis": 1
+    },
+    {
+      "id": 44,
+      "label": "MicroSim",
+      "group": "ITB",
+      "cis": 9
+    },
+    {
+      "id": 45,
+      "label": "Iframe Embedding",
+      "group": "ITB",
+      "cis": 1
+    },
+    {
+      "id": 46,
+      "label": "Write Once, Reuse Everywhere",
+      "group": "ITB",
+      "cis": 1
+    },
+    {
+      "id": 47,
+      "label": "Five Levels of Textbooks",
+      "group": "ITB",
+      "cis": 2
+    },
+    {
+      "id": 48,
+      "label": "Learning Event Tracking",
+      "group": "DATA",
+      "cis": 20
+    },
+    {
+      "id": 49,
+      "label": "Open Standards",
+      "group": "DATA",
+      "shape": "box",
+      "cis": 10
+    },
+    {
+      "id": 50,
+      "label": "xAPI",
+      "group": "DATA",
+      "cis": 5
+    },
+    {
+      "id": 51,
+      "label": "Actor-Verb-Object Statement",
+      "group": "DATA",
+      "cis": 2
+    },
+    {
+      "id": 52,
+      "label": "Learning Record Store",
+      "group": "DATA",
+      "cis": 2
+    },
+    {
+      "id": 53,
+      "label": "Learning Management System",
+      "group": "DATA",
+      "shape": "box",
+      "cis": 3
+    },
+    {
+      "id": 54,
+      "label": "LTI",
+      "group": "DATA",
+      "cis": 1
+    },
+    {
+      "id": 55,
+      "label": "Caliper Analytics",
+      "group": "DATA",
+      "cis": 1
+    },
+    {
+      "id": 56,
+      "label": "Comprehensive Learner Record",
+      "group": "DATA",
+      "cis": 1
+    },
+    {
+      "id": 57,
+      "label": "MicroSim Learning Events",
+      "group": "DATA",
+      "cis": 1
+    },
+    {
+      "id": 58,
+      "label": "AI Capability Growth",
+      "group": "GEN",
+      "shape": "box",
+      "cis": 46
+    },
+    {
+      "id": 59,
+      "label": "Task Time Horizon",
+      "group": "GEN",
+      "cis": 5
+    },
+    {
+      "id": 60,
+      "label": "Five-Month Doubling",
+      "group": "GEN",
+      "cis": 4
+    },
+    {
+      "id": 61,
+      "label": "AI Agent",
+      "group": "GEN",
+      "cis": 32
+    },
+    {
+      "id": 62,
+      "label": "Agent Skill",
+      "group": "GEN",
+      "cis": 31
+    },
+    {
+      "id": 63,
+      "label": "Curated Skill Library",
+      "group": "GEN",
+      "cis": 3
+    },
+    {
+      "id": 64,
+      "label": "Course Description",
+      "group": "GEN",
+      "cis": 27
+    },
+    {
+      "id": 65,
+      "label": "Textbook Generation Pipeline",
+      "group": "GEN",
+      "cis": 26
+    },
+    {
+      "id": 66,
+      "label": "Chapter Generation",
+      "group": "GEN",
+      "cis": 5
+    },
+    {
+      "id": 67,
+      "label": "MicroSim Generation",
+      "group": "GEN",
+      "cis": 5
+    },
+    {
+      "id": 68,
+      "label": "Glossary, FAQs, and Quizzes",
+      "group": "GEN",
+      "cis": 5
+    },
+    {
+      "id": 69,
+      "label": "Quality Report",
+      "group": "GEN",
+      "cis": 4
+    },
+    {
+      "id": 70,
+      "label": "10,000 Hours to 10 Hours",
+      "group": "GEN",
+      "cis": 3
+    },
+    {
+      "id": 71,
+      "label": "Textbook Fleet",
+      "group": "GEN",
+      "cis": 2
+    },
+    {
+      "id": 72,
+      "label": "Case Studies",
+      "group": "GEN",
+      "cis": 1
+    },
+    {
+      "id": 73,
+      "label": "Responsible AI Use",
+      "group": "RESP",
+      "cis": 10
+    },
+    {
+      "id": 74,
+      "label": "Content Accuracy",
+      "group": "RESP",
+      "cis": 1
+    },
+    {
+      "id": 75,
+      "label": "Bias and Equity",
+      "group": "RESP",
+      "cis": 1
+    },
+    {
+      "id": 76,
+      "label": "Student Data Privacy",
+      "group": "RESP",
+      "cis": 3
+    },
+    {
+      "id": 77,
+      "label": "FERPA",
+      "group": "RESP",
+      "cis": 1
+    },
+    {
+      "id": 78,
+      "label": "Privacy Inflection Point",
+      "group": "RESP",
+      "cis": 1
+    },
+    {
+      "id": 79,
+      "label": "AI Transparency",
+      "group": "RESP",
+      "cis": 1
+    },
+    {
+      "id": 80,
+      "label": "AI Content Licensing",
+      "group": "RESP",
+      "cis": 1
+    },
+    {
+      "id": 81,
+      "label": "Human Accountability",
+      "group": "RESP",
+      "cis": 1
+    },
+    {
+      "id": 82,
+      "label": "Community Governance",
+      "group": "RESP",
+      "cis": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 1
+    },
+    {
+      "from": 3,
+      "to": 2
+    },
+    {
+      "from": 4,
+      "to": 3
+    },
+    {
+      "from": 5,
+      "to": 3
+    },
+    {
+      "from": 6,
+      "to": 3
+    },
+    {
+      "from": 7,
+      "to": 3
+    },
+    {
+      "from": 8,
+      "to": 3
+    },
+    {
+      "from": 9,
+      "to": 3
+    },
+    {
+      "from": 9,
+      "to": 35
+    },
+    {
+      "from": 9,
+      "to": 62
+    },
+    {
+      "from": 10,
+      "to": 2
+    },
+    {
+      "from": 10,
+      "to": 18
+    },
+    {
+      "from": 13,
+      "to": 12
+    },
+    {
+      "from": 14,
+      "to": 11
+    },
+    {
+      "from": 15,
+      "to": 14
+    },
+    {
+      "from": 15,
+      "to": 13
+    },
+    {
+      "from": 16,
+      "to": 11
+    },
+    {
+      "from": 17,
+      "to": 13
+    },
+    {
+      "from": 18,
+      "to": 13
+    },
+    {
+      "from": 18,
+      "to": 16
+    },
+    {
+      "from": 18,
+      "to": 17
+    },
+    {
+      "from": 20,
+      "to": 19
+    },
+    {
+      "from": 21,
+      "to": 20
+    },
+    {
+      "from": 22,
+      "to": 19
+    },
+    {
+      "from": 22,
+      "to": 14
+    },
+    {
+      "from": 23,
+      "to": 12
+    },
+    {
+      "from": 24,
+      "to": 18
+    },
+    {
+      "from": 24,
+      "to": 58
+    },
+    {
+      "from": 25,
+      "to": 24
+    },
+    {
+      "from": 26,
+      "to": 22
+    },
+    {
+      "from": 27,
+      "to": 23
+    },
+    {
+      "from": 27,
+      "to": 24
+    },
+    {
+      "from": 27,
+      "to": 25
+    },
+    {
+      "from": 27,
+      "to": 26
+    },
+    {
+      "from": 28,
+      "to": 27
+    },
+    {
+      "from": 29,
+      "to": 27
+    },
+    {
+      "from": 31,
+      "to": 30
+    },
+    {
+      "from": 33,
+      "to": 32
+    },
+    {
+      "from": 34,
+      "to": 31
+    },
+    {
+      "from": 35,
+      "to": 34
+    },
+    {
+      "from": 35,
+      "to": 32
+    },
+    {
+      "from": 35,
+      "to": 33
+    },
+    {
+      "from": 36,
+      "to": 32
+    },
+    {
+      "from": 37,
+      "to": 35
+    },
+    {
+      "from": 37,
+      "to": 36
+    },
+    {
+      "from": 38,
+      "to": 35
+    },
+    {
+      "from": 39,
+      "to": 38
+    },
+    {
+      "from": 39,
+      "to": 48
+    },
+    {
+      "from": 39,
+      "to": 18
+    },
+    {
+      "from": 40,
+      "to": 22
+    },
+    {
+      "from": 41,
+      "to": 40
+    },
+    {
+      "from": 42,
+      "to": 40
+    },
+    {
+      "from": 42,
+      "to": 35
+    },
+    {
+      "from": 43,
+      "to": 42
+    },
+    {
+      "from": 43,
+      "to": 2
+    },
+    {
+      "from": 44,
+      "to": 40
+    },
+    {
+      "from": 45,
+      "to": 44
+    },
+    {
+      "from": 46,
+      "to": 44
+    },
+    {
+      "from": 46,
+      "to": 5
+    },
+    {
+      "from": 47,
+      "to": 42
+    },
+    {
+      "from": 48,
+      "to": 16
+    },
+    {
+      "from": 48,
+      "to": 42
+    },
+    {
+      "from": 50,
+      "to": 48
+    },
+    {
+      "from": 50,
+      "to": 49
+    },
+    {
+      "from": 51,
+      "to": 50
+    },
+    {
+      "from": 52,
+      "to": 50
+    },
+    {
+      "from": 54,
+      "to": 53
+    },
+    {
+      "from": 54,
+      "to": 49
+    },
+    {
+      "from": 55,
+      "to": 52
+    },
+    {
+      "from": 55,
+      "to": 49
+    },
+    {
+      "from": 56,
+      "to": 53
+    },
+    {
+      "from": 56,
+      "to": 49
+    },
+    {
+      "from": 57,
+      "to": 44
+    },
+    {
+      "from": 57,
+      "to": 51
+    },
+    {
+      "from": 59,
+      "to": 58
+    },
+    {
+      "from": 60,
+      "to": 59
+    },
+    {
+      "from": 61,
+      "to": 58
+    },
+    {
+      "from": 62,
+      "to": 61
+    },
+    {
+      "from": 63,
+      "to": 62
+    },
+    {
+      "from": 64,
+      "to": 32
+    },
+    {
+      "from": 65,
+      "to": 64
+    },
+    {
+      "from": 65,
+      "to": 35
+    },
+    {
+      "from": 65,
+      "to": 62
+    },
+    {
+      "from": 66,
+      "to": 65
+    },
+    {
+      "from": 67,
+      "to": 65
+    },
+    {
+      "from": 67,
+      "to": 44
+    },
+    {
+      "from": 68,
+      "to": 65
+    },
+    {
+      "from": 68,
+      "to": 35
+    },
+    {
+      "from": 69,
+      "to": 66
+    },
+    {
+      "from": 69,
+      "to": 67
+    },
+    {
+      "from": 69,
+      "to": 68
+    },
+    {
+      "from": 70,
+      "to": 60
+    },
+    {
+      "from": 70,
+      "to": 69
+    },
+    {
+      "from": 71,
+      "to": 70
+    },
+    {
+      "from": 71,
+      "to": 63
+    },
+    {
+      "from": 72,
+      "to": 71
+    },
+    {
+      "from": 73,
+      "to": 39
+    },
+    {
+      "from": 73,
+      "to": 65
+    },
+    {
+      "from": 74,
+      "to": 73
+    },
+    {
+      "from": 75,
+      "to": 73
+    },
+    {
+      "from": 76,
+      "to": 73
+    },
+    {
+      "from": 76,
+      "to": 48
+    },
+    {
+      "from": 77,
+      "to": 76
+    },
+    {
+      "from": 78,
+      "to": 76
+    },
+    {
+      "from": 78,
+      "to": 47
+    },
+    {
+      "from": 79,
+      "to": 73
+    },
+    {
+      "from": 80,
+      "to": 73
+    },
+    {
+      "from": 80,
+      "to": 3
+    },
+    {
+      "from": 81,
+      "to": 73
+    },
+    {
+      "from": 82,
+      "to": 73
+    },
+    {
+      "from": 82,
+      "to": 49
+    }
+  ]
+}
