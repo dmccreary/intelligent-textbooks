@@ -23,23 +23,41 @@
     </div>
 
     <script>
-        // Historical METR data (50% success horizon in minutes)
+        // METR Time Horizon 1.1 results (50% success horizon, in minutes).
+        // Source: https://metr.org/assets/benchmark_results_1_1.yaml (page last updated Sept 8, 2026).
+        // GPT-2, davinci-002 and GPT-3.5 Turbo Instruct are METR-Horizon-v1.0 measurements.
         const historicalData = [
-            { date: '2019-02-14', model: 'GPT-2', horizon: 2.4 },
-            { date: '2020-05-28', model: 'davinci-002', horizon: 8.9 },
-            { date: '2022-03-15', model: 'GPT-3.5', horizon: 36.3 },
-            { date: '2023-03-14', model: 'GPT-4', horizon: 321.8 },
-            { date: '2023-11-06', model: 'GPT-4 1106', horizon: 513.4 },
-            { date: '2024-05-13', model: 'GPT-4o', horizon: 550.2 },
-            { date: '2024-06-20', model: 'Claude 3.5 Sonnet', horizon: 1092.9 },
-            { date: '2024-09-12', model: 'o1-preview', horizon: 1325.7 },
-            { date: '2024-10-22', model: 'Claude 3.5 (Oct)', horizon: 1738.9 },
-            { date: '2024-12-05', model: 'o1-elicited', horizon: 2352.4 },
-            { date: '2025-02-24', model: 'Claude 3.7 Sonnet', horizon: 3253.6 },
-            { date: '2025-04-16', model: 'o3', horizon: 5530.7 },
-            { date: '2025-07-09', model: 'Grok-4', horizon: 6604.5 },
-            { date: '2025-08-07', model: 'GPT-5', horizon: 8239.1 }
+            { date: '2019-02-14', model: 'GPT-2', horizon: 0.054 },
+            { date: '2020-05-28', model: 'davinci-002', horizon: 0.144 },
+            { date: '2022-03-15', model: 'GPT-3.5 Turbo Instruct', horizon: 0.599 },
+            { date: '2023-03-14', model: 'GPT-4', horizon: 3.987 },
+            { date: '2023-11-06', model: 'GPT-4 1106', horizon: 4.045 },
+            { date: '2024-03-04', model: 'Claude 3 Opus', horizon: 3.952 },
+            { date: '2024-04-09', model: 'GPT-4 Turbo', horizon: 3.733 },
+            { date: '2024-05-13', model: 'GPT-4o', horizon: 6.991 },
+            { date: '2024-06-20', model: 'Claude 3.5 Sonnet', horizon: 11.395 },
+            { date: '2024-09-12', model: 'o1-preview', horizon: 20.327 },
+            { date: '2024-10-22', model: 'Claude 3.5 Sonnet (Oct)', horizon: 20.523 },
+            { date: '2024-12-05', model: 'o1', horizon: 38.832 },
+            { date: '2025-02-24', model: 'Claude 3.7 Sonnet', horizon: 60.389 },
+            { date: '2025-04-16', model: 'o3', horizon: 119.733 },
+            { date: '2025-05-22', model: 'Claude 4 Opus', horizon: 100.366 },
+            { date: '2025-08-05', model: 'Claude 4.1 Opus', horizon: 100.472 },
+            { date: '2025-08-07', model: 'GPT-5', horizon: 203.013 },
+            { date: '2025-11-18', model: 'Gemini 3 Pro', horizon: 224.326 },
+            { date: '2025-11-19', model: 'GPT-5.1-Codex-Max', horizon: 223.715 },
+            { date: '2025-11-24', model: 'Claude Opus 4.5', horizon: 292.995 },
+            { date: '2025-12-11', model: 'GPT-5.2', horizon: 352.249 },
+            { date: '2026-02-05', model: 'Claude Opus 4.6', horizon: 718.807 },
+            { date: '2026-02-05', model: 'GPT-5.3-Codex', horizon: 349.531 },
+            { date: '2026-02-19', model: 'Gemini 3.1 Pro', horizon: 384.147 },
+            { date: '2026-03-05', model: 'GPT-5.4', horizon: 341.735 },
+            { date: '2026-04-07', model: 'Claude Mythos Preview (early)', horizon: 1044.78 }
         ];
+
+        // METR: measurements above 16 hours (960 min) are unreliable with the current task suite.
+        // Those points are drawn hollow and excluded from the regression, as METR does for its doubling time.
+        const UNRELIABLE_ABOVE = 960;
 
         const MS_PER_MONTH = 1000 * 60 * 60 * 24 * 30.44;
         const DEFAULT_MAX = new Date('2026-12-31').getTime();
@@ -48,7 +66,7 @@
         // Least-squares fit of log2(horizon) against time (in months).
         // The slope is doublings per month, so 1/slope is the doubling time.
         function fitRegression() {
-            const pts = historicalData.map(d => ({
+            const pts = historicalData.filter(d => d.horizon <= UNRELIABLE_ABOVE).map(d => ({
                 t: new Date(d.date).getTime() / MS_PER_MONTH,
                 y: Math.log2(d.horizon)
             }));
@@ -91,6 +109,7 @@
         let chart;
 
         function formatHorizon(minutes) {
+            if (minutes < 1) return Math.round(minutes * 60) + ' sec';
             if (minutes >= 525600) return (minutes / 525600).toFixed(1) + ' years';
             if (minutes >= 43200) return (minutes / 43200).toFixed(1) + ' months';
             if (minutes >= 10080) return (minutes / 10080).toFixed(1) + ' weeks';
@@ -105,15 +124,17 @@
             const historicalPoints = historicalData.map(d => ({
                 x: new Date(d.date).getTime(),
                 y: d.horizon,
-                model: d.model
+                model: d.model,
+                unreliable: d.horizon > UNRELIABLE_ABOVE
             }));
 
             const datasets = [
                 {
                     label: 'Frontier Models (METR Data)',
                     data: historicalPoints,
-                    backgroundColor: 'rgba(39, 174, 96, 0.8)',
+                    backgroundColor: ctx => ctx.raw && ctx.raw.unreliable ? 'white' : 'rgba(39, 174, 96, 0.8)',
                     borderColor: 'rgba(39, 174, 96, 1)',
+                    borderWidth: 2,
                     pointRadius: 6,
                     pointHoverRadius: 9,
                     showLine: false
@@ -150,7 +171,7 @@
                         },
                         subtitle: {
                             display: true,
-                            text: 'Source: METR (Model Evaluation and Threat Research), March 2025',
+                            text: 'Source: METR Time Horizon 1.1 (updated Sept 2026). Hollow points exceed 16 hours and are unreliable.',
                             font: { size: 11, style: 'italic' },
                             color: '#666'
                         },
@@ -169,10 +190,12 @@
                                 label: function(context) {
                                     const date = new Date(context.parsed.x);
                                     const horizon = context.parsed.y;
-                                    return [
+                                    const lines = [
                                         `Date: ${date.toLocaleDateString('en-US', { year: 'numeric', month: 'short' })}`,
                                         `Horizon: ${formatHorizon(horizon)}`
                                     ];
+                                    if (context.raw.unreliable) lines.push('Above 16 hrs: unreliable (METR)');
+                                    return lines;
                                 }
                             }
                         }
@@ -200,7 +223,7 @@
                                 text: 'Task Completion Horizon (50% Success)',
                                 font: { size: 13, weight: 'bold' }
                             },
-                            min: currentScale === 'logarithmic' ? 1 : 0,
+                            min: currentScale === 'logarithmic' ? 0.01 : 0,
                             grid: { color: 'rgba(0,0,0,0.1)' },
                             ticks: {
                                 callback: function(value) {

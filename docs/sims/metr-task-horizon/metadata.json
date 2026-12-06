@@ -1,6 +1,6 @@
 {
-  "title": "METR Task Horizon Growth",
-  "description": "Interactive visualization of AI task completion capabilities from 2019-2030, showing the 7-month doubling time discovered by METR research.",
+  "title": "AI Task Completion Time Doubling Every 5-7 Months",
+  "description": "Interactive visualization of AI task completion capabilities showing the 5-7 month doubling time in METR's Time Horizon 1.1 data, with an optional regression extrapolation to 2030.",
   "subject": "Mathematics",
   "topic": "METR Task Horizon Growth",
   "gradeLevel": "6-12",
