@@ -197,7 +197,7 @@ Power this large demands guardrails. Open questions the OER community must own:
 - Open standards (**xAPI / LRS**), a shared **learning graph**, and reusable **skills** are the infrastructure
 - Try it yourself: *"Use Dan McCreary's Claude Skills to build me a textbook from this course description."*
 
-**Because every child on Earth can be Nell.**
+**Because every child on Earth can be Nell from Diamond Age.**
 
 **Thank You!**
 
