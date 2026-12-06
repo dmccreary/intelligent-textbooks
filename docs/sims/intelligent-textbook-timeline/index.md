@@ -1,6 +1,6 @@
 ---
 title: History of Intelligent Textbooks & Interactive Learning Timeline
-description: An interactive vis-timeline tracing the key ideas behind intelligent textbooks, MicroSims, and interactive digital learning — from Piaget's constructivism and knowledge spaces through generative AI, Claude Code, and the 100th open intelligent textbook. Filter by Theory of Learning, Learning Graphs, Generative AI, and Science Fiction.
+description: An interactive vis-timeline tracing the key ideas behind intelligent textbooks, MicroSims, and interactive digital learning — from Piaget's constructivism, the Dynabook, and knowledge spaces through generative AI, Claude Code, and the 100th open intelligent textbook. Filter by Theory of Learning, Learning Graphs, Generative AI, and Science Fiction.
 image: sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
 og:image: /sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
 twitter:image: /sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
@@ -42,7 +42,7 @@ Use the filter buttons to view one of three tracks at a time:
 
 | Filter | Color | What it covers |
 |--------|-------|----------------|
-| **Theory of Learning** | Blue | How people learn: Piaget's constructivism, Bloom's Taxonomy, Vygotsky's Zone of Proximal Development, and Papert's LOGO turtle. |
+| **Theory of Learning** | Blue | How people learn: Piaget's constructivism, Bloom's Taxonomy, Alan Kay's Dynabook, Vygotsky's Zone of Proximal Development, Papert's LOGO turtle, and Wiley's 5Rs of open educational resources. |
 | **Learning Graphs** | Green | The mathematics of concept dependencies: Knowledge Space Theory, ALEKS, Wikipedia's hyperlinked knowledge, and graph-based learning paths. |
 | **Generative AI** | Amber | AI that authors learning content: GPT-2, ChatGPT, Claude Code, Claude Code Skills, the MicroSims paper, and the 100th intelligent textbook. |
 | **Science Fiction** | Purple | Imagined futures that inspired the field: Asimov's *The Fun They Had* and Neal Stephenson's *The Diamond Age*. |
@@ -63,31 +63,33 @@ The category filter buttons themselves carry the track colors, so they double as
 
 1. **1936 — Jean Piaget's Constructivism.** Learning as active model-building, not passive reception.
 2. **1956 — Bloom's Taxonomy.** A ladder of cognitive objectives whose upper rungs (analyze, evaluate, create) define critical thinking.
-3. **1978 — Vygotsky's Zone of Proximal Development.** The theory behind scaffolding learners just beyond what they can do alone.
-4. **1980 — Seymour Papert's *Mindstorms* and the LOGO Turtle.** Children program the computer rather than the reverse.
+3. **Aug 1972 — Alan Kay's Dynabook.** A portable, interactive "personal computer for children of all ages" — the original vision of a dynamic, simulation-rich book.
+4. **1978 — Vygotsky's Zone of Proximal Development.** The theory behind scaffolding learners just beyond what they can do alone.
+5. **1980 — Seymour Papert's *Mindstorms* and the LOGO Turtle.** Children program the computer rather than the reverse.
+6. **2014 — David Wiley's 5R model of OER.** The rights to Retain, Reuse, Revise, Remix, and Redistribute — the definition of "open" behind open intelligent textbooks.
 
 ### Learning Graphs
 
-5. **1985 — Knowledge Space Theory (Doignon & Falmagne).** A mathematical map of prerequisite dependencies — the ancestor of the learning graph.
-6. **1996 — ALEKS.** Knowledge Space Theory deployed as a real adaptive, mastery-based learning system.
-7. **Jan 15, 2001 — Wikipedia launches.** A free, hyperlinked graph of interconnected concepts and the reference layer beneath open textbooks.
-8. **Oct 2019 — McCreary, *Lost in [Knowledge] Space*.** Graph databases for personalized learning paths.
+7. **1985 — Knowledge Space Theory (Doignon & Falmagne).** A mathematical map of prerequisite dependencies — the ancestor of the learning graph.
+8. **1996 — ALEKS.** Knowledge Space Theory deployed as a real adaptive, mastery-based learning system.
+9. **Jan 15, 2001 — Wikipedia launches.** A free, hyperlinked graph of interconnected concepts and the reference layer beneath open textbooks.
+10. **Oct 2019 — McCreary, *Lost in [Knowledge] Space*.** Graph databases for personalized learning paths.
 
 ### Science Fiction
 
-9. **1951 — Isaac Asimov's *The Fun They Had*.** Perhaps the earliest depiction of a "mechanical teacher" that adjusts each lesson to the child's age and ability.
-10. **1995 — Neal Stephenson's *The Diamond Age*.** Fiction imagines the "Young Lady's Illustrated Primer," an AI-powered adaptive intelligent textbook.
+11. **1951 — Isaac Asimov's *The Fun They Had*.** Perhaps the earliest depiction of a "mechanical teacher" that adjusts each lesson to the child's age and ability.
+12. **1995 — Neal Stephenson's *The Diamond Age*.** Fiction imagines the "Young Lady's Illustrated Primer," an AI-powered adaptive intelligent textbook.
 
 ### Generative AI
 
-11. **Feb 2019 — OpenAI releases GPT-2.** The first large language model to generate fluent educational content.
-12. **Nov 2022 — ChatGPT launches.** Conversational generative AI reaches millions of learners.
-13. **Nov 2023 — McCreary & Lockhart, *Micro-Simulations for Education*.** Generative AI plus p5.js to author MicroSims.
-14. **Nov 2024 — McCreary, *Five Levels of Intelligent Textbooks*.** A maturity model from static print to autonomous AI tutors.
-15. **Feb 2025 — Anthropic launches Claude Code.** An agent that can build and deploy entire intelligent-textbook sites.
-16. **Oct 2025 — Claude Code Skills.** Portable, reusable workflows for reliable content generation.
-17. **Nov 2025 — MicroSims framework paper (arXiv:2511.19864).** The first formal framework for AI-generated educational simulations.
-18. **Jun 1, 2026 — The 100th open intelligent textbook.** AI-assisted authoring becomes reproducible at scale.
+13. **Feb 2019 — OpenAI releases GPT-2.** The first large language model to generate fluent educational content.
+14. **Nov 2022 — ChatGPT launches.** Conversational generative AI reaches millions of learners.
+15. **Nov 2023 — McCreary & Lockhart, *Micro-Simulations for Education*.** Generative AI plus p5.js to author MicroSims.
+16. **Nov 2024 — McCreary, *Five Levels of Intelligent Textbooks*.** A maturity model from static print to autonomous AI tutors.
+17. **Feb 2025 — Anthropic launches Claude Code.** An agent that can build and deploy entire intelligent-textbook sites.
+18. **Oct 2025 — Claude Code Skills.** Portable, reusable workflows for reliable content generation.
+19. **Nov 2025 — MicroSims framework paper (arXiv:2511.19864).** The first formal framework for AI-generated educational simulations.
+20. **Jun 1, 2026 — The 100th open intelligent textbook.** AI-assisted authoring becomes reproducible at scale.
 
 ## Lesson Plan
 

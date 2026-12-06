@@ -28,6 +28,15 @@ document.addEventListener('DOMContentLoaded', function () {
           significance: `A classification of learning objectives rising from lower-order recall up through apply, analyze, evaluate, and create. It gave educators a shared vocabulary for designing higher-order thinking.`,
           conn: `Its upper levels — analyze, evaluate, create — are the definition of critical thinking, and still guide how intelligent-textbook questions are written today.` },
 
+        { id: 19, cat: 'Theory of Learning',
+          content: "Kay's Dynabook",
+          start: '1972-08-01',
+          title: "Alan Kay — The Dynabook Vision (1972)",
+          by: 'Alan Kay (Xerox PARC)',
+          significance: `In <em>A Personal Computer for Children of All Ages</em>, Alan Kay described the Dynabook: a portable, networked, book-sized computer on which children could read, write, draw, and build simulations. Building on Piaget and Papert, he imagined the computer as a dynamic, interactive medium for learning rather than a faster printing press.`,
+          conn: `The Dynabook is the original vision of an interactive, simulation-rich textbook — a book that learners explore, modify, and program rather than just read.`,
+          link: 'https://en.wikipedia.org/wiki/Dynabook' },
+
         { id: 3, cat: 'Theory of Learning',
           content: "Vygotsky's ZPD",
           start: '1978-01-01',
@@ -43,6 +52,15 @@ document.addEventListener('DOMContentLoaded', function () {
           by: 'Seymour Papert',
           significance: `<em>Mindstorms: Children, Computers, and Powerful Ideas</em> introduced constructionism and the LOGO turtle. Children programmed a turtle to draw shapes, learning geometry and logic by teaching the computer instead of being taught by it. (LOGO was first created in 1967.)`,
           conn: `Papert insisted the child should program the computer, not the reverse — the founding spirit of MicroSims and interactive critical-thinking tools.` },
+
+        { id: 20, cat: 'Theory of Learning',
+          content: "Wiley's 5Rs",
+          start: '2014-03-05',
+          title: "David Wiley — The 5R Model of Open Educational Resources (2014)",
+          by: 'David Wiley',
+          significance: `Wiley's 2014 essay <em>The Access Compromise and the 5th R</em> added <em>Retain</em> to his earlier four permissions, completing the 5Rs: the rights to Retain, Reuse, Revise, Remix, and Redistribute an open educational resource. These freedoms became the working definition of "open" for OER.`,
+          conn: `The 5Rs give teachers and students permission to adapt and rebuild course materials — the legal and cultural foundation for open intelligent textbooks that anyone can improve.`,
+          link: 'https://opencontent.org/blog/archives/3221' },
 
         // ---- Learning Graphs (green) ----
         { id: 5, cat: 'Learning Graphs',

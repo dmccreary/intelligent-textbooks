@@ -107,7 +107,7 @@ Good design manages **cognitive load** — don't overwhelm a learner's working m
 
 Decades of ideas — from Piaget and knowledge spaces to generative AI — now converge.
 
-<iframe src="../../sims/intelligent-textbook-timeline/main.html" height="480px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/intelligent-textbook-timeline/main.html" height="730px" width="100%" scrolling="no"></iframe>
 
 [History of Intelligent Textbooks](../../sims/intelligent-textbook-timeline/index.md)
 
