@@ -21,7 +21,7 @@ hide:
 
 <img src="../../img/mascot/axiom-welcome.png" alt="Axiom, the intelligent textbooks mascot" style="position: fixed; left: 60px; bottom: 60px; width: 110px; height: auto; margin: 0;">
 
-<img src="./qr-code.png" alt="QR code linking to this slide deck" title="Scan to open these slides" style="position: fixed; right: 60px; bottom: 60px; width: 220px; height: 220px; margin: 0; border-radius: 6px; background: #fff; padding: 8px;">
+<img src="./qr-code.png" alt="QR code linking to this slide deck" title="Scan to open these slides" style="position: fixed; left: calc(70% + 20px); transform: translateX(-50%); bottom: 120px; width: 220px; height: 220px; margin: 0; border-radius: 6px; background: #fff; padding: 8px;">
 
 ## About Dan McCreary
 
@@ -34,17 +34,17 @@ hide:
 - Former **Head of AI at TigerGraph** (Silicon Valley)
 - Today: using GenAI and agent skills to generate **interactive intelligent textbooks**
 
-*"The key to artificial intelligence is knowledge representation."*
+*"The key to artificial intelligence is knowledge representation."* - Jeff Hawkins
 
 ## The Worldwide Need for OER
 
-How would the world change if a 12-year-old girl in a remote village had access to the **same quality** of education as every student at MIT?
+How would the world change if a 12-year-old girl in a remote village in Africa had access to the **same quality** of education as every student at MIT?
 
 - Most of the world's learners **cannot afford** commercial textbooks — often **US $200+** each
 - Printed books are **static** (printed in 2019, still used in 2026) and usually **one language**
 - OER removed the **cost** barrier for open content worldwide
 - AI can now remove the **personalization** barrier
-- The mission: ultra-high-quality, hyper-personalized learning — **free for every child on Earth**
+- My mission: ultra-high-quality, hyper-personalized learning using interactive intelligent textbooka — **free for every child on Earth**
 
 ## OER's Foundation: The 5 Rs (and a Proposed 6th)
 
@@ -195,7 +195,7 @@ Power this large demands guardrails. Open questions the OER community must own:
 - OER removed the **cost** barrier; AI removes the **personalization** barrier
 - The next OER is **integrated, community-governed, and intelligent** — not just a repository
 - Open standards (**xAPI / LRS**), a shared **learning graph**, and reusable **skills** are the infrastructure
-- Try it yourself: *"Use Dan McCreary's Claude Skills to build me a textbook from this course description."*
+- Try it yourself: *"Use Dan McCreary's iBook Skills to generate me a textbook from this course description."*
 
 **Because every child on Earth can be Nell from Diamond Age.**
 

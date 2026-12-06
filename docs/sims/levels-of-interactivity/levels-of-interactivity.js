@@ -1,11 +1,14 @@
 // Levels of Interactivity in Intelligent Textbooks MicroSim
 // Dan McCreary
 // May 16th, 2025
+// Adds a progress bar (one segment per level the learner has explored) and a
+// pair of confetti cannons that fire when all six levels have been explored.
 // Canvas dimensions
 
 let canvasWidth = 500;
-let drawHeight = 500;
-let canvasHeight = drawHeight;
+let drawHeight = 500;            // pyramid + info box area
+let progressAreaHeight = 90;     // extra room below for the progress bar
+let canvasHeight = drawHeight + progressAreaHeight;
 let margin = 25;
 let defaultTextSize = 16;
 
@@ -67,12 +70,31 @@ let levels = [
 
 let hoveredLevel = -1; // -1 means no level hovered
 
+// Concept progress tracking
+let explored = new Array(levels.length).fill(false); // has the learner explored level i?
+let segFill = new Array(levels.length).fill(0);      // animated 0..1 fill of each segment
+let hoverStart = 0;      // millis() when the current hover began
+const DWELL_MS = 700;    // hover this long (or click/tap) to count a level as explored
+let celebrated = false;  // true once the confetti has fired
+let resetButton;
+
+// Confetti cannons
+let confetti = [];
+let cannonRecoil = [0, 0]; // [left, right]
+const CONFETTI_EXTRA = ['#FF69B4', '#00bcd4'];
+
 function setup() {
   // Create a canvas to match the parent container's size
   updateCanvasSize();
   const canvas = createCanvas(containerWidth, containerHeight);
   canvas.parent(document.querySelector('main'));
   textSize(defaultTextSize);
+
+  // Reset button (built-in p5 control) below the canvas
+  resetButton = createButton('Reset progress');
+  resetButton.parent(document.querySelector('main'));
+  resetButton.style('margin', '6px 10px');
+  resetButton.mousePressed(resetProgress);
   
   describe('An interactive infographic showing the six levels of interactivity in intelligent textbooks arranged in a pyramid with the most advanced levels at the top. Hover over each level to see more details.', LABEL);
 }
@@ -83,7 +105,7 @@ function draw() {
   fill('aliceblue');
   stroke('silver');
   strokeWeight(1);
-  rect(0, 0, canvasWidth, drawHeight);
+  rect(0, 0, canvasWidth, canvasHeight);
   
   // Title
   fill('black');
@@ -103,8 +125,218 @@ function draw() {
     fill('#555555');
     textSize(min(16, containerWidth * 0.035));
     textAlign(CENTER, CENTER);
-    text("Hover over a level to see details", canvasWidth/2, drawHeight/2 + 140);
+    text("Hover over or tap each level to explore it", canvasWidth/2, drawHeight/2 + 140);
   }
+
+  // Count a level as explored once the learner has dwelled on it long enough
+  if (hoveredLevel !== -1 && !explored[hoveredLevel] && millis() - hoverStart >= DWELL_MS) {
+    markExplored(hoveredLevel);
+  }
+
+  drawProgressBar();
+  updateAndDrawConfetti();
+}
+
+// ---------------------------------------------------------------------------
+// Concept progress bar
+// ---------------------------------------------------------------------------
+
+function cannonSize() {
+  return containerWidth < 400 ? 30 : 40;
+}
+
+function progressBarY() {
+  return canvasHeight - 36;
+}
+
+function drawProgressBar() {
+  const L = cannonSize();
+  const sideMargin = L * 1.8;          // leave room for the cannons on both sides
+  const barX = sideMargin;
+  const barW = canvasWidth - sideMargin * 2;
+  const barH = 18;
+  const barY = progressBarY();
+  const n = levels.length;
+  const segW = barW / n;
+  const count = explored.filter(Boolean).length;
+  const done = count === n;
+  const r = barH / 2;
+
+  // Label above the bar
+  textSize(constrain(containerWidth * 0.028, 12, 15));
+  fill(done ? '#1a7f37' : 'black');
+  noStroke();
+  textAlign(CENTER, BOTTOM);
+  text(done ? `All ${n} levels explored - well done!`
+            : `Levels explored: ${count} of ${n}`,
+       canvasWidth / 2, barY - 5);
+
+  // Track
+  noStroke();
+  fill(225);
+  rect(barX, barY, barW, barH, r);
+
+  // One segment per level (Level 1 at left), filled with that level's color
+  for (let i = 0; i < n; i++) {
+    const target = explored[i] ? 1 : 0;
+    segFill[i] = lerp(segFill[i], target, 0.15);
+    if (abs(segFill[i] - target) < 0.005) segFill[i] = target;
+    if (segFill[i] > 0) {
+      const full = segFill[i] >= 1;
+      fill(levels[i].color);
+      noStroke();
+      rect(barX + i * segW, barY, segW * segFill[i], barH,
+           i === 0 ? r : 0,
+           (i === n - 1 && full) ? r : 0,
+           (i === n - 1 && full) ? r : 0,
+           i === 0 ? r : 0);
+    }
+  }
+
+  // Segment dividers
+  stroke('white');
+  strokeWeight(2);
+  for (let i = 1; i < n; i++) {
+    line(barX + i * segW, barY, barX + i * segW, barY + barH);
+  }
+
+  // Segment labels (L1..L6)
+  textSize(11);
+  textAlign(CENTER, CENTER);
+  noStroke();
+  for (let i = 0; i < n; i++) {
+    fill(explored[i] ? levels[i].textColor : '#888');
+    text('L' + (i + 1), barX + i * segW + segW / 2, barY + barH / 2 + 1);
+  }
+
+  // Outline
+  noFill();
+  stroke(done ? '#1a7f37' : '#999');
+  strokeWeight(1.5);
+  rect(barX, barY, barW, barH, r);
+  noStroke();
+}
+
+function markExplored(i) {
+  if (explored[i]) return;
+  explored[i] = true;
+  if (!celebrated && explored.every(Boolean)) {
+    celebrated = true;
+    fireConfetti();
+  }
+}
+
+function resetProgress() {
+  explored.fill(false);
+  celebrated = false;
+  confetti = [];
+  cannonRecoil = [0, 0];
+  hoverStart = millis();
+}
+
+// ---------------------------------------------------------------------------
+// Confetti cannons
+// ---------------------------------------------------------------------------
+
+// Position and aim of each cannon: 0 = left, 1 = right. Both aim up and inward.
+function cannonPose(side) {
+  const L = cannonSize();
+  const y = progressBarY() + 9; // vertically centered on the progress bar
+  return side === 0
+    ? { x: L * 0.9,                y: y, angle: radians(-60) }
+    : { x: canvasWidth - L * 0.9,  y: y, angle: radians(-120) };
+}
+
+function drawCannon(side, armed) {
+  const L = cannonSize();
+  const c = cannonPose(side);
+  const recoil = cannonRecoil[side] * L * 0.25;
+
+  push();
+  translate(c.x, c.y);
+  rotate(c.angle);
+  translate(-recoil, 0);
+  noStroke();
+  // barrel (flares toward the mouth)
+  fill(armed ? '#444' : '#aaa');
+  quad(-L * 0.3, -L * 0.28, L * 0.7, -L * 0.4, L * 0.7, L * 0.4, -L * 0.3, L * 0.28);
+  // muzzle ring
+  fill(armed ? 'gold' : '#ccc');
+  rect(L * 0.62, -L * 0.45, L * 0.14, L * 0.9, 3);
+  pop();
+
+  // wheel
+  push();
+  translate(c.x, c.y);
+  noStroke();
+  fill(armed ? '#8B5A2B' : '#bbb');
+  circle(0, L * 0.1, L * 0.7);
+  fill(armed ? '#d9a066' : '#ddd');
+  circle(0, L * 0.1, L * 0.25);
+  pop();
+}
+
+function fireConfetti() {
+  const palette = levels.map(l => l.color).concat(CONFETTI_EXTRA);
+  const L = cannonSize();
+  for (let side = 0; side < 2; side++) {
+    const c = cannonPose(side);
+    cannonRecoil[side] = 1;
+    const mouthX = c.x + cos(c.angle) * L * 0.75;
+    const mouthY = c.y + sin(c.angle) * L * 0.75;
+    for (let n = 0; n < 100; n++) {
+      const a = c.angle + radians(random(-24, 24));
+      const speed = random(8, 20);
+      confetti.push({
+        x: mouthX, y: mouthY,
+        vx: cos(a) * speed, vy: sin(a) * speed,
+        w: random(6, 11), h: random(4, 7),
+        rot: random(TWO_PI), vrot: random(-0.3, 0.3),
+        flip: random(TWO_PI), vflip: random(0.1, 0.35),
+        color: random(palette),
+        delay: floor(random(0, 12)) // frames; staggers the burst
+      });
+    }
+  }
+}
+
+function updateAndDrawConfetti() {
+  const dt = constrain(deltaTime / 16.667, 0.5, 2); // normalize to 60 fps
+
+  // Cannons: armed (colored) once every level has been explored
+  const armed = explored.every(Boolean);
+  for (let side = 0; side < 2; side++) {
+    cannonRecoil[side] = max(0, cannonRecoil[side] - 0.06 * dt);
+    drawCannon(side, armed);
+  }
+
+  rectMode(CENTER);
+  noStroke();
+  for (let i = confetti.length - 1; i >= 0; i--) {
+    const p = confetti[i];
+    if (p.delay > 0) { p.delay -= dt; continue; }
+
+    p.vy += 0.28 * dt;              // gravity
+    p.vx *= pow(0.99, dt);          // air drag
+    p.vy *= pow(0.99, dt);
+    p.x += p.vx * dt;
+    p.y += p.vy * dt;
+    p.rot += p.vrot * dt;
+    p.flip += p.vflip * dt;
+
+    if (p.y > canvasHeight + 20) {
+      confetti.splice(i, 1);
+      continue;
+    }
+
+    push();
+    translate(p.x, p.y);
+    rotate(p.rot);
+    fill(p.color);
+    rect(0, 0, p.w * abs(cos(p.flip)) + 1, p.h); // width squashes to mimic fluttering
+    pop();
+  }
+  rectMode(CORNER);
 }
 
 function drawLevelsPyramid() {
@@ -241,20 +473,42 @@ function drawLevelDetails() {
   text(level.description, detailsX + 10, descY, detailsWidth - 20, detailsHeight - (descY - detailsY) + 40);
 }
 
-function mouseMoved() {
-  // Reset hover state
-  hoveredLevel = -1;
-  
-  // Check if mouse is over a level
+function levelAt(px, py) {
   for (let i = 0; i < levels.length; i++) {
-    let level = levels[i];
-    
-    if (mouseX >= level.x && mouseX <= level.x + level.width &&
-        mouseY >= level.y && mouseY <= level.y + level.height) {
-      hoveredLevel = i;
-      break; // Exit loop once we find the hovered level
+    const level = levels[i];
+    if (px >= level.x && px <= level.x + level.width &&
+        py >= level.y && py <= level.y + level.height) {
+      return i;
     }
   }
+  return -1;
+}
+
+function mouseMoved() {
+  const prev = hoveredLevel;
+  hoveredLevel = levelAt(mouseX, mouseY);
+  if (hoveredLevel !== prev) {
+    hoverStart = millis();
+  }
+}
+
+function mousePressed() {
+  const i = levelAt(mouseX, mouseY);
+  if (i !== -1) {
+    hoveredLevel = i;
+    markExplored(i);
+  }
+}
+
+function touchStarted() {
+  const i = levelAt(mouseX, mouseY);
+  if (i !== -1) {
+    hoveredLevel = i;
+    hoverStart = millis();
+    markExplored(i);
+    return false; // prevent default only when a level was tapped
+  }
+  // let taps elsewhere (e.g. the Reset button) behave normally
 }
 
 function windowResized() {
