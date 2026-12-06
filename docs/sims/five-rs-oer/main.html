@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="sim-title">David Wiley's Five Rs Model</header>
     <main class="container">
         <div class="diagram-panel">
             <div class="mermaid">
@@ -48,6 +49,13 @@ flowchart TD
                 <div class="legend-item"><div class="legend-dot" style="background:#2563eb"></div>Wiley's original 5Rs</div>
                 <div class="legend-item"><div class="legend-dot dashed"></div>Proposed 6th R (Regenerate)</div>
             </div>
+            <div class="progress" id="progress">
+                <div class="progress-row">
+                    <span class="progress-label">Boxes explored</span>
+                    <span class="progress-count"><span id="clicked-count">0</span> / <span id="clicked-total">7</span></span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+            </div>
             <h3>Step Details</h3>
             <div id="detail">
                 <p class="detail-placeholder">Hover a step for a quick tip. Click a step in the diagram to read the full explanation here.</p>
@@ -56,6 +64,7 @@ flowchart TD
     </main>
 
     <div id="tooltip"></div>
+    <canvas id="confetti-canvas"></canvas>
 
     <!-- Node information data for this diagram -->
     <script>
@@ -75,7 +84,7 @@ flowchart TD
             'Reuse': {
                 title: 'Reuse',
                 hover: 'Use the content in many different ways.',
-                detail: 'Reuse means the content can be used as-is in a wide variety of contexts without asking permission first. Example: teaching a class using the textbook, posting it on a learning management system, or printing copies for students.',
+                detail: 'Reuse means the content can be used as-is in a wide variety of contexts without asking permission first. Example: teaching a class using the textbook, posting it on a learning management system, or printing copies for students.<br><br>Because you cannot reuse what you cannot find, a large focus should be placed on the metadata that describes any resource such as a microsim.',
                 sixth: false
             },
             'Revise': {

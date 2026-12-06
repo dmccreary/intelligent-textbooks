@@ -30,6 +30,11 @@
             padding: 2px 9px; font-size: 12px; border-radius: 12px; cursor: pointer;
             border: 2px solid transparent; user-select: none;
         }
+        #right { margin-left: auto; display: flex; align-items: center; gap: 14px; font-size: 13px; color: #234; }
+        #count b { font-size: 15px; }
+        #all-wrap { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; user-select: none; }
+        #all-cb { width: 16px; height: 16px; cursor: pointer; }
+        #legend { flex-basis: 100%; }
         .chip.off { opacity: 0.3; text-decoration: line-through; }
 
         #graph-wrap { position: relative; flex: 1; min-height: 0; }
@@ -53,6 +58,10 @@
         <input id="search" type="text" placeholder="Find concept..." list="concept-list" autocomplete="off">
         <datalist id="concept-list"></datalist>
         <button class="btn" id="fit-btn">Fit</button>
+        <div id="right">
+            <span id="count"></span>
+            <label id="all-wrap"><input type="checkbox" id="all-cb" checked><span id="all-label">Uncheck all</span></label>
+        </div>
         <div id="legend"></div>
     </div>
     <div id="graph-wrap">
@@ -66,6 +75,7 @@
 (function () {
     let network, nodes, edges, rawNodes = [], rawEdges = [], groups = {};
     const visible = new Set();
+    const chips = {};
     let selected = null;
 
     // Sizing by Concept Impact Score (CIS): log-scaled so hubs stand out
@@ -161,6 +171,7 @@
         const el = document.getElementById('legend');
         Object.entries(groups).forEach(([id, g]) => {
             const chip = document.createElement('span');
+            chips[id] = chip;
             chip.className = 'chip';
             chip.style.background = g.color;
             chip.style.color = (g.font && g.font.color) || 'black';
@@ -168,17 +179,36 @@
             chip.title = 'Click to show or hide this category';
             chip.onclick = () => {
                 if (visible.has(id)) visible.delete(id); else visible.add(id);
-                chip.classList.toggle('off', !visible.has(id));
                 applyVisibility();
             };
             el.appendChild(chip);
         });
+        document.getElementById('all-cb').addEventListener('change', e => {
+            // Checked -> show every category; unchecked -> hide every category.
+            Object.keys(groups).forEach(id => e.target.checked ? visible.add(id) : visible.delete(id));
+            applyVisibility();
+        });
+        syncControls();
+    }
+
+    // Keep chips, the count and the Uncheck-all checkbox in step with `visible`.
+    function syncControls() {
+        const total = rawNodes.length;
+        const shown = rawNodes.filter(n => visible.has(n.group)).length;
+        Object.entries(chips).forEach(([id, chip]) => chip.classList.toggle('off', !visible.has(id)));
+        document.getElementById('count').innerHTML = `<b>${shown}</b> of ${total} concepts`;
+        const cb = document.getElementById('all-cb');
+        const allOn = visible.size === Object.keys(groups).length;
+        cb.checked = visible.size > 0;
+        cb.indeterminate = visible.size > 0 && !allOn;
+        document.getElementById('all-label').textContent = visible.size > 0 ? 'Uncheck all' : 'Check all';
     }
 
     function applyVisibility() {
         const ok = new Set(rawNodes.filter(n => visible.has(n.group)).map(n => n.id));
         nodes.update(rawNodes.map(n => ({ id: n.id, hidden: !ok.has(n.id) })));
         edges.update(rawEdges.map((e, i) => ({ id: i, hidden: !(ok.has(e.from) && ok.has(e.to)) })));
+        syncControls();
     }
 
     // ---- search ----

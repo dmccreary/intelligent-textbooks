@@ -184,6 +184,16 @@
             transform: translateY(-2px);
         }
 
+        .nav-btn.fullscreen {
+            background: #1e88e5;
+            color: white;
+        }
+
+        .nav-btn.fullscreen:hover {
+            background: #42a5f6;
+            transform: translateY(-2px);
+        }
+
         .slide-indicator {
             font-size: 0.9em;
             color: #90a4ae;
@@ -496,6 +506,7 @@
             <button class="nav-btn prev" id="prev-btn" onclick="prevSlide()">PREV</button>
             <span class="slide-indicator" id="slide-indicator">0 / 0</span>
             <button class="nav-btn contents" onclick="showContents()">CONTENTS</button>
+            <button class="nav-btn fullscreen" id="fullscreen-btn" onclick="toggleFullscreen()">FULLSCREEN</button>
             <button class="nav-btn edit-toggle" onclick="toggleEditor()">EDIT</button>
             <button class="nav-btn next" id="next-btn" onclick="nextSlide()">NEXT</button>
         </div>
@@ -853,6 +864,33 @@
             document.getElementById('contents-modal').classList.remove('active');
         }
 
+        // Fullscreen toggle (present mode). Works when the viewer is the top
+        // page; when embedded in an iframe the host must allow fullscreen.
+        function toggleFullscreen() {
+            const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+            if (!fsEl) {
+                const el = document.documentElement;
+                const req = el.requestFullscreen || el.webkitRequestFullscreen;
+                if (req) {
+                    const result = req.call(el);
+                    if (result && result.catch) result.catch(() => {});
+                }
+            } else {
+                const exit = document.exitFullscreen || document.webkitExitFullscreen;
+                if (exit) exit.call(document);
+            }
+        }
+
+        // Keep the button label in sync, including Esc / F11 exits.
+        function updateFullscreenLabel() {
+            const btn = document.getElementById('fullscreen-btn');
+            if (!btn) return;
+            const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+            btn.textContent = fsEl ? 'EXIT FULL' : 'FULLSCREEN';
+        }
+        document.addEventListener('fullscreenchange', updateFullscreenLabel);
+        document.addEventListener('webkitfullscreenchange', updateFullscreenLabel);
+
         // Keyboard navigation
         document.addEventListener('keydown', (e) => {
             if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
@@ -867,6 +905,12 @@
                     hideContents();
                 } else {
                     showContents();
+                }
+            } else if (e.key === 'f' || e.key === 'F') {
+                // Ignore while typing in the editor's text fields.
+                const tag = document.activeElement && document.activeElement.tagName;
+                if (tag !== 'TEXTAREA' && tag !== 'INPUT') {
+                    toggleFullscreen();
                 }
             }
         });

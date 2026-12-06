@@ -6,7 +6,7 @@ hide:
 
 Use this MicroSim to create an interactive tool to view the five levels of intelligent textbooks.
 
-<iframe src="./main.html" width="600px" height="500px" scrolling="no"
+<iframe src="./main.html" width="600px" height="650px" scrolling="no"
   style="overflow: hidden;"></iframe>
 
 
@@ -17,7 +17,7 @@ Use this MicroSim to create an interactive tool to view the five levels of intel
 Copy this line of HTML into your website to include this MicroSim in your class website:
 
 ```html
-<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/book-levels/main.html" height="500px" scrolling="no"
+<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/book-levels/main.html" height="650px" scrolling="no"
   style="overflow: hidden;"></iframe>
 ```
 
@@ -39,7 +39,9 @@ The MicroSim presents a visual stair-step diagram showing the five levels of int
 
 1. **Hover Interaction**: Move your cursor over any of the five colored step levels to display detailed information about that level.
 2. **Touch Interaction**: On touch devices, tap a step to see its description.
-3. **Responsive Design**: The visualization automatically adjusts to your screen size, making it accessible on various devices.
+3. **Concept Progress Bar**: The bar at the bottom tracks how many of the five levels you have explored. A level counts once you hover over it for about a second or click/tap it, and its segment fills with that level's color.
+4. **Confetti Cannons**: When all five segments are filled, the two cannons beside the progress bar fire a burst of confetti. Press **Reset progress** to start over and fire them again.
+5. **Responsive Design**: The visualization automatically adjusts to your screen size, making it accessible on various devices.
 
 ## Understanding Each Level
 
