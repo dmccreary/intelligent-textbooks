@@ -46,6 +46,21 @@ body {
     border-color: #3498db;
 }
 
+.extrap-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.extrap-label input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
 .separator {
     color: #ccc;
     padding: 0 5px;

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>METR Task Horizon Growth (2019-2030)</title>
+    <title>AI Task Completion Time Doubling Every 5-7 Months</title>
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
     <link rel="stylesheet" href="style.css">
@@ -16,7 +16,10 @@
         <button id="btnLinear" onclick="setScale('linear')">Linear</button>
         <button id="btnLog" class="active" onclick="setScale('logarithmic')">Log Scale</button>
         <span class="separator">|</span>
-        <button id="btnTrend" class="active" onclick="toggleTrend()">Show Projection</button>
+        <label class="extrap-label" for="chkExtrapolate">
+            <input type="checkbox" id="chkExtrapolate" onchange="toggleExtrapolate(this.checked)">
+            Extrapolate to 2030
+        </label>
     </div>
 
     <script>
@@ -38,26 +41,40 @@
             { date: '2025-08-07', model: 'GPT-5', horizon: 8239.1 }
         ];
 
-        // Generate projection data based on 7-month doubling
-        function generateProjection() {
-            const referenceDate = new Date('2025-08-07');
-            const referenceValue = 8239.1;
-            const doublingDays = 7 * 30.44; // 7 months in days
+        const MS_PER_MONTH = 1000 * 60 * 60 * 24 * 30.44;
+        const DEFAULT_MAX = new Date('2026-12-31').getTime();
+        const EXTRAPOLATED_MAX = new Date('2030-12-31').getTime();
 
-            const projectionData = [];
-            const startDate = new Date('2019-01-01');
-            const endDate = new Date('2030-06-01');
+        // Least-squares fit of log2(horizon) against time (in months).
+        // The slope is doublings per month, so 1/slope is the doubling time.
+        function fitRegression() {
+            const pts = historicalData.map(d => ({
+                t: new Date(d.date).getTime() / MS_PER_MONTH,
+                y: Math.log2(d.horizon)
+            }));
+            const n = pts.length;
+            const mt = pts.reduce((s, p) => s + p.t, 0) / n;
+            const my = pts.reduce((s, p) => s + p.y, 0) / n;
+            const slope = pts.reduce((s, p) => s + (p.t - mt) * (p.y - my), 0) /
+                          pts.reduce((s, p) => s + (p.t - mt) ** 2, 0);
+            return { slope, intercept: my - slope * mt, doublingMonths: 1 / slope };
+        }
 
-            for (let d = new Date(startDate); d <= endDate; d.setMonth(d.getMonth() + 2)) {
-                const daysDiff = (d - referenceDate) / (1000 * 60 * 60 * 24);
-                const doublings = daysDiff / doublingDays;
-                const value = referenceValue * Math.pow(2, doublings);
-                projectionData.push({
-                    x: new Date(d).getTime(),
-                    y: value
+        const regression = fitRegression();
+
+        // Points along the regression line from 2019 to 2030 (dashed line)
+        function generateRegressionLine() {
+            const points = [];
+            const start = new Date('2019-01-01');
+            const end = new Date(EXTRAPOLATED_MAX);
+            for (let d = new Date(start); d <= end; d.setMonth(d.getMonth() + 2)) {
+                const t = d.getTime() / MS_PER_MONTH;
+                points.push({
+                    x: d.getTime(),
+                    y: Math.pow(2, regression.intercept + regression.slope * t)
                 });
             }
-            return projectionData;
+            return points;
         }
 
         // Key milestones for annotation
@@ -70,10 +87,11 @@
         ];
 
         let currentScale = 'logarithmic';
-        let showTrend = true;
+        let extrapolate = false;
         let chart;
 
         function formatHorizon(minutes) {
+            if (minutes >= 525600) return (minutes / 525600).toFixed(1) + ' years';
             if (minutes >= 43200) return (minutes / 43200).toFixed(1) + ' months';
             if (minutes >= 10080) return (minutes / 10080).toFixed(1) + ' weeks';
             if (minutes >= 1440) return (minutes / 1440).toFixed(1) + ' days';
@@ -102,17 +120,18 @@
                 }
             ];
 
-            if (showTrend) {
+            if (extrapolate) {
                 datasets.push({
-                    label: '7-Month Doubling Projection',
-                    data: generateProjection(),
+                    label: `Regression Line (doubling every ${regression.doublingMonths.toFixed(1)} months)`,
+                    data: generateRegressionLine(),
                     borderColor: 'rgba(52, 152, 219, 0.7)',
                     backgroundColor: 'rgba(52, 152, 219, 0.1)',
                     borderWidth: 3,
                     borderDash: [10, 5],
+                    showLine: true,
                     pointRadius: 0,
                     fill: false,
-                    tension: 0.4
+                    tension: 0
                 });
             }
 
@@ -125,7 +144,7 @@
                     plugins: {
                         title: {
                             display: true,
-                            text: 'AI Task Completion Horizon: 7-Month Doubling Time',
+                            text: 'AI Task Completion Time Doubling Every 5-7 Months',
                             font: { size: 16, weight: 'bold' },
                             padding: { bottom: 10 }
                         },
@@ -145,7 +164,7 @@
                             callbacks: {
                                 title: function(context) {
                                     const point = context[0].raw;
-                                    return point.model || 'Projection';
+                                    return point.model || 'Regression Line';
                                 },
                                 label: function(context) {
                                     const date = new Date(context.parsed.x);
@@ -171,7 +190,7 @@
                                 font: { size: 13, weight: 'bold' }
                             },
                             min: new Date('2019-01-01').getTime(),
-                            max: new Date('2030-06-01').getTime(),
+                            max: extrapolate ? EXTRAPOLATED_MAX : DEFAULT_MAX,
                             grid: { color: 'rgba(0,0,0,0.05)' }
                         },
                         y: {
@@ -202,9 +221,8 @@
             createChart();
         }
 
-        function toggleTrend() {
-            showTrend = !showTrend;
-            document.getElementById('btnTrend').classList.toggle('active', showTrend);
+        function toggleExtrapolate(checked) {
+            extrapolate = checked;
             chart.destroy();
             createChart();
         }

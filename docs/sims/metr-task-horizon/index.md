@@ -1,9 +1,9 @@
 ---
-title: METR Task Horizon Growth
-description: Interactive visualization of AI task completion capabilities from 2019-2030, showing the 7-month doubling time discovered by METR research.
+title: AI Task Completion Time Doubling Every 5-7 Months
+description: Interactive visualization of AI task completion capabilities, showing the 5-7 month doubling time discovered by METR research, with an optional regression extrapolation to 2030.
 ---
 
-# METR Task Horizon Growth
+# AI Task Completion Time Doubling Every 5-7 Months
 
 An interactive chart showing the exponential growth of AI task completion capabilities, based on research from METR (Model Evaluation and Threat Research).
 
@@ -41,7 +41,7 @@ If the 7-month doubling continues:
 ## Interactive Features
 
 - **Scale Toggle**: Switch between linear and logarithmic views
-- **Projection Toggle**: Show/hide the 2030 extrapolation
+- **Extrapolate to 2030**: Check to draw the dashed least-squares regression line and extend the chart to 2030 (by default the chart ends at Dec 2026)
 - **Hover**: See model names and exact values
 
 ## Implications for Education
