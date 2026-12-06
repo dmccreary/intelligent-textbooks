@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+#
+# pre-commit — mirror each slide deck's index.md into its slides.txt.
+#
+# Why this exists
+#   The client-side slide viewer (docs/slides/slide-viewer.html) fetches a
+#   deck's raw markdown from  docs/slides/<deck>/slides.txt , while index.md
+#   is the page MkDocs/Zensical renders and lists in the nav. The two must
+#   stay byte-identical, or the viewer shows stale slides.
+#
+# Why a GIT hook (not a site-build hook)
+#   An older on_post_build hook (plugins/copy_slide_sources.py) copied the
+#   markdown at build time, but Zensical never runs mkdocs `hooks:`, so it
+#   silently did nothing in production. This runs at COMMIT time instead and
+#   writes real, committed slides.txt files. Both `mkdocs build` and
+#   `zensical build` then copy those .txt files into the site verbatim (they
+#   copy every non-.md file under docs/ as-is), so it works identically under
+#   Zensical — nothing here depends on the site builder.
+#
+# What it does
+#   For every deck whose index.md is staged in this commit, copy the STAGED
+#   index.md over its sibling slides.txt and stage it, so they never drift.
+#   index.md is the source of truth; a hand-edited slides.txt is overwritten.
+
+set -eu
+
+cd "$(git rev-parse --show-toplevel)"
+
+while IFS= read -r index; do
+    [ -n "$index" ] || continue
+    slides="${index%index.md}slides.txt"
+    tmp="$(mktemp)"
+    if git show ":$index" > "$tmp"; then
+        mv "$tmp" "$slides"
+        git add "$slides"
+        echo "pre-commit: mirrored $index -> $slides"
+    else
+        rm -f "$tmp"
+        echo "pre-commit: ERROR reading staged $index" >&2
+        exit 1
+    fi
+done < <(git diff --cached --name-only --diff-filter=ACM \
+           | grep -E '^docs/slides/[^/]+/index\.md$' || true)
+
+exit 0
