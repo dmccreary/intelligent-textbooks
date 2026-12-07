@@ -235,11 +235,12 @@ Power this immense demands guardrails. Open questions the OER community must own
 ## Conclusion and Call to Action
 
 - OER removed the **cost** barrier; AI removes the **personalization** barrier
-- The next OER is **integrated, community-governed, and intelligent** — not just a repository
-- Open standards (**xAPI / LRS**), a shared **learning graph**, and reusable **skills** are the infrastructure
-- Try it yourself: *"Use Dan McCreary's iBook Skills to generate me a textbook from this course description."*
+- The next OER is **intelligent, integrated, community-governed, and continuously improving** — not just a repository
+- Open standards (**xAPI / LRS**), a shared **learning graph**, and reusable **AI Agent skills** are the infrastructure
+- Education organizations will be evaluated on quality of their textbook generation skill library
+- Try it yourself: *"Clone Dan McCreary's iBook-skills repo to generate me a textbook from this course description..."*
 
-**Because every child on Earth can be Nell from Diamond Age and deserves an AI Primer.**
+**Because every child on Earth can be Nell from Diamond Age. All children deserve an AI Primer that customizes every page, infographic and MicroSim to their learning needs.**
 
 **Thank You!**
  Dan McCreary
