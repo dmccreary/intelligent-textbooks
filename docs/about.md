@@ -13,7 +13,7 @@ store any student personal data so the text can adaptive to their needs.
 
 If you are new to the book generation process, we strongly suggest you use the following infographic MicroSim workflow to get a feeling of how we generate content but always keep humans in the loop to guide content generation process.
 
-<iframe src="../sims/book-gen-workflow/main.html" height="610px" scrolling="no"
+<iframe src="../sims/book-gen-workflow/main.html" height="604px" scrolling="no"
   style="overflow: hidden;"></iframe>
 
 ## The Inspiration for the Intelligent Textbook Project

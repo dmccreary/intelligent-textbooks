@@ -1,5 +1,84 @@
 {
+  "title": "SAM: Successive Approximation Model Process",
+  "description": "Interactive visualization of the Successive Approximation Model (SAM), an agile instructional design approach. Watch how quality improves through iterative cycles of design and development, with rapid prototyping and continuous stakeholder feedback replacing traditional linear processes.",
+  "creator": "Dan McCreary",
+  "date": "2025-10-21",
+  "subject": [
+    "instructional design",
+    "Successive Approximation Model",
+    "SAM",
+    "ADDIE",
+    "agile design",
+    "iterative development"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/sam-process/",
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Identify, Explain, Describe",
+  "completion_status": "implemented",
+  "canvasHeight": 670,
+  "educational": {
+    "audience": "Instructional designers, instructors and training developers",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive process diagram",
+    "typicalAgeRange": "18-"
+  },
+  "pedagogical": {
+    "pattern": "assessment",
+    "bloomAlignment": [
+      "understand",
+      "apply",
+      "analyze"
+    ],
+    "bloomVerbs": [
+      "classify",
+      "compare",
+      "describe",
+      "explain",
+      "summarize"
+    ],
+    "pacing": "self-paced",
+    "supportsPrediction": false,
+    "dataVisibility": "high",
+    "feedbackType": [
+      "immediate",
+      "corrective",
+      "explanatory"
+    ],
+    "interactionStyle": "construct",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Identify, Explain, Describe",
+    "learningObjective": "Learners will explain how SAM's Preparation, Iterative Design and Iterative Development phases differ from linear ADDIE and recognize how quality improves with diminishing returns across iterations.",
+    "interactionPattern": "Step-through or auto-play process animation with speed slider"
+  },
+  "lastUpdated": "2026-12-07",
   "microsim": {
+    "dublinCore": {
+      "title": "SAM: Successive Approximation Model Process",
+      "description": "Interactive visualization of the Successive Approximation Model (SAM), an agile instructional design approach. Watch how quality improves through iterative cycles of design and development, with rapid prototyping and continuous stakeholder feedback replacing traditional linear processes.",
+      "creator": [
+        "Dan McCreary"
+      ],
+      "date": "2025-10-21",
+      "subject": [
+        "instructional design",
+        "Successive Approximation Model",
+        "SAM",
+        "ADDIE",
+        "agile design",
+        "iterative development"
+      ],
+      "type": "Interactive Simulation",
+      "format": "text/html",
+      "language": "en-US",
+      "rights": "CC BY-SA 4.0",
+      "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/sam-process/"
+    },
     "title": "SAM: Successive Approximation Model Process",
     "description": "Interactive visualization of the Successive Approximation Model (SAM), an agile instructional design approach. Watch how quality improves through iterative cycles of design and development, with rapid prototyping and continuous stakeholder feedback replacing traditional linear processes.",
     "subject": "Instructional Design",
@@ -175,7 +254,7 @@
       "preparation": {
         "name": "Preparation Phase",
         "color": "#4A90E2",
-        "icon": "\ud83d\udccb",
+        "icon": "📋",
         "duration": "1-2 days typically",
         "activities": [
           "Gather information about learners and context",
@@ -188,7 +267,7 @@
       "iterative_design": {
         "name": "Iterative Design Phase",
         "color": "#F5A623",
-        "icon": "\u270f\ufe0f",
+        "icon": "✏️",
         "duration": "Multiple 1-3 day cycles",
         "activities": [
           "Create rapid prototypes (paper, mockups, sketches)",
@@ -201,7 +280,7 @@
       "iterative_development": {
         "name": "Iterative Development Phase",
         "color": "#7ED321",
-        "icon": "\ud83d\udd27",
+        "icon": "🔧",
         "duration": "Multiple 1-2 week sprints",
         "activities": [
           "Build functional content incrementally",
@@ -327,29 +406,5 @@
     "Understand",
     "Apply",
     "Analyze"
-  ],
-  "pedagogical": {
-    "pattern": "assessment",
-    "bloomAlignment": [
-      "understand",
-      "apply",
-      "analyze"
-    ],
-    "bloomVerbs": [
-      "classify",
-      "compare",
-      "describe",
-      "explain",
-      "summarize"
-    ],
-    "pacing": "self-paced",
-    "supportsPrediction": false,
-    "dataVisibility": "high",
-    "feedbackType": [
-      "immediate",
-      "corrective",
-      "explanatory"
-    ],
-    "interactionStyle": "construct"
-  }
+  ]
 }

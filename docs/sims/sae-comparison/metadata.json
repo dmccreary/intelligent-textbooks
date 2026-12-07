@@ -1,49 +1,35 @@
 {
   "title": "SAE J3016 vs Intelligent Textbook Levels",
-  "description": "Side-by-side comparison of autonomous vehicle and intelligent textbook classification frameworks.",
-  "subject": "Physics",
-  "topic": "SAE J3016 vs Intelligent Textbook Levels",
-  "gradeLevel": "6-12",
-  "bloomsTaxonomy": [
-    "Understand",
-    "Apply"
+  "description": "Side-by-side comparison of autonomous vehicle (SAE J3016) and intelligent textbook classification frameworks, highlighting Level 3 as the liability and privacy inflection point.",
+  "creator": "Dan McCreary",
+  "date": "2025-11-29",
+  "subject": [
+    "SAE J3016",
+    "autonomous vehicles",
+    "intelligent textbooks",
+    "levels of intelligence",
+    "student data privacy",
+    "classification frameworks"
   ],
-  "author": "Dan McCreary",
-  "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
-  "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
   "type": "Interactive Simulation",
-  "framework": "vanilla-js",
-  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/sae-comparison/",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
   "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/sae-comparison/",
-  "_source": {
-    "repo": "intelligent-textbooks",
-    "sim": "sae-comparison",
-    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/sae-comparison",
-    "auto_generated": true,
-    "generation_date": "2026-01-23"
+  "library": "HTML/CSS",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Compare, Identify, Classify",
+  "completion_status": "implemented",
+  "canvasHeight": 630,
+  "educational": {
+    "audience": "Educators, administrators, instructional designers and EdTech developers",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "expositive",
+    "learningResourceType": "comparison table",
+    "typicalAgeRange": "18-"
   },
-  "subjects": [
-    "Physics",
-    "Engineering"
-  ],
-  "visualizationType": [
-    "simulation",
-    "interactive-demo",
-    "map"
-  ],
-  "learningObjectives": [
-    "Identify each SAE J3016 vehicle autonomy level and its counterpart level in the intelligent textbook framework",
-    "Explain why both frameworks define levels by system capability and by who holds responsibility, rather than by the underlying technology",
-    "Compare the Level 3 threshold in each domain: the vehicle system taking primary control raises liability questions, while a textbook tracking individual learners raises privacy questions",
-    "Evaluate how a shared level vocabulary such as J3016 improves communication, regulation, and expectation-setting in a field",
-    "Classify a given textbook or vehicle feature into the correct level using the capability criteria shown side by side"
-  ],
   "pedagogical": {
-    "pattern": "assessment",
+    "pattern": "comparison",
     "bloomAlignment": [
       "remember",
       "understand",
@@ -60,9 +46,50 @@
     "supportsPrediction": false,
     "dataVisibility": "medium",
     "feedbackType": [
-      "immediate",
       "explanatory"
     ],
-    "interactionStyle": "manipulate"
-  }
+    "interactionStyle": "observe",
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Compare, Identify, Classify",
+    "learningObjective": "Students will compare the SAE J3016 vehicle automation levels with the five intelligent textbook levels and explain why Level 3 is the threshold for new liability and privacy requirements.",
+    "interactionPattern": "Static side-by-side comparison table (read and discuss)"
+  },
+  "subjects": [
+    "Education Technology",
+    "Automotive Engineering"
+  ],
+  "subject_area": "Education Technology",
+  "topic": "SAE J3016 vs Intelligent Textbook Levels",
+  "gradeLevel": "Higher Education, Professional Development",
+  "framework": "vanilla-html-css",
+  "license": "CC BY-NC-SA 4.0",
+  "lastUpdated": "2026-12-07",
+  "bloomsTaxonomy": [
+    "Understand",
+    "Apply"
+  ],
+  "author": "Dan McCreary",
+  "dateCreated": "2026-01-23",
+  "dateModified": "2026-01-23",
+  "version": "1.0.0",
+  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/sae-comparison/",
+  "_source": {
+    "repo": "intelligent-textbooks",
+    "sim": "sae-comparison",
+    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/sae-comparison",
+    "auto_generated": true,
+    "generation_date": "2026-01-23"
+  },
+  "visualizationType": [
+    "simulation",
+    "interactive-demo",
+    "map"
+  ],
+  "learningObjectives": [
+    "Identify each SAE J3016 vehicle autonomy level and its counterpart level in the intelligent textbook framework",
+    "Explain why both frameworks define levels by system capability and by who holds responsibility, rather than by the underlying technology",
+    "Compare the Level 3 threshold in each domain: the vehicle system taking primary control raises liability questions, while a textbook tracking individual learners raises privacy questions",
+    "Evaluate how a shared level vocabulary such as J3016 improves communication, regulation, and expectation-setting in a field",
+    "Classify a given textbook or vehicle feature into the correct level using the capability criteria shown side by side"
+  ]
 }

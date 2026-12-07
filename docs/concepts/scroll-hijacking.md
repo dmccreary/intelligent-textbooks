@@ -23,7 +23,7 @@ give the user the simplest possible embed code:
 
 ```html
 <iframe src="https://example.github.io/course/sims/sine-wave/main.html"
-    width="100%" height="650px"></iframe>
+    width="100%" height="479px"></iframe>
 ```
 
 This means scroll-hijacking prevention must live in the
@@ -120,7 +120,7 @@ markup works as-is:
 ```html
 <iframe src="../../sims/sine-wave/main.html"
     width="100%"
-    height="650px"
+    height="479px"
     scrolling="no"
     style="overflow: hidden;">
 </iframe>
@@ -189,7 +189,7 @@ are not obviously interactive at first glance.
     </div>
     <iframe src="../../sims/sine-wave/main.html"
         width="100%"
-        height="650px"
+        height="479px"
         scrolling="no"
         style="overflow: hidden;">
     </iframe>
@@ -280,7 +280,7 @@ with keyboards, screen readers, or alternative input devices.
 ```html
 <iframe src="../../sims/sine-wave/main.html"
     width="100%"
-    height="650px"
+    height="479px"
     scrolling="no"
     tabindex="-1"
     title="Interactive sine wave simulation with frequency and amplitude controls"

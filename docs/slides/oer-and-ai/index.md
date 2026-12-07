@@ -53,7 +53,7 @@ David Wiley's **5 Rs** define what "open" means: **Retain, Reuse, Revise, Remix,
 
 AI suggests a **6th R — Regenerate**: recreate a textbook from its underlying *learning graph* and reusable *skills*, not just from its rendered chapters.
 
-<iframe src="../../sims/five-rs-oer/main.html" height="802px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/five-rs-oer/main.html" height="804px" width="100%" scrolling="no"></iframe>
 
 [The 5Rs of OER MicroSim](../../sims/five-rs-oer/index.md)
 
@@ -70,7 +70,7 @@ AI suggests a **6th R — Regenerate**: recreate a textbook from its underlying 
 
 The learning sciences are clear: students learn more when content is **interactive**, not static.
 
-<iframe src="../../sims/levels-of-interactivity/main.html" height="505px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/levels-of-interactivity/main.html" height="631px" width="100%" scrolling="no"></iframe>
 
 [Levels of Interactivity](../../sims/levels-of-interactivity/index.md)
 
@@ -123,7 +123,7 @@ Same building, used differently — the whole argument of the book in one pictur
 
 Good design manages **cognitive load** — don't overwhelm a learner's working memory.
 
-<iframe src="../../sims/cognitive-load/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/cognitive-load/main.html" height="604px" width="100%" scrolling="no"></iframe>
 
 [Cognitive Load Visualizer](../../sims/cognitive-load/index.md)
 
@@ -140,7 +140,7 @@ Good design manages **cognitive load** — don't overwhelm a learner's working m
 
 Decades of ideas — from Piaget and knowledge spaces to generative AI — now converge.
 
-<iframe src="../../sims/intelligent-textbook-timeline/main.html" height="730px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/intelligent-textbook-timeline/main.html" height="728px" width="100%" scrolling="no"></iframe>
 
 [History of Intelligent Textbooks](../../sims/intelligent-textbook-timeline/index.md)
 
@@ -157,13 +157,13 @@ A **MicroSim** is a small, embeddable, interactive simulation or interactive inf
 - Detailed metadata generated to promote reuse over multiple textbooks
 - MicroSims can have experience hooks added by an AI SKill (30 lines of JavaScript) 
 
-<iframe src="../../sims/microsim-uniqueness/main.html" height="485px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/microsim-uniqueness/main.html" height="484px" width="100%" scrolling="no"></iframe>
 
 ## The Five Levels of Intelligent Textbooks
 
 A maturity model — from a static PDF all the way to a fully personalized AI tutor.
 
-<iframe src="../../sims/book-levels/main.html" height="500px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/book-levels/main.html" height="621px" width="100%" scrolling="no"></iframe>
 
 [The Five Levels of Intelligent Textbooks](../../sims/book-levels/index.md)
 
@@ -178,13 +178,13 @@ To personalize, a book must **observe** learning — through open standards, not
 - **Fine-grained Concept Level Focus** connect to the LMS and carry portable credentials
 - **FERPA** and privacy rules govern the data access - each learning organization must decide who has access to this 
 
-<iframe src="../../sims/standards-ecosystem/main.html" height="520px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/standards-ecosystem/main.html" height="524px" width="100%" scrolling="no"></iframe>
 
 ## Privacy Is the Level-3 Inflection Point
 
 The moment a book begins tracking individuals, privacy becomes the central design constraint and costs to protect this data grows exponentially.
 
-<iframe src="../../sims/privacy-threshold-chart/main.html" height="480px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/privacy-threshold-chart/main.html" height="444px" width="100%" scrolling="no"></iframe>
 
 [Privacy Threshold Chart](../../sims/privacy-threshold-chart/index.md)
 
@@ -198,7 +198,7 @@ The moment a book begins tracking individuals, privacy becomes the central desig
 - What is impractical today becomes routine within a year
 - Human review of AI generated content will not keep up
 
-<iframe src="../../sims/metr-task-horizon/main.html" height="520px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/metr-task-horizon/main.html" height="487px" width="100%" scrolling="no"></iframe>
 
 ## From 10,000 Hours to 10 Hours
 

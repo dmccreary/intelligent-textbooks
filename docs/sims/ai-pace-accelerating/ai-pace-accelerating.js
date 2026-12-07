@@ -1,4 +1,5 @@
 // AI Pace Accelerating - Innovation Timeline MicroSim
+// CANVAS_HEIGHT: 470
 // https://editor.p5js.org/dmccreary/sketches/bN-pfoUih
 // Canvas dimensions
 let canvasWidth = 800;
@@ -31,7 +32,7 @@ let events = [
   { year: 2021, name: "DALL-E", description: "OpenAI introduced DALL-E, generating images from text descriptions with unprecedented quality." },
   { year: 2022, name: "ChatGPT", description: "OpenAI released ChatGPT, bringing conversational AI to the mainstream and accelerating AI adoption globally." },
   { year: 2023, name: "Llama Open Source", description: "Meta open-sourced the Llama LLM, democratizing access to powerful language models and spurring innovation." },
-  { year: 2023, name: "DeepSeek R1", description: "DeepSeek released R1, a research-focused model that advanced AI capabilities in reasoning and scientific understanding." },
+  { year: 2025, name: "DeepSeek R1", description: "DeepSeek released R1, a research-focused model that advanced AI capabilities in reasoning and scientific understanding." },
   { year: 2024, name: "Claude 3", description: "Anthropic released Claude 3, with breakthrough performance on reasoning, instruction following, and knowledge tasks." },
   { year: 2024, name: "Cursor", description: "Cursor AI coding assistant integrated reasoning capabilities to generate and explain code with unprecedented accuracy." },
   { year: 2024, name: "AI Coding Survey", description: "Y-Combinator survey revealed that 25% of startups use AI to generate over 95% of their code, marking a productivity revolution." },

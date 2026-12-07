@@ -1,169 +1,214 @@
 ---
 title: "MicroSims and Infographics"
+description: "Interactive simulations and infographics used in the Building Intelligent Textbooks course"
 hide:
-    - toc
+  - toc
 ---
+
 # MicroSims and Infographics
 
 Interactive simulations and infographics used in our intelligent textbooks.
-This site has 26 MicroSims covering instructional design models,
+This site has 33 MicroSims covering instructional design models,
 learning graph tools, and data visualizations.
 
 <div class="grid cards grid-3-col" markdown>
 
-- **[ADDIE Workflow](./addie-workflow/index.md)**
+-   **[5Rs of OER Workflow](./five-rs-oer/index.md)**
 
-    ![ADDIE Workflow](./addie-workflow/addie-workflow.png)
+    ![5Rs of OER Workflow](./five-rs-oer/five-rs-oer.png)
 
-    Interactive exploration of the five phases of the ADDIE instructional design framework.
+    Interactive Mermaid.js MicroSim exploring David Wiley's 5Rs of Open Educational Resources (Retain, Reuse, Revise, Remix, Redistribute), plus a proposed 6th R, Regenerate, for AI-generated intelligent textbooks.
 
-- **[AI Flywheel](./ai-flywheel/index.md)**
+-   **[ADDIE Workflow Interactive MicroSim](./addie-workflow/index.md)**
 
-    ![AI Flywheel](./ai-flywheel/ai-flywheel.png)
+    ![ADDIE Workflow Interactive MicroSim](./addie-workflow/addie-workflow.png)
 
-    Causal loop infographic showing the cyclical relationship between Data, Model, Prediction, and Feedback.
+    An interactive p5.js diagram of the ADDIE instructional design model (Analysis, Design, Development, Implementation, Evaluation) with clickable phases, iteration arrows, and an animated flow.
 
-- **[Accelerating Pace of AI](./ai-pace-accelerating/index.md)**
+-   **[AI Task Completion Time Doubling Every 5-7 Months](./metr-task-horizon/index.md)**
 
-    ![Accelerating Pace of AI](./ai-pace-accelerating/ai-pace-accelerating.png)
+    ![AI Task Completion Time Doubling Every 5-7 Months](./metr-task-horizon/metr-task-horizon.png)
 
-    Timeline demonstrating the accelerating pace of AI capabilities.
+    Interactive visualization of AI task completion capabilities, showing the 5-7 month doubling time discovered by METR research, with an optional regression extrapolation to 2030.
 
-- **[Bloom's Taxonomy](./blooms-taxonomy/index.md)**
+-   **[Bloom's Taxonomy](./blooms-taxonomy/index.md)**
 
     ![Bloom's Taxonomy](./blooms-taxonomy/blooms-taxonomy.png)
 
-    Interactive infographic of Bloom's revised taxonomy of cognitive learning levels.
+    An interactive pyramid of the six levels of the 2001 revised Bloom's Taxonomy (Remember, Understand, Apply, Analyze, Evaluate, Create) with a hover description of each level in the context of intelligent textbooks.
 
-- **[Book Build Workflow](./book-gen-workflow/index.md)**
+-   **[Book Concept Count Histogram](./concept-count-histogram/index.md)**
 
-    ![Book Build Workflow](./book-gen-workflow/book-gen-workflow.png)
+    ![Book Concept Count Histogram](./concept-count-histogram/concept-count-histogram.png)
 
-    Interactive infographic of the workflow used in intelligent book creation.
+    Chart.js histogram of the distribution of concept counts across 55 intelligent textbooks, binned into 15 equal-width ranges, with hover tooltips that list the books in each bin.
 
-- **[Book Levels](./book-levels/index.md)**
+-   **[Bouncing Ball](./bouncing-ball/index.md)**
 
-    ![Book Levels](./book-levels/book-levels.png)
+    ![Bouncing Ball](./bouncing-ball/bouncing-ball.png)
 
-    Interactive tool to view the five levels of intelligent textbooks.
+    A "Hello World" MicroSim of a ball bouncing inside a drawing region, with a start/pause button and a slider that controls the ball's speed. Shows motion, velocity, and collision detection.
 
-- **[Cognitive Load Visualizer](./cognitive-load/index.md)**
+-   **[Cognitive Load Visualizer MicroSim](./cognitive-load/index.md)**
 
-    ![Cognitive Load Visualizer](./cognitive-load/cognitive-load.png)
+    ![Cognitive Load Visualizer MicroSim](./cognitive-load/cognitive-load.png)
 
-    Explore the three types of cognitive load and how instructional design choices impact learning.
+    Interactive p5.js infographic that shows how intrinsic, extraneous, and germane cognitive load fill working memory, with good and bad instructional design examples and live overload feedback.
 
-- **[Flashcards](./flashcards/index.md)**
+-   **[Educational Technology Standards Ecosystem](./standards-ecosystem/index.md)**
 
-    Spaced repetition flashcards for reviewing key concepts.
+    ![Educational Technology Standards Ecosystem](./standards-ecosystem/standards-ecosystem.png)
 
-- **[High School Courses](./high-school-courses/index.md)**
+    Interactive diagram showing how xAPI, LRS, LTI, IEEE, and IMS standards interrelate for intelligent textbooks.
 
-    ![High School Courses](./high-school-courses/high-school-courses.png)
+-   **[Five Levels of Intelligent Textbooks](./book-levels/index.md)**
 
-    Interactive visualization of prerequisite relationships between typical high school courses.
+    ![Five Levels of Intelligent Textbooks](./book-levels/book-levels.png)
 
-- **[History of Intelligent Textbooks](./intelligent-textbook-timeline/index.md)**
+    An interactive stair-step infographic of the five levels of intelligent textbooks, from static text to autonomous AI, with a progress bar that tracks the levels you explore and a confetti celebration when all five are done.
 
-    ![History of Intelligent Textbooks Timeline](./intelligent-textbook-timeline/intelligent-textbook-timeline.png)
+-   **[Flashcards and Spaced Repetition](./flashcards/index.md)**
 
-    Filterable timeline from Piaget and knowledge spaces to generative AI, tracing the ideas behind intelligent textbooks and interactive learning.
+    ![Flashcards and Spaced Repetition](./flashcards/flashcards.png)
 
-- **[Implementation Decision Matrix](./implementation-matrix/index.md)**
+    Resources for building AI-generated flashcards for intelligent textbooks, including a React flashcard app source, a sample generation prompt and a tutorial on spaced repetition algorithms.
+
+-   **[High School Courses Dependency Graph](./high-school-courses/index.md)**
+
+    ![High School Courses Dependency Graph](./high-school-courses/high-school-courses.png)
+
+    Interactive vis-network graph of the prerequisite relationships among 39 typical high school courses, with a left-to-right hierarchical layout and a force-directed layout.
+
+-   **[History of Intelligent Textbooks & Interactive Learning Timeline](./intelligent-textbook-timeline/index.md)**
+
+    ![History of Intelligent Textbooks & Interactive Learning Timeline](./intelligent-textbook-timeline/intelligent-textbook-timeline.png)
+
+    An interactive vis-timeline tracing the key ideas behind intelligent textbooks, MicroSims, and interactive digital learning — from Piaget's constructivism, the Dynabook, and knowledge spaces through generative AI, Claude Code, and the 100th open intelligent textbook. Filter by Theory of Learning, Learning Graphs, Generative AI, and Science Fiction.
+
+-   **[Implementation Decision Matrix](./implementation-matrix/index.md)**
 
     ![Implementation Decision Matrix](./implementation-matrix/implementation-matrix.png)
 
-    2D matrix for deciding which intelligent textbook level to target based on capability and readiness.
+    A 3 x 3 decision matrix that helps organizations choose which of the five intelligent textbook levels to target, based on their technical capability and their data and privacy readiness.
 
-- **[Intelligent Textbook Page Views](./site-analytics/index.md)**
+-   **[Intelligent Textbook Ecosystem Dynamics](./textbook-ecosystem-cld/index.md)**
+
+    ![Intelligent Textbook Ecosystem Dynamics](./textbook-ecosystem-cld/textbook-ecosystem-cld.png)
+
+    A causal loop diagram showing how AI capabilities, MicroSims, faceted search, and teacher adoption interact to transform educational publishing.
+
+-   **[Intelligent Textbook Page Views](./site-analytics/index.md)**
 
     ![Intelligent Textbook Page Views](./site-analytics/site-analytics.png)
 
-    Horizontal bar chart of Google Analytics page views over the last 90 days across all intelligent textbooks.
+    Interactive Chart.js bar chart of Google Analytics page views over the last 90 days for every published intelligent textbook, ranked from most to least visited.
 
-- **[Kemp Instructional Design Model](./kemp-model/index.md)**
+-   **[Interactive Glossary Word Cloud](./word-cloud/index.md)**
 
-    ![Kemp Model](./kemp-model/kemp-model.png)
+    ![Interactive Glossary Word Cloud](./word-cloud/word-cloud.png)
 
-    Interactive MicroSim of the Kemp Design Model with nine interdependent elements.
+    A clickable word cloud of the key terms in an intelligent textbook. Word size shows importance and clicking any word jumps to its entry in the glossary.
 
-- **[Learning Graph](./learning-graph/index.md)**
+-   **[Kemp Instructional Design Model MicroSim](./kemp-model/index.md)**
 
-    ![Learning Graph](./learning-graph/intelligent-textbooks.png)
+    ![Kemp Instructional Design Model MicroSim](./kemp-model/kemp-model.png)
 
-    Interactive learning graph viewer showing concept dependencies for this textbook.
+    Interactive infographic of the Kemp Design Model, developed by Jerrold Kemp in 1977. Nine interdependent instructional design elements are arranged in a circle so designers can start at any point and move in any direction.
 
-- **[Levels of Interactivity](./levels-of-interactivity/index.md)**
+-   **[Learning Graph Data and Viewer](./learning-graph/index.md)**
 
-    ![Levels of Interactivity](./levels-of-interactivity/levels-of-interactivity.png)
+    ![Learning Graph Data and Viewer](./learning-graph/learning-graph.png)
 
-    Infographic showing the spectrum of interactivity levels in educational content.
+    The original learning graph viewer and data files for Building Intelligent Textbooks, a vis-network diagram of the top concepts and their prerequisite dependencies, color coded by taxonomy category.
 
-- **[METR Task Horizon Growth](./metr-task-horizon/index.md)**
+-   **[Learning Graph Viewer](./graph-viewer/index.md)**
 
-    ![METR Task Horizon](./metr-task-horizon/metr-task-horizon.png)
+    ![Learning Graph Viewer](./graph-viewer/graph-viewer.png)
 
-    Interactive chart showing exponential growth of AI task completion capabilities.
+    An interactive vis-network viewer for the 150-concept learning graph of Building Intelligent Textbooks, with concept search, category filters and live node and edge statistics.
 
-- **[Privacy Threshold Chart](./privacy-threshold-chart/index.md)**
+-   **[Levels of Interactivity in Intelligent Textbooks MicroSim](./levels-of-interactivity/index.md)**
+
+    ![Levels of Interactivity in Intelligent Textbooks MicroSim](./levels-of-interactivity/levels-of-interactivity.png)
+
+    Interactive pyramid of the six levels of interactivity in intelligent textbooks, from static content to advanced simulations. Hover or tap each level to explore it and fill the progress bar to set off the confetti cannons.
+
+-   **[MicroSim Templates](./templates/index.md)**
+
+    ![MicroSim Templates](./templates/templates.png)
+
+    A starter p5.js MicroSim template with a drawing area, a control strip and a responsive canvas. Copy it, change the parameter and you have a new MicroSim you can embed anywhere with a single iframe.
+
+-   **[MicroSim Uniqueness Interactive Venn Diagram](./microsim-uniqueness/index.md)**
+
+    ![MicroSim Uniqueness Interactive Venn Diagram](./microsim-uniqueness/microsim-uniqueness.png)
+
+    An interactive three-circle Venn diagram demonstrating what makes MicroSims unique at the intersection of Simplicity, Accessibility, and AI Generation.
+
+-   **[Privacy Threshold Chart](./privacy-threshold-chart/index.md)**
 
     ![Privacy Threshold Chart](./privacy-threshold-chart/privacy-threshold-chart.png)
 
-    Chart illustrating the privacy inflection point at Level 3 intelligent textbooks.
+    Visualization showing how data collection requirements escalate at Level 3 intelligent textbooks and above.
 
-- **[Question-Based Learning Graph Update](./question-color-update/index.md)**
+-   **[Productivity Jumps Stair-Step Infographic](./productivity-jumps/index.md)**
 
-    ![Question Color Update](./question-color-update/question-color-update.png)
+    ![Productivity Jumps Stair-Step Infographic](./productivity-jumps/productivity-jumps.png)
 
-    Demonstrates how adaptive assessments build and update a personal learning graph.
+    An interactive stair-step infographic showing how each new AI tool cuts the person-hours needed to build an intelligent textbook — from 3,000 hours by hand down to 10 hours with Claude Code Skills.
 
-- **[SAE vs Textbook Levels](./sae-comparison/index.md)**
+-   **[Question-Based Learning Graph Update](./question-color-update/index.md)**
 
-    ![SAE Comparison](./sae-comparison/sae-comparison.png)
+    ![Question-Based Learning Graph Update](./question-color-update/question-color-update.png)
 
-    Side-by-side comparison of autonomous vehicle classification and intelligent textbook levels.
+    Interactive vis-network visualization showing how answering assessment questions updates a personal student learning graph with color-coded mastery states
 
-- **[SAM Process](./sam-process/index.md)**
+-   **[SAE J3016 vs Intelligent Textbook Levels](./sae-comparison/index.md)**
 
-    ![SAM Process](./sam-process/sam-process.png)
+    ![SAE J3016 vs Intelligent Textbook Levels](./sae-comparison/sae-comparison.png)
 
-    Interactive model of the Successive Approximation Model for agile instructional design.
+    Side-by-side comparison of autonomous vehicle (SAE J3016) and intelligent textbook classification frameworks, showing why Level 3 is the inflection point for liability and student-privacy requirements.
 
-- **[Sine Wave](./sine-wave/index.md)**
+-   **[Sine Wave](./sine-wave/index.md)**
 
     ![Sine Wave](./sine-wave/sine-wave.png)
 
-    Three range sliders to control the amplitude, period, and phase of a sine wave.
+    Interactive p5.js sine wave MicroSim with three sliders that change the amplitude, period and phase of a wave drawn on a Cartesian grid.
 
-- **[Standards Ecosystem](./standards-ecosystem/index.md)**
+-   **[Successive Approximation Model MicroSim](./sam-process/index.md)**
 
-    ![Standards Ecosystem](./standards-ecosystem/standards-ecosystem.png)
+    ![Successive Approximation Model MicroSim](./sam-process/sam-process.png)
 
-    Interactive diagram of how educational technology standards support Level 3+ textbooks.
+    Interactive infographic MicroSim of the Successive Approximation Model (SAM), an agile, iterative approach to instructional design, showing how quality improves with each iteration.
 
-- **[Terms to Enterprise Knowledge Graph](./terms-to-ekg/index.md)**
+-   **[Terms to Enterprise Knowledge Graph](./terms-to-ekg/index.md)**
 
-    ![Terms to EKG](./terms-to-ekg/terms-to-ekg.png)
+    ![Terms to Enterprise Knowledge Graph](./terms-to-ekg/terms-to-ekg.png)
 
-    Ten steps from a simple list of terms to an agentic enterprise knowledge graph.
+    Interactive infographic MicroSim of the ten steps to move from a simple list of business terms to an agentic EKG
 
-- **[Textbook Ecosystem Dynamics](./textbook-ecosystem-cld/index.md)**
+-   **[The Accelerating Pace of AI](./ai-pace-accelerating/index.md)**
 
-    ![Textbook Ecosystem](./textbook-ecosystem-cld/textbook-ecosystem-cld.png)
+    ![The Accelerating Pace of AI](./ai-pace-accelerating/ai-pace-accelerating.png)
 
-    Causal Loop Diagram of the systems dynamics driving the transformation of educational publishing.
+    An interactive timeline of AI milestones from the 1956 Dartmouth Conference to vibe coding in 2025, with a scale slider that shifts from linear to logarithmic time to show how fast breakthroughs are accelerating.
 
-- **[Three-Color DFS Cycle Detection](./three-color-dfs/index.md)**
+-   **[The AI Flywheel](./ai-flywheel/index.md)**
 
-    ![Three-Color DFS](./three-color-dfs/three-color-dfs.png)
+    ![The AI Flywheel](./ai-flywheel/ai-flywheel.png)
 
-    Three-color DFS algorithm for detecting cycles in learning graph dependency structures.
+    An infographic MicroSim of the AI Flywheel causal loop in which Data creates a Model, the Model makes Predictions, Predictions generate Feedback, and Feedback provides more Data.
 
-- **[Word Cloud](./word-cloud/index.md)**
+-   **[Three-Color DFS Cycle Detection](./three-color-dfs/index.md)**
 
-    Interactive word cloud with glossary term links.
+    ![Three-Color DFS Cycle Detection](./three-color-dfs/three-color-dfs.png)
 
-- **[Templates](./templates/index.md)**
+    Interactive vis-network visualization demonstrating the three-color DFS algorithm for detecting cycles in learning graphs
 
-    Starter templates for creating new MicroSims.
+-   **[Workflow for Generating Intelligent Textbooks](./book-gen-workflow/index.md)**
+
+    ![Workflow for Generating Intelligent Textbooks](./book-gen-workflow/book-gen-workflow.png)
+
+    An interactive infographic of the workflow used to create an intelligent textbook, from the course description through concept enumeration and the learning graph to chapters, glossary, FAQ, MicroSims and assessments.
+
 </div>

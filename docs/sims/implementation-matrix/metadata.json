@@ -1,24 +1,44 @@
 {
   "title": "Implementation Decision Matrix",
-  "description": "A 2D matrix helping organizations choose the right intelligent textbook level based on technical capability and data readiness.",
-  "subject": "Mathematics",
-  "topic": "Implementation Decision Matrix",
-  "gradeLevel": "6-12",
+  "description": "A 3 x 3 decision matrix that helps organizations choose which of the five intelligent textbook levels to target, based on their technical capability and their data and privacy readiness.",
+  "creator": "Dan McCreary",
+  "date": "2025-11-29",
+  "subject": [
+    "intelligent textbooks",
+    "decision matrix",
+    "implementation planning",
+    "student data privacy",
+    "educational technology"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/implementation-matrix/",
+  "library": "HTML/CSS",
+  "bloomLevel": "Evaluate",
+  "bloomVerb": "Identify, Explain, Evaluate, Compare",
+  "completion_status": "implemented",
+  "canvasHeight": 510,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "Instructional designers, administrators, educational technology leaders, and textbook authors",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "expositive",
+    "learningResourceType": "infographic",
+    "typicalAgeRange": "18-"
+  },
+  "topic": "Choosing an intelligent textbook level",
   "bloomsTaxonomy": [
     "Understand",
-    "Apply"
+    "Evaluate"
   ],
   "author": "Dan McCreary",
   "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
+  "dateModified": "2026-12-07",
   "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
-  "type": "Interactive Simulation",
-  "framework": "vanilla-js",
+  "framework": "html-css",
   "url": "https://dmccreary.github.io/intelligent-textbooks/sims/implementation-matrix/",
-  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/implementation-matrix/",
   "_source": {
     "repo": "intelligent-textbooks",
     "sim": "implementation-matrix",
@@ -27,10 +47,9 @@
     "generation_date": "2026-01-23"
   },
   "subjects": [
-    "Mathematics",
-    "Computer Science",
-    "Biology",
-    "Economics"
+    "Educational Technology",
+    "Instructional Design",
+    "Data Privacy"
   ],
   "visualizationType": [
     "graph",
@@ -46,12 +65,13 @@
     "pattern": "assessment",
     "bloomAlignment": [
       "understand",
-      "apply"
+      "evaluate"
     ],
     "bloomVerbs": [
+      "identify",
       "explain",
-      "implement",
-      "use"
+      "evaluate",
+      "compare"
     ],
     "pacing": "self-paced",
     "supportsPrediction": false,
@@ -60,6 +80,12 @@
       "corrective",
       "explanatory"
     ],
-    "interactionStyle": "construct"
-  }
+    "interactionStyle": "construct",
+    "bloomLevel": "Evaluate",
+    "bloomVerb": "Identify, Explain, Evaluate, Compare",
+    "learningObjective": "Students will evaluate an organization's technical capability and data readiness to recommend a target intelligent textbook level and an upgrade path.",
+    "interactionPattern": "Static decision grid read by locating an organization on two axes"
+  },
+  "gradeLevel": "Adult",
+  "license": "CC BY-NC-SA 4.0"
 }

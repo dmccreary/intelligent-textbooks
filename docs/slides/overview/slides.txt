@@ -65,12 +65,12 @@ Using Claude Code Skills to generate intelligent textbooks.<br/>
 
 ## MicroSim Uniqueness
 
-<iframe src="../../sims/microsim-uniqueness/main.html" height="500px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/microsim-uniqueness/main.html" height="484px" width="100%" scrolling="no"></iframe>
 [MicroSim Uniqueness](../../sims/microsim-uniqueness/index.md)
 
 ## The Five Levels of Intelligent Textbooks
 
-<iframe src="../../sims/book-levels/main.html" height="600px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/book-levels/main.html" height="621px" width="100%" scrolling="no"></iframe>
 [Book Levels Fullscreen](../../sims/book-levels/main.html)
 
 ## Current Status (this is real now)
@@ -86,7 +86,7 @@ Using Claude Code Skills to generate intelligent textbooks.<br/>
 
 ## The Bouncing Ball MicroSim Example
 
-<iframe src="../../sims/bouncing-ball/main.html" height="600px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/bouncing-ball/main.html" height="434px" width="100%" scrolling="no"></iframe>
 
 ## Animal Cell (Interactive Infographic Overlay)
 

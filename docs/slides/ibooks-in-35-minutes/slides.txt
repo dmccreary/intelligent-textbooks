@@ -144,22 +144,22 @@ Generated six textbooks which shared content.
 
 ## MicroSim Uniqueness
 
-<iframe src="../../sims/microsim-uniqueness/main.html" height="500px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/microsim-uniqueness/main.html" height="484px" width="100%" scrolling="no"></iframe>
 [MicroSim Uniqueness](../../sims/microsim-uniqueness/index.md)
 
 ## The Five Levels of Intelligent Textbooks
 
-<iframe src="../../sims/book-levels/main.html" height="600px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/book-levels/main.html" height="621px" width="100%" scrolling="no"></iframe>
 [Book Levels Fullscreen](../../sims/book-levels/main.html)
 
 ## Timeline of Intelligent Textbooks
 
-<iframe src="../../sims/intelligent-textbook-timeline/main.html" height="700px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/intelligent-textbook-timeline/main.html" height="728px" width="100%" scrolling="no"></iframe>
 [Timelines Fullscreen](../../sims/intelligent-textbook-timeline/main.html)
 
 ## Productivity Jumps
 
-<iframe src="../../sims/productivity-jumps/main.html" height="700px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/productivity-jumps/main.html" height="599px" width="100%" scrolling="no"></iframe>
 [Productivity Jumps Fullscreen](../../sims/productivity-jumps/main.html)
 
 ## Final 10 Hours
@@ -193,7 +193,7 @@ Please generate an image of a junior high-school classroom in rural Kenya in Afr
 
 ## The Bouncing Ball MicroSim Example
 
-<iframe src="../../sims/bouncing-ball/main.html" height="600px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/bouncing-ball/main.html" height="434px" width="100%" scrolling="no"></iframe>
 
 ## Animal Cell (Interactive Infographic Overlay)
 
@@ -232,7 +232,7 @@ Please generate an image of a junior high-school classroom in rural Kenya in Afr
 - Directed Acyclic Graph of concepts and their learning order
 
 <iframe src="../../sims/graph-viewer/main.html"
-        height="700px"
+        height="604px"
         width="100%"
         scrolling="no"></iframe>
 

@@ -1,11 +1,8 @@
 {
   "title": "Question-Based Learning Graph Update",
-  "description": "Interactive visualization demonstrating how answering assessment questions updates a personal student learning graph with color-coded mastery states (unknown, mastered, ready-to-learn, learning-goal)",
+  "description": "Interactive visualization demonstrating how answering assessment questions updates a personal student learning graph with color-coded mastery states (unknown, mastered, ready-to-learn, incorrect, learning goal)",
   "creator": "Dan McCreary",
   "date": "2025-12-03",
-  "version": "1.0",
-  "format": "MicroSim HTML/JavaScript",
-  "license": "CC BY-NC-SA 4.0",
   "subject": [
     "Adaptive Assessment",
     "Learning Graphs",
@@ -13,6 +10,62 @@
     "Knowledge State Estimation",
     "Personalized Learning"
   ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/question-color-update/",
+  "library": "vis-network",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Distinguish, Explain, Predict",
+  "completion_status": "implemented",
+  "canvasHeight": 676,
+  "microsimFormat": "MicroSim HTML/JavaScript",
+  "educational": {
+    "audience": "Educators, instructional designers and EdTech developers",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "simulation",
+    "typicalAgeRange": "18-"
+  },
+  "learningObjectives": [
+    "Distinguish the five node states of a personal learning graph: unknown (gray), mastered (green), ready-to-learn (orange), incorrect (red), and learning goal (purple)",
+    "Explain backward inference, in which mastering Two-Step Equations marks its prerequisites as mastered with certainty decaying 90% per level to 90%, 81%, and 73%",
+    "Explain forward propagation, in which a concept becomes ready-to-learn only once every one of its prerequisites has turned green",
+    "Predict how the colors of the 17 Algebra 1 nodes change after a correct or incorrect answer on a given concept, then verify by clicking that node",
+    "Evaluate why an adaptive assessment can skip questions on foundation concepts such as Number and Variable once a downstream concept is answered correctly"
+  ],
+  "pedagogical": {
+    "pattern": "assessment",
+    "bloomAlignment": [
+      "understand",
+      "apply",
+      "evaluate"
+    ],
+    "bloomVerbs": [
+      "classify",
+      "explain",
+      "interpret",
+      "summarize",
+      "calculate"
+    ],
+    "pacing": "self-paced",
+    "supportsPrediction": false,
+    "dataVisibility": "medium",
+    "feedbackType": [
+      "immediate",
+      "corrective",
+      "explanatory"
+    ],
+    "interactionStyle": "respond",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Distinguish, Explain, Predict",
+    "learningObjective": "Students will explain how correct and incorrect answers update a personal learning graph through backward inference and forward propagation, and predict the resulting node colors.",
+    "interactionPattern": "Click a concept, answer correct or incorrect, observe color propagation"
+  },
+  "lastUpdated": "2026-12-07",
+  "version": "1.0",
+  "license": "CC BY-NC-SA 4.0",
   "keywords": [
     "learning graph",
     "adaptive assessment",
@@ -23,7 +76,6 @@
     "algebra concepts",
     "intelligent textbook"
   ],
-  "language": "en",
   "audience": "Educators, Instructional Designers, EdTech Developers",
   "educationalLevel": "Higher Education, Professional Development",
   "interactivityType": "active",
@@ -59,40 +111,9 @@
     "network",
     "simulation"
   ],
-  "learningObjectives": [
-    "Distinguish the four mastery states of a personal learning graph node: unknown (gray), mastered (green), ready-to-learn (orange), and learning goal (red)",
-    "Explain backward inference, in which mastering Two-Step Equations marks its prerequisites as mastered with certainty decaying 90% per level to 90%, 81%, and 73%",
-    "Explain forward propagation, in which a concept becomes ready-to-learn only once every one of its prerequisites has turned green",
-    "Predict how the colors of the 17 Algebra 1 nodes change after a correct or incorrect answer on a given concept, then verify by clicking that node",
-    "Evaluate why an adaptive assessment can skip questions on foundation concepts such as Number and Variable once a downstream concept is answered correctly"
-  ],
   "bloomsTaxonomy": [
     "Understand",
     "Apply",
     "Analyze"
-  ],
-  "pedagogical": {
-    "pattern": "assessment",
-    "bloomAlignment": [
-      "understand",
-      "apply",
-      "evaluate"
-    ],
-    "bloomVerbs": [
-      "classify",
-      "explain",
-      "interpret",
-      "summarize",
-      "calculate"
-    ],
-    "pacing": "self-paced",
-    "supportsPrediction": false,
-    "dataVisibility": "medium",
-    "feedbackType": [
-      "immediate",
-      "corrective",
-      "explanatory"
-    ],
-    "interactionStyle": "respond"
-  }
+  ]
 }

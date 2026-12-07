@@ -253,16 +253,18 @@ body {
 .step-counter {
     font-size: 14px;
     color: #666;
-    margin-right: 10px;
+    margin-right: 2px;
+    white-space: nowrap;
 }
 
 .btn {
-    padding: 10px 20px;
+    padding: 10px 14px;
     font-size: 14px;
     font-weight: bold;
     border: none;
     border-radius: 6px;
     cursor: pointer;
+    white-space: nowrap;
     transition: all 0.2s;
 }
 

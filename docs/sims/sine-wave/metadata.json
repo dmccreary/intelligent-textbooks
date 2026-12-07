@@ -1,0 +1,44 @@
+{
+  "title": "Sine Wave",
+  "description": "Interactive p5.js sine wave MicroSim with three sliders that change the amplitude, period and phase of a wave drawn on a Cartesian grid centered on (0,0).",
+  "creator": "Dan McCreary",
+  "date": "2025-05-02",
+  "subject": [
+    "sine wave",
+    "trigonometry",
+    "amplitude",
+    "period",
+    "phase shift",
+    "periodic functions"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/",
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Describe, Predict, Demonstrate",
+  "completion_status": "implemented",
+  "canvasHeight": 475,
+  "educational": {
+    "audience": "9th grade geometry students and their teachers",
+    "educationLevel": "Secondary",
+    "interactivityType": "active",
+    "learningResourceType": "simulation",
+    "typicalAgeRange": "14-16",
+    "gradeLevel": [
+      "9"
+    ],
+    "subjectArea": "Mathematics",
+    "topic": "Sine waves: amplitude, period and phase",
+    "duration": "40-80 minutes"
+  },
+  "pedagogical": {
+    "bloomLevel": "Understand",
+    "bloomVerb": "Describe, Predict, Demonstrate",
+    "learningObjective": "Students will predict and demonstrate how the amplitude, period and phase sliders change the height, length and horizontal position of a sine wave.",
+    "interactionPattern": "Direct manipulation with three sliders and immediate visual feedback"
+  },
+  "lastUpdated": "2026-12-07"
+}

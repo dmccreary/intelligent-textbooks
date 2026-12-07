@@ -1,6 +1,6 @@
 # Generating A Word Cloud for Your Book
 
-[Run the Wordloud MicroSim](../sims/word-cloud/word-cloud.html){ .md-button .md-button--primary }
+[Run the Wordloud MicroSim](../sims/word-cloud/main.html){ .md-button .md-button--primary }
 
 Word clouds for intelligent textbooks are graphic images that display the most important concepts in a book where the size of the font is related
 to how frequently the concept appears in the textbook or

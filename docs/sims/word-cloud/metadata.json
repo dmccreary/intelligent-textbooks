@@ -1,0 +1,31 @@
+{
+  "title": "Interactive Glossary Word Cloud",
+  "description": "A clickable word cloud of the key terms in an intelligent textbook. Word size shows importance and clicking any word jumps to its entry in the glossary.",
+  "creator": "Dan McCreary",
+  "date": "2024-12-19",
+  "subject": ["word cloud", "glossary", "key terms", "visual hierarchy", "intelligent textbooks"],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/word-cloud/",
+  "library": "wordcloud2.js",
+  "bloomLevel": "Remember",
+  "bloomVerb": "Identify, Explain",
+  "completion_status": "implemented",
+  "canvasHeight": 600,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "High school and college students; instructors planning course vocabulary",
+    "educationLevel": "Secondary, Higher Education",
+    "interactivityType": "active",
+    "learningResourceType": "word cloud",
+    "typicalAgeRange": "14-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Remember",
+    "bloomVerb": "Identify, Explain",
+    "learningObjective": "Students will identify the key terms of an intelligent textbook and follow a term to its glossary definition.",
+    "interactionPattern": "Click a term to open its glossary entry"
+  }
+}

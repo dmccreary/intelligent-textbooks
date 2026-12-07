@@ -1,5 +1,84 @@
 {
+  "title": "Kemp Instructional Design Model MicroSim",
+  "description": "Interactive infographic of the Kemp Design Model (Jerrold Kemp, 1977): nine interdependent instructional design elements arranged in a circle, with click-for-details and optional connection lines showing that designers can start anywhere.",
+  "creator": "Dan McCreary",
+  "date": "2025-10-21",
+  "subject": [
+    "instructional design",
+    "Kemp model",
+    "ADDIE",
+    "SAM",
+    "systems thinking",
+    "intelligent textbooks"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/kemp-model/",
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Identify, Explain, Compare",
+  "completion_status": "implemented",
+  "canvasHeight": 710,
+  "educational": {
+    "audience": "Undergraduate students, instructional designers, and educators",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive infographic",
+    "typicalAgeRange": "18-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Understand",
+    "bloomVerb": "Identify, Explain, Compare",
+    "learningObjective": "Students will identify the nine elements of the Kemp Design Model and explain how its flexible, non-sequential structure differs from linear models such as ADDIE.",
+    "interactionPattern": "Click-to-explore circular infographic with connection toggles",
+    "pattern": "worked-example",
+    "bloomAlignment": [
+      "understand",
+      "apply",
+      "analyze"
+    ],
+    "bloomVerbs": [
+      "compare",
+      "describe",
+      "explain",
+      "summarize",
+      "apply"
+    ],
+    "pacing": "self-paced",
+    "supportsPrediction": false,
+    "dataVisibility": "high",
+    "feedbackType": [
+      "immediate",
+      "corrective",
+      "explanatory"
+    ],
+    "interactionStyle": "construct"
+  },
+  "lastUpdated": "2026-12-07",
   "microsim": {
+    "dublinCore": {
+      "title": "Kemp Instructional Design Model MicroSim",
+      "description": "Interactive infographic of the Kemp Design Model (Jerrold Kemp, 1977): nine interdependent instructional design elements arranged in a circle, with click-for-details and optional connection lines showing that designers can start anywhere.",
+      "creator": [
+        "Dan McCreary"
+      ],
+      "date": "2025-10-21",
+      "subject": [
+        "instructional design",
+        "Kemp model",
+        "ADDIE",
+        "SAM",
+        "systems thinking",
+        "intelligent textbooks"
+      ],
+      "type": "Interactive Simulation",
+      "format": "text/html",
+      "language": "en-US",
+      "rights": "CC BY-SA 4.0",
+      "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/kemp-model/"
+    },
     "title": "Kemp Design Model Interactive Visualization",
     "description": "Interactive visualization of the Kemp Design Model, a flexible instructional design framework with nine interconnected elements arranged in a circle. Users can click any element to explore details and see connections, emphasizing the model's non-linear, holistic approach where designers can start anywhere and move in any direction.",
     "subject": "Instructional Design",
@@ -135,7 +214,7 @@
     "nine_elements": {
       "element_1": {
         "name": "Instructional Problems",
-        "icon": "\u2753",
+        "icon": "❓",
         "color": "#4A90E2",
         "description": "Identify what learners need to know or be able to do",
         "key_questions": [
@@ -151,7 +230,7 @@
       },
       "element_2": {
         "name": "Learner Characteristics",
-        "icon": "\ud83d\udc65",
+        "icon": "👥",
         "color": "#F5A623",
         "description": "Examine who your learners are and what they bring",
         "key_questions": [
@@ -167,7 +246,7 @@
       },
       "element_3": {
         "name": "Task Analysis",
-        "icon": "\ud83d\udccb",
+        "icon": "📋",
         "color": "#7ED321",
         "description": "Determine subject content and skills to be learned",
         "key_questions": [
@@ -183,7 +262,7 @@
       },
       "element_4": {
         "name": "Instructional Objectives",
-        "icon": "\ud83c\udfaf",
+        "icon": "🎯",
         "color": "#BD10E0",
         "description": "State specific, measurable learning outcomes",
         "key_questions": [
@@ -199,7 +278,7 @@
       },
       "element_5": {
         "name": "Content Sequencing",
-        "icon": "\ud83d\udcca",
+        "icon": "📊",
         "color": "#E94B3C",
         "description": "Arrange content in logical, effective order",
         "key_questions": [
@@ -215,7 +294,7 @@
       },
       "element_6": {
         "name": "Instructional Strategies",
-        "icon": "\ud83d\udca1",
+        "icon": "💡",
         "color": "#50E3C2",
         "description": "Design teaching methods and learning activities",
         "key_questions": [
@@ -231,7 +310,7 @@
       },
       "element_7": {
         "name": "Instructional Delivery",
-        "icon": "\ud83d\udcf1",
+        "icon": "📱",
         "color": "#F8E71C",
         "description": "Plan how instruction will be delivered",
         "key_questions": [
@@ -247,7 +326,7 @@
       },
       "element_8": {
         "name": "Evaluation Instruments",
-        "icon": "\u2705",
+        "icon": "✅",
         "color": "#9013FE",
         "description": "Develop assessments to measure learning",
         "key_questions": [
@@ -263,7 +342,7 @@
       },
       "element_9": {
         "name": "Support Services",
-        "icon": "\ud83d\udee0\ufe0f",
+        "icon": "🛠️",
         "color": "#4A4A4A",
         "description": "Select resources and support needed",
         "key_questions": [
@@ -379,29 +458,5 @@
     "Understand",
     "Apply",
     "Analyze"
-  ],
-  "pedagogical": {
-    "pattern": "worked-example",
-    "bloomAlignment": [
-      "understand",
-      "apply",
-      "analyze"
-    ],
-    "bloomVerbs": [
-      "compare",
-      "describe",
-      "explain",
-      "summarize",
-      "apply"
-    ],
-    "pacing": "self-paced",
-    "supportsPrediction": false,
-    "dataVisibility": "high",
-    "feedbackType": [
-      "immediate",
-      "corrective",
-      "explanatory"
-    ],
-    "interactionStyle": "construct"
-  }
+  ]
 }

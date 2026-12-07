@@ -1,13 +1,25 @@
 {
   "title": "Productivity Jumps Stair-Step Infographic",
+  "description": "An interactive stair-step infographic showing how each new AI tool cuts the person-hours needed to build an intelligent textbook: Manual (3,000 hrs), ChatGPT (1,000 hrs), Claude Code (100 hrs), and Claude Code Skills (10 hrs). Click a step to reveal a detailed description of that tool.",
   "creator": "Dan McCreary",
-  "subject": "Intelligent Textbooks / AI-Assisted Content Creation",
-  "description": "An interactive stair-step infographic showing how each new AI tool reduces the person-hours needed to build an intelligent textbook: Manual (3,000 hrs), ChatGPT (1,000 hrs), Claude Code (100 hrs), and Claude Code Skills (10 hrs). Click a step to reveal a detailed description of that tool.",
   "date": "2026-06-02",
+  "subject": [
+    "intelligent textbooks",
+    "AI-assisted authoring",
+    "productivity",
+    "Claude Code Skills",
+    "educational technology"
+  ],
   "type": "Interactive Simulation",
   "format": "text/html",
-  "language": "en",
+  "language": "en-US",
   "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/productivity-jumps/",
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Illustrate, Compare, Explain",
+  "completion_status": "implemented",
+  "canvasHeight": 595,
   "educational": {
     "gradeLevel": [
       "Undergraduate",
@@ -25,8 +37,34 @@
     "prerequisites": [
       "Familiarity with the idea of authoring digital educational content"
     ],
-    "standards": []
+    "standards": [],
+    "audience": "Educators, instructional designers and content authors interested in AI-assisted textbook authoring",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive infographic",
+    "typicalAgeRange": "18-"
   },
+  "pedagogical": {
+    "teachingStrategy": "Interactive exploration with progressive disclosure",
+    "keyQuestions": [
+      "How many person-hours does each authoring approach require?",
+      "Which transition produces the largest single productivity jump?",
+      "Why does encoding workflows as Skills outperform prompting individual pages?"
+    ],
+    "commonMisconceptions": [
+      "Productivity gains from AI tooling are incremental rather than order-of-magnitude",
+      "All AI assistance offers the same speed-up regardless of how it is applied"
+    ],
+    "assessmentOpportunities": [
+      "Ask students to rank the four approaches by person-hours and justify the ordering",
+      "Have students estimate the speed-up multiplier between adjacent steps"
+    ],
+    "bloomLevel": "Understand",
+    "bloomVerb": "Illustrate, Compare, Explain",
+    "learningObjective": "Learners will compare the person-hours needed to author an intelligent textbook with four generations of tooling and explain why reusable Claude Code Skills produce an order-of-magnitude jump.",
+    "interactionPattern": "Click-to-reveal stair-step chart with Prev/Next/Reset navigation"
+  },
+  "lastUpdated": "2026-12-07",
   "technical": {
     "framework": "p5.js",
     "version": "1.11.10",
@@ -60,22 +98,6 @@
         "label": "Reset",
         "purpose": "Return the selection to the Manual baseline step"
       }
-    ]
-  },
-  "pedagogical": {
-    "teachingStrategy": "Interactive exploration with progressive disclosure",
-    "keyQuestions": [
-      "How many person-hours does each authoring approach require?",
-      "Which transition produces the largest single productivity jump?",
-      "Why does encoding workflows as Skills outperform prompting individual pages?"
-    ],
-    "commonMisconceptions": [
-      "Productivity gains from AI tooling are incremental rather than order-of-magnitude",
-      "All AI assistance offers the same speed-up regardless of how it is applied"
-    ],
-    "assessmentOpportunities": [
-      "Ask students to rank the four approaches by person-hours and justify the ordering",
-      "Have students estimate the speed-up multiplier between adjacent steps"
     ]
   },
   "chapter": ""

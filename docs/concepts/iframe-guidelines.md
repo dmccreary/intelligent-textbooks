@@ -13,7 +13,7 @@ looks like this:
 
 ```html
 <iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html"
-    width="100%" height="480px"></iframe>
+    width="100%" height="479px"></iframe>
 ```
 
 Two attributes.  One line.  No classes, no inline styles,
@@ -45,7 +45,7 @@ Pages URL for the textbook that hosts the MicroSim:
 
 ```html
 <iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html"
-    width="100%" height="480px"></iframe>
+    width="100%" height="479px"></iframe>
 ```
 
 The `src` always points back to the GitHub Pages site of the
@@ -276,12 +276,12 @@ this with an inline style if they want a different appearance:
 ```html
 <!-- Use the MicroSim on an external site with a custom border -->
 <iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html"
-    width="100%" height="480px"
+    width="100%" height="479px"
     style="border: 1px solid #ccc;"></iframe>
 
 <!-- Or remove the border entirely -->
 <iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html"
-    width="100%" height="480px"
+    width="100%" height="479px"
     style="border: none;"></iframe>
 ```
 
@@ -303,14 +303,14 @@ copies from a MicroSim page should look like this:
 
 ```html
 <iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html"
-    width="100%" height="480px"></iframe>
+    width="100%" height="479px"></iframe>
 ```
 
 **With accessibility enhancements:**
 
 ```html
 <iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html"
-    width="100%" height="480px"
+    width="100%" height="479px"
     title="Interactive sine wave simulation"></iframe>
 ```
 
@@ -318,7 +318,7 @@ copies from a MicroSim page should look like this:
 
 ```html
 <iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html"
-    width="100%" height="480px"
+    width="100%" height="479px"
     title="Interactive sine wave simulation"
     style="border: 2px solid blue; overflow: hidden;"></iframe>
 ```

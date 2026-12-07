@@ -1,0 +1,36 @@
+{
+  "title": "Levels of Interactivity in Intelligent Textbooks MicroSim",
+  "description": "Interactive pyramid of the six levels of interactivity in intelligent textbooks, from static content to advanced simulations. Hover or tap each level to explore its sub-levels; a progress bar tracks explored levels and fires confetti cannons when all six are done.",
+  "creator": "Dan McCreary",
+  "date": "2025-05-16",
+  "subject": [
+    "intelligent textbooks",
+    "levels of interactivity",
+    "MicroSims",
+    "educational technology"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/levels-of-interactivity/",
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Describe, Classify",
+  "completion_status": "implemented",
+  "canvasHeight": 627,
+  "educational": {
+    "audience": "Educators, instructional designers, and textbook authors",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive infographic",
+    "typicalAgeRange": "18-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Understand",
+    "bloomVerb": "Describe, Classify",
+    "learningObjective": "Students will describe the six levels of interactivity in intelligent textbooks and classify an example learning resource at the appropriate level.",
+    "interactionPattern": "Hover-or-tap exploration with a progress bar and completion celebration"
+  },
+  "lastUpdated": "2026-12-07"
+}

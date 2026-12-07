@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <main class="container" aria-label="Implementation decision matrix: a three by three grid that maps technical capability and data readiness to a recommended intelligent textbook level">
         <h1>Implementation Decision Matrix</h1>
         <p class="subtitle">Choosing the right level based on capability and investment</p>
 
@@ -22,13 +22,6 @@
             </div>
 
             <div class="grid-container">
-                <div class="x-axis">
-                    <span>Low</span>
-                    <span>Medium</span>
-                    <span>High</span>
-                </div>
-                <div class="x-label">Data Infrastructure & Privacy Readiness</div>
-
                 <div class="grid">
                     <!-- Row 1: High capability -->
                     <div class="cell level-4">
@@ -99,6 +92,13 @@
                         </div>
                     </div>
                 </div>
+
+                <div class="x-axis">
+                    <span>Low</span>
+                    <span>Medium</span>
+                    <span>High</span>
+                </div>
+                <div class="x-label">Data Infrastructure & Privacy Readiness</div>
             </div>
         </div>
 
@@ -116,6 +116,6 @@
                 <div class="rec-body">Building <strong>Level 3 infrastructure now</strong> positions you for Level 4-5 capabilities as AI matures—but requires privacy compliance investment.</div>
             </div>
         </div>
-    </div>
+    </main>
 </body>
 </html>

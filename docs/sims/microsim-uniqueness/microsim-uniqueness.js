@@ -1,4 +1,5 @@
 // MicroSim Uniqueness - Interactive Three-Circle Venn Diagram
+// CANVAS_HEIGHT: 480
 // Demonstrates the unique intersection of Simplicity, Accessibility, and AI Generation
 
 // Canvas dimensions
@@ -19,6 +20,9 @@ let centerX, centerY;
 let radius = 100;
 let triangleHeight;
 
+// Vertical offset applied to the whole diagram when drawing
+const DRAW_OFFSET_Y = 30;
+
 // Hover detection
 let hoveredRegion = null;
 
@@ -30,8 +34,8 @@ const tooltips = {
   'ai': 'AI Generation: Created in seconds by language models through standardized patterns.  Extensive libraries of rules and templates guide LLMs to generate highly usable interactive simulations.',
   'simplicity-accessibility': 'Simple & Accessible: Easy to embed and use across all platforms',
   'simplicity-ai': 'Simple & AI-Powered: Standardized patterns enable rapid AI generation',
-  'accessibility-ai': 'Accessible & AI-Generated: AI can generate complex javascripts programs that are universally compatible.  However, these  content such aa a raw SVG drawing.',
-  'none': 'Click on any region to learn more about what makes MicroSims unique'
+  'accessibility-ai': 'Accessible & AI-Generated: AI can generate complex JavaScript programs that run on any device. However, without simplicity they are hard to read, modify, and reuse.',
+  'none': 'Hover over any region to learn more about what makes MicroSims unique'
 };
 
 function setup() {
@@ -42,7 +46,7 @@ function setup() {
   // Calculate circle positions in equilateral triangle formation
   initializeCircles();
 
-  describe('Interactive Venn diagram showing the three key characteristics that make MicroSims unique: Simplicity, Accessibility, and AI Generation', LABEL);
+  describe('Interactive Venn diagram showing the three key characteristics that make MicroSims unique: Simplicity, Accessibility, and AI Generation');
 }
 
 function initializeCircles() {
@@ -106,7 +110,7 @@ function draw() {
   // drawing context for the three circles and labels
   push();
   // move the entier drawing down 20
-  translate(0, 30)
+  translate(0, DRAW_OFFSET_Y);
   
   // Draw the three ellipses with blend mode for overlapping regions
   push();
@@ -163,9 +167,13 @@ function detectHoveredRegion() {
     return;
   }
 
-  // Calculate distances from mouse to each circle center
-  let distances = circles.map(c => dist(mouseX, mouseY, c.x, c.y));
-  let insideCircles = distances.map(d => d < radius);
+  // The ellipses are drawn inside translate(0, DRAW_OFFSET_Y), 2.5*radius wide and 2*radius tall,
+  // so hit-test against that same ellipse shape (not a plain circle).
+  let insideCircles = circles.map(c => {
+    let nx = (mouseX - c.x) / (radius * 1.25);
+    let ny = (mouseY - DRAW_OFFSET_Y - c.y) / radius;
+    return nx * nx + ny * ny < 1;
+  });
 
   // Determine which region
   let insideCount = insideCircles.filter(x => x).length;
@@ -199,7 +207,7 @@ function drawTooltip() {
   if (hoveredRegion && tooltips[hoveredRegion]) {
     fill('black');
     noStroke();
-    textSize(20);
+    textSize(16);
     textAlign(LEFT, TOP);
 
     // Word wrap the tooltip text
@@ -209,7 +217,7 @@ function drawTooltip() {
     let lines = [];
     let currentLine = '';
 
-    textSize(20);
+    textSize(16);
     for (let word of words) {
       let testLine = currentLine + word + ' ';
       if (textWidth(testLine) > maxWidth) {
@@ -225,7 +233,7 @@ function drawTooltip() {
     let yPos = drawHeight + 25;
     for (let line of lines) {
       text(line.trim(), 10, yPos);
-      yPos += 24;
+      yPos += 20;
     }
   }
 }

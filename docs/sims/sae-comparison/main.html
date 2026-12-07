@@ -7,90 +7,90 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <main class="container" aria-label="Side-by-side comparison of SAE J3016 vehicle automation levels and intelligent textbook levels">
         <h1>Autonomous Vehicles vs Intelligent Textbooks</h1>
         <p class="subtitle">Parallel classification frameworks for emerging technologies</p>
 
-        <div class="comparison-table">
-            <div class="header-row">
-                <div class="level-col">Level</div>
-                <div class="sae-col">SAE J3016 (Vehicles)</div>
-                <div class="textbook-col">Intelligent Textbooks</div>
+        <div class="comparison-table" role="table" aria-label="SAE J3016 level versus intelligent textbook level">
+            <div class="header-row" role="row">
+                <div class="level-col" role="columnheader">Level</div>
+                <div class="sae-col" role="columnheader">SAE J3016 (Vehicles)</div>
+                <div class="textbook-col" role="columnheader">Intelligent Textbooks</div>
             </div>
 
-            <div class="data-row level-0">
-                <div class="level-col">
+            <div class="data-row level-0" role="row">
+                <div class="level-col" role="cell">
                     <span class="level-badge">0/1</span>
                 </div>
-                <div class="sae-col">
+                <div class="sae-col" role="cell">
                     <strong>No/Driver Assistance</strong>
                     <p>Human does all driving; or vehicle assists with steering OR acceleration</p>
                 </div>
-                <div class="textbook-col">
+                <div class="textbook-col" role="cell">
                     <strong>Static Textbook</strong>
                     <p>Fixed content, no interactivity; student navigates linearly</p>
                 </div>
             </div>
 
-            <div class="data-row level-2">
-                <div class="level-col">
+            <div class="data-row level-2" role="row">
+                <div class="level-col" role="cell">
                     <span class="level-badge">2</span>
                 </div>
-                <div class="sae-col">
+                <div class="sae-col" role="cell">
                     <strong>Partial Automation</strong>
                     <p>Vehicle controls steering AND acceleration; human monitors and intervenes</p>
                 </div>
-                <div class="textbook-col">
+                <div class="textbook-col" role="cell">
                     <strong>Interactive Content</strong>
                     <p>Multimedia, quizzes, simulations; student still controls learning path</p>
                 </div>
             </div>
 
-            <div class="threshold-row">
+            <div class="threshold-row" role="presentation">
                 <div class="threshold-label">
-                    <span class="threshold-icon">⚠</span>
+                    <span class="threshold-icon" aria-hidden="true">⚠</span>
                     DATA COLLECTION THRESHOLD
-                    <span class="threshold-icon">⚠</span>
+                    <span class="threshold-icon" aria-hidden="true">⚠</span>
                 </div>
             </div>
 
-            <div class="data-row level-3">
-                <div class="level-col">
+            <div class="data-row level-3" role="row">
+                <div class="level-col" role="cell">
                     <span class="level-badge">3</span>
                 </div>
-                <div class="sae-col">
+                <div class="sae-col" role="cell">
                     <strong>Conditional Automation</strong>
                     <p>Vehicle handles most driving; human must respond to intervention requests</p>
                 </div>
-                <div class="textbook-col">
+                <div class="textbook-col" role="cell">
                     <strong>Adaptive Textbook</strong>
                     <p>Content adapts based on performance; system tracks individual progress</p>
                 </div>
             </div>
 
-            <div class="data-row level-4">
-                <div class="level-col">
+            <div class="data-row level-4" role="row">
+                <div class="level-col" role="cell">
                     <span class="level-badge">4</span>
                 </div>
-                <div class="sae-col">
+                <div class="sae-col" role="cell">
                     <strong>High Automation</strong>
                     <p>Vehicle handles all driving in defined conditions; no human intervention needed</p>
                 </div>
-                <div class="textbook-col">
+                <div class="textbook-col" role="cell">
                     <strong>Chatbot Integration</strong>
                     <p>AI tutor provides real-time assistance; system logs conversations</p>
                 </div>
             </div>
 
-            <div class="data-row level-5">
-                <div class="level-col">
+            <div class="data-row level-5" role="row">
+                <div class="level-col" role="cell">
                     <span class="level-badge">5</span>
                 </div>
-                <div class="sae-col">
+                <div class="sae-col" role="cell">
                     <strong>Full Automation</strong>
                     <p>Vehicle handles all driving in all conditions; steering wheel optional</p>
                 </div>
-                <div class="textbook-col">
+                <div class="textbook-col" role="cell">
                     <strong>Autonomous AI Textbook</strong>
                     <p>AI fully understands learner; generates personalized experiences in real-time</p>
                 </div>
@@ -100,6 +100,6 @@
         <div class="key-insight">
             <strong>Key Parallel:</strong> Both frameworks identify Level 3 as the inflection point where the system takes significant control and requires new regulatory approaches—liability frameworks for vehicles, privacy frameworks for education.
         </div>
-    </div>
+    </main>
 </body>
 </html>

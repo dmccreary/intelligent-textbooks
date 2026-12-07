@@ -1,4 +1,5 @@
 // Three-Color DFS Cycle Detection Visualization
+// CANVAS_HEIGHT: 646
 // Step-by-step animation of the algorithm used to detect cycles in learning graphs
 
 // Define node colors based on DFS states
@@ -37,9 +38,9 @@ const edgeData = [
     { from: 1, to: 2 },
     { from: 1, to: 3 },
     { from: 2, to: 4 },
-    { from: 3, to: 4 },
+    { from: 3, to: 4 },  // BACK EDGE - found from Loops while Recursion is still on the stack
     { from: 3, to: 5 },
-    { from: 4, to: 3 },  // BACK EDGE - creates cycle!
+    { from: 4, to: 3 },
     { from: 4, to: 6 },
     { from: 5, to: 7 },
     { from: 6, to: 7 },
@@ -61,7 +62,7 @@ const steps = [
     { action: 'visit', nodeId: 2, description: 'Visit Functions (neighbor of Variables): Color it Yellow and push onto stack.' },
     { action: 'visit', nodeId: 4, description: 'Visit Recursion (neighbor of Functions): Color it Yellow and push onto stack.' },
     { action: 'visit', nodeId: 3, description: 'Visit Loops (neighbor of Recursion): Color it Yellow and push onto stack.' },
-    { action: 'cycle', fromId: 4, toId: 3, description: 'CYCLE DETECTED! From Recursion, we check neighbor Loops which is already Yellow (on stack). Back edge found!' },
+    { action: 'cycle', fromId: 3, toId: 4, description: 'CYCLE DETECTED! From Loops, we check its neighbor Recursion, which is already Yellow (on the stack). The edge Loops → Recursion is a back edge!' },
     { action: 'visit', nodeId: 5, description: 'Continue DFS: Visit Data Structures (neighbor of Loops): Color it Yellow and push onto stack.' },
     { action: 'visit', nodeId: 7, description: 'Visit Arrays (neighbor of Data Structures): Color it Yellow and push onto stack.' },
     { action: 'visit', nodeId: 8, description: 'Visit Sorting (neighbor of Arrays): Color it Yellow and push onto stack.' },
@@ -210,6 +211,7 @@ function highlightBackEdge(fromId, toId) {
                 label: 'CYCLE!',
                 font: {
                     color: '#f44336',
+                    align: 'top',
                     size: 14,
                     strokeWidth: 3,
                     strokeColor: '#ffffff'

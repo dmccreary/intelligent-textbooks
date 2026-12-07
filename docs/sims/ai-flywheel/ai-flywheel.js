@@ -1,4 +1,5 @@
 // AI Flywheel MicroSim using pure p5.js
+// CANVAS_HEIGHT: 470
 // Canvas dimensions
 let canvasWidth = 500;
 let drawHeight = 400;

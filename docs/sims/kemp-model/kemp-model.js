@@ -1,9 +1,10 @@
 // Kemp Design Model MicroSim
+// CANVAS_HEIGHT: 710
 // Educational tool to explore the flexible, circular instructional design model
 
 // Canvas dimensions - REQUIRED structure
 let canvasWidth = 800;              // Initial width (responsive)
-let drawHeight = 550;               // Drawing/simulation area height
+let drawHeight = 610;               // Drawing/simulation area height
 let controlHeight = 100;            // Controls area height
 let canvasHeight = drawHeight + controlHeight;
 let margin = 20;                    // Margin for visual elements
@@ -23,8 +24,8 @@ let animateConnections = false;
 
 // Visual properties
 let centerX, centerY;
-let circleRadius = 200;
-let elementRadius = 50;
+let circleRadius = 170;
+let elementRadius = 42;
 
 // Controls
 let resetButton;
@@ -45,11 +46,12 @@ let kempColors = [
 ];
 
 function setup() {
+  updateCanvasSize();
   const canvas = createCanvas(canvasWidth, canvasHeight);
   canvas.parent(document.querySelector('main'));
   
   centerX = canvasWidth / 2;
-  centerY = drawHeight / 2;
+  centerY = drawHeight / 2 + 50;   // leave room for the title and subtitle above the ring
   
   // Initialize Kemp elements
   initializeElements();
@@ -57,7 +59,7 @@ function setup() {
   // Create controls
   createControls();
   
-  describe('Interactive Kemp Design Model showing nine interconnected elements arranged in a circle. Click any element to see its details and connections to other elements. The model emphasizes flexibility and non-linear design.', LABEL);
+  describe('Interactive Kemp Design Model showing nine interconnected elements arranged in a circle. Click any element to see its details and connections to other elements. The model emphasizes flexibility and non-linear design.');
 }
 
 function initializeElements() {
@@ -213,13 +215,6 @@ function createControls() {
   resetButton.position(420, yPos);
   resetButton.mousePressed(resetSimulation);
   
-  // Info text
-  yPos += 35;
-  textSize(12);
-  fill('#666');
-  noStroke();
-  textAlign(LEFT, CENTER);
-  text('Click any element to see details and connections. Kemp model is flexible - start anywhere!', 20, yPos + 5);
 }
 
 function resetSimulation() {
@@ -228,7 +223,7 @@ function resetSimulation() {
 }
 
 function draw() {
-  updateCanvasSize()
+  updateCanvasSize();
   // Drawing area (light blue background)
   fill('aliceblue');
   noStroke();
@@ -258,6 +253,11 @@ function draw() {
   fill('#666');
   text('A flexible, circular approach to instructional design', centerX, 48);
   
+  // Instruction text in the control area
+  textSize(12);
+  textAlign(LEFT, CENTER);
+  text('Click any element to see details and connections. Kemp model is flexible - start anywhere!', 20, drawHeight + 65);
+
   // Reset text settings
   textAlign(LEFT, CENTER);
   textSize(defaultTextSize);
@@ -467,7 +467,7 @@ function drawElements() {
     textAlign(CENTER, CENTER);
     
     // Position label based on angle
-    let labelDist = elementRadius + 35;
+    let labelDist = elementRadius + 30 + abs(cos(elem.angle)) * 22;   // push side labels clear of the circle
     let labelX = x + cos(elem.angle) * labelDist;
     let labelY = y + sin(elem.angle) * labelDist;
     

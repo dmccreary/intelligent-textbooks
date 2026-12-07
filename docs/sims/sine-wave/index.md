@@ -1,30 +1,116 @@
 ---
-hide:
-  - toc
+title: "Sine Wave"
+description: "Interactive p5.js sine wave MicroSim with three sliders that change the amplitude, period and phase of a wave drawn on a Cartesian grid."
+image: /sims/sine-wave/sine-wave.png
+og:image: /sims/sine-wave/sine-wave.png
+twitter:image: /sims/sine-wave/sine-wave.png
+social:
+  cards: false
+quality_score: 100
 ---
-
 # Sine Wave
 
-<iframe src="./main.html" height="480px" scrolling="no"
-  style="overflow: hidden;"></iframe>
+<iframe src="main.html" width="100%" height="479" scrolling="no"></iframe>
 
-[Run the Sine Wave MicroSim](./main.html){ .md-button .md-button--primary }
-[Edit the Sine Wave MicroSim](https://editor.p5js.org/dmccreary/sketches/0SEATs3jW)
+[Run the Sine Wave MicroSim Fullscreen](main.html){ .md-button .md-button--primary }
 
-To include this MicroSim on your web site, just copy the following line of HTML code:
+[Edit the Sine Wave MicroSim in the p5.js Editor](https://editor.p5js.org/dmccreary/sketches/0SEATs3jW)
+
+Copy this iframe to your website:
 
 ```html
-<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html" height="480px" scrolling="no"
-  style="overflow: hidden;"></iframe>
+<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sine-wave/main.html" width="100%" height="479" scrolling="no"></iframe>
 ```
 
-In this demo, we use three range control sliders to change 
+## Description
+
+In this demo, we use three range control sliders to change
 the ways a sine wave is drawn on a canvas.
 The three parameters are:
 
 1. amplitude
 2. period
 3. and phase
+
+The wave is drawn on a Cartesian grid with (0,0) at the center of the drawing area and larger y values toward the top.
+The dashed gray lines are the x and y axes.
+
+### How to Use
+
+- **Amplitude** (0 to 2.00): drag the top slider to make the wave taller or shorter. The wave is up to 200 pixels tall; the label shows the amplitude in units of 100 pixels.
+- **Period** (1 to 100): drag the middle slider to stretch or compress the wave horizontally. The sketch plots y = amplitude · sin((x − phase) / period), so a larger period slider value produces a longer wavelength (2π × period pixels).
+- **Phase** (−314 to 314): drag the bottom slider to slide the whole wave left or right (in pixels) without changing its shape.
+
+The sliders update the plot continuously, and the readout to the left of each slider shows its current value.
+
+## Lesson Plan
+
+### Learning Objectives
+
+After using this MicroSim, students will be able to:
+
+1. **Describe** the basic properties of a sine wave: amplitude, period and phase.
+2. **Predict** how changing each slider changes the wave's height, length or horizontal position.
+3. **Demonstrate** the effect of each parameter by setting the sliders to match a target wave.
+4. **Explain** how amplitude, period and phase relate to real waves such as sound and light.
+
+### Target Audience
+
+9th grade geometry students (grades 9-10). Duration: 1-2 class periods (40-80 minutes).
+Tools needed: computers with internet access, the p5.js web editor, and a projector for demonstrations.
+
+### Prerequisites
+
+- Cartesian coordinates and graphing points
+- Basic idea of a function (input x produces output y)
+- Right-triangle trigonometry (sine) is helpful but not required
+
+### Activities
+
+1. **Introduction (10 minutes)**: Begin with a brief overview of sine waves and their significance in mathematics and the real world (e.g., sound waves, light waves). Introduce the p5.js tool and its purpose in visualizing mathematical concepts.
+2. **Demonstration (15 minutes)**: Project the MicroSim on the screen and explain each control slider:
+
+    - **Amplitude:** Height of the wave peaks.
+    - **Period:** Distance between successive wave peaks.
+    - **Phase:** Horizontal shift of the entire wave.
+3. **Interactive Activity (30 minutes)**: Students use the p5.js web editor to experiment with the sine wave. Tasks for students:
+
+    1. Adjust the amplitude and observe changes.
+    2. Modify the period and note the effects.
+    3. Change the phase and discuss how the wave shifts.
+
+    Encourage students to note their observations and any patterns they discover.
+4. **Group Discussion (10 minutes)**: Regroup and discuss the findings. Ask students to explain how each parameter affects the wave, and discuss practical applications of sine waves.
+5. **Homework (optional)**: Students create their own p5.js sketch that includes a sine wave with adjustable properties and write a brief report, with screenshots, explaining how changing each property affects the wave.
+6. **Extensions (optional)**: Introduce frequency and angular velocity; explore other trigonometric functions such as cosine and tangent using p5.js.
+
+### Assessment
+
+- A short quiz or worksheet (5-15 minutes) asking students to match wave diagrams with their corresponding amplitude, period and phase settings.
+- Students explain in a sentence each how amplitude, period and phase change the graph.
+- Optional: the homework sketch and report above.
+
+### Resources
+
+- Access to the p5.js web editor and basic tutorials.
+- Diagrams and explanations of sine waves and their properties.
+
+### Prompts Used
+
+The lesson plan above was generated with this prompt:
+
+```linenums="0"
+Generate a lesson plan for a 9th grade geometry class 
+that accompanies the following p5.js demonstration:
+
+The users see a sine wave on the screen.
+There are three range control sliders under the sine wave.
+One slider changes the amplitude of the sine wave.
+One slider changes the period of the sine wave.
+One slider changes the phase of the sine wave.
+```
+
+## Prompts and Code
 
 ### Prompt
 
@@ -37,9 +123,11 @@ Make the sliders span the width less the leftSliderMargin of 100.
 Draw and label the X and Y Axis.
 ```
 
-[Edit This MicroSim with the P5.js Editor](https://editor.p5js.org/dmccreary/sketches/f7E377T03)
+[Edit the original prompt-generated sketch in the p5.js Editor](https://editor.p5js.org/dmccreary/sketches/f7E377T03)
 
 ### Result
+
+The first version of the sketch generated from this prompt (the deployed MicroSim above is a later, responsive version that adds a control area and resizes with its container):
 
 ```js
 // sine wave with 3 sliders
@@ -131,77 +219,8 @@ function drawSineWave(amplitude, frequency, phase) {
     Create your own trigonometry demos by drawing
     the cosine and tangent functions.
 
-## Lesson Plan
-
-### Prompt
-
-```linenums="0"
-Generate a lesson plan for a 9th grade geometry class 
-that accompanies the following p5.js demonstration:
-
-The users see a sine wave on the screen.
-There are three range control sliders under the sine wave.
-One slider changes the amplitude of the sine wave.
-One slider changes the period of the sine wave.
-One slider changes the phase of the sine wave.
-```
-
-### Grade Level
-9th Grade  
-
-### Subject
-Geometry  
-
-### Duration
-1-2 class periods (40-80 minutes)  
-
-### Tools Needed
-Computers with internet access, p5.js web editor, projector for demonstrations.
-
-### Objectives
-1. Understand the basic properties of sine waves (amplitude, period, phase).
-2. Learn how to manipulate these properties using p5.js.
-3. Visualize the effects of changing each property on the shape of the sine wave.
-
-### Introduction (10 minutes)
-- Begin with a brief overview of sine waves and their significance in mathematics and the real world (e.g., sound waves, light waves).
-- Introduce the p5.js tool and its purpose in visualizing mathematical concepts.
-
-### Demonstration (15 minutes)
-- Project the p5.js sine wave demonstration on the screen.
-- Explain each control slider and its corresponding property:
-  - **Amplitude:** Height of the wave peaks.
-  - **Period:** Distance between successive wave peaks.
-  - **Phase:** Horizontal shift of the entire wave.
-
-### Interactive Activity (30 minutes)
-- Students will use the p5.js web editor to experiment with the sine wave.
-- Tasks for students:
-  1. Adjust the amplitude and observe changes.
-  2. Modify the period and note the effects.
-  3. Change the phase and discuss how the wave shifts.
-- Encourage students to note their observations and any patterns they discover.
-
-### Group Discussion (10 minutes)
-- Regroup and discuss the findings.
-- Ask students to explain how each parameter affects the wave.
-- Discuss practical applications of sine waves.
-
-### Assessment (5-15 minutes)
-- Provide a short quiz or worksheet asking students to match wave diagrams with their corresponding amplitude, period, and phase settings.
-
-### Homework (optional)
-- Students create their own p5.js sketch that includes a sine wave with adjustable properties.
-- They should write a brief report explaining how changing each property affects the wave and include screenshots of their sketch.
-
-### Extensions (optional)
-- Introduce concepts of frequency and angular velocity related to sine waves.
-- Explore other trigonometric functions like cosine and tangent using p5.js.
-
-### Resources
-- Access to the p5.js web editor and basic tutorials.
-- Diagrams and explanations of sine waves and their properties.
-
 ## References
 
-
+1. [Sine wave](https://en.wikipedia.org/wiki/Sine_wave) - Wikipedia - definition of the sine wave and its amplitude, frequency and phase parameters.
+2. [Phase (waves)](https://en.wikipedia.org/wiki/Phase_(waves)) - Wikipedia - explains phase shift of a periodic wave.
+3. [p5.js Reference](https://p5js.org/reference/) - p5.js project - documentation for createSlider(), createCanvas() and the drawing functions used by this MicroSim.

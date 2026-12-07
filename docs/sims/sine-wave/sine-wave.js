@@ -1,4 +1,5 @@
 // MicroSim for a responsive sine wave demonstration
+// CANVAS_HEIGHT: 475
 // Canvas dimensions
 let canvasWidth = 670;
 let drawHeight = 400;
@@ -25,8 +26,7 @@ function setup() {
   updateCanvasSize();
   const canvas = createCanvas(containerWidth, containerHeight);
   // This code will also work in the p5.js editor
-  var mainElement = document.querySelector('main');
-  canvas.parent(mainElement);
+  canvas.parent(document.querySelector('main'));
   
   textFont('Arial');
   textSize(defaultTextSize);
@@ -50,6 +50,7 @@ function setup() {
 function draw() {
   // Update canvasWidth after resize
   canvasWidth = containerWidth;
+  setLineDash([1, 0]);   // reset any dashed-line state left over from the previous frame
   
   // Background for drawing area
   fill('aliceblue');

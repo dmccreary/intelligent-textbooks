@@ -1,5 +1,84 @@
 {
+  "title": "ADDIE Workflow Interactive MicroSim",
+  "description": "An interactive p5.js diagram of the ADDIE instructional design model (Analysis, Design, Development, Implementation, Evaluation) with clickable phases, iteration arrows, and an animated flow.",
+  "creator": "Dan McCreary",
+  "date": "2025-10-21",
+  "subject": [
+    "ADDIE model",
+    "instructional design",
+    "iterative design",
+    "educational design",
+    "workflow"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/addie-workflow/",
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Identify, Explain",
+  "completion_status": "implemented",
+  "canvasHeight": 720,
+  "educational": {
+    "audience": "Undergraduate students, new instructional designers, teachers",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive diagram",
+    "typicalAgeRange": "18-"
+  },
+  "pedagogical": {
+    "pattern": "demonstration",
+    "bloomAlignment": [
+      "understand",
+      "apply",
+      "analyze"
+    ],
+    "bloomVerbs": [
+      "compare",
+      "describe",
+      "explain",
+      "summarize",
+      "apply"
+    ],
+    "pacing": "self-paced",
+    "supportsPrediction": false,
+    "dataVisibility": "high",
+    "feedbackType": [
+      "immediate",
+      "delayed",
+      "corrective",
+      "explanatory"
+    ],
+    "interactionStyle": "construct",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Identify, Explain",
+    "learningObjective": "Students will identify the five ADDIE phases, explain the purpose and key tasks of each, and describe why the model is iterative.",
+    "interactionPattern": "Click-to-explore diagram with toggles, animation and speed slider"
+  },
   "microsim": {
+    "dublinCore": {
+      "title": "ADDIE Workflow Interactive MicroSim",
+      "creator": [
+        "Dan McCreary"
+      ],
+      "subject": [
+        "ADDIE model",
+        "instructional design",
+        "iterative design",
+        "educational design",
+        "workflow"
+      ],
+      "description": "An interactive p5.js diagram of the ADDIE instructional design model (Analysis, Design, Development, Implementation, Evaluation) with clickable phases, iteration arrows, and an animated flow.",
+      "publisher": "Intelligent Textbooks",
+      "contributor": [],
+      "date": "2025-10-21",
+      "type": "Interactive Simulation",
+      "format": "text/html",
+      "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/addie-workflow/",
+      "language": "en-US",
+      "rights": "CC BY-SA 4.0"
+    },
     "title": "ADDIE Workflow Interactive Model",
     "description": "Interactive visualization of the ADDIE instructional design model showing the five phases (Analysis, Design, Development, Implementation, Evaluation) and their iterative relationships. Users can click phases to explore details and see how designers cycle through the process.",
     "subject": "Instructional Design",
@@ -32,7 +111,7 @@
     "author": "Intelligent Textbooks Project",
     "version": "1.0",
     "created_date": "2025-10-21",
-    "last_modified": "2025-10-21",
+    "last_modified": "2026-12-07",
     "license": "CC BY-SA 4.0",
     "framework": "p5.js",
     "canvas_dimensions": {
@@ -170,29 +249,6 @@
     "Apply",
     "Analyze"
   ],
-  "pedagogical": {
-    "pattern": "demonstration",
-    "bloomAlignment": [
-      "understand",
-      "apply",
-      "analyze"
-    ],
-    "bloomVerbs": [
-      "compare",
-      "describe",
-      "explain",
-      "summarize",
-      "apply"
-    ],
-    "pacing": "self-paced",
-    "supportsPrediction": false,
-    "dataVisibility": "high",
-    "feedbackType": [
-      "immediate",
-      "delayed",
-      "corrective",
-      "explanatory"
-    ],
-    "interactionStyle": "construct"
-  }
+  "dateModified": "2026-12-07",
+  "lastUpdated": "2026-12-07"
 }

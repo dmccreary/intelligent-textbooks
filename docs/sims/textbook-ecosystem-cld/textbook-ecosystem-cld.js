@@ -1,3 +1,5 @@
+// Intelligent Textbook Ecosystem - Causal Loop Diagram (vis-network)
+// CANVAS_HEIGHT: 878
 /*
     Intelligent Textbook Ecosystem - Causal Loop Diagram
 

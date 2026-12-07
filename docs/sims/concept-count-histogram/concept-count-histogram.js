@@ -1,5 +1,5 @@
 // Book Concept Count Histogram - Chart.js
-// CANVAS_HEIGHT: 540
+// CANVAS_HEIGHT: 454
 
 // Source: docs/sims/concept-analytics/book-concept-counts.csv
 const books = [
@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 Distribution of Concept Counts Across 55 Intelligent Textbooks
             </div>
             <div style="position: relative; height: 400px;">
-                <canvas id="histogram"></canvas>
+                <canvas id="histogram" role="img" aria-label="Histogram of concept counts per book across 55 intelligent textbooks, in 15 equal-width bins from 140 to 580 concepts. Hover a bar to list the books in that bin."></canvas>
             </div>
             <div id="stats" style="font-size: 12px; color: #444; text-align: center; padding-top: 6px;"></div>
         </div>

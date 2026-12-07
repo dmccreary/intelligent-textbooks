@@ -4,52 +4,35 @@
   "creator": "Dan McCreary",
   "date": "2025-11-24",
   "subject": [
-    "MicroSim"
+    "MicroSims",
+    "Venn diagram",
+    "simplicity",
+    "accessibility",
+    "AI generation",
+    "educational technology"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
   "language": "en-US",
   "rights": "CC BY 4.0",
-  "contributor": [
-    "Claude Code"
-  ],
-  "identifier": "https://dmccreary.github.io/microsims/sims/microsim-uniqueness/",
-  "publisher": "MicroSims Educational Platform",
-  "educationalLevel": "High School, College",
-  "learningResourceType": "simulation",
-  "audience": "Students, Educators",
-  "version": "1.0.0",
-  "bloomLevel": [
-    "Understand",
-    "Apply"
-  ],
-  "concepts": [
-    "MicroSim Uniqueness Interactive Venn Diagram"
-  ],
-  "prerequisites": [
-    "Basic understanding of the subject"
-  ],
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/microsim-uniqueness/",
   "library": "p5.js",
-  "visualizationType": [
-    "animation",
-    "diagram",
-    "interactive-demo",
-    "map",
-    "simulation"
-  ],
-  "learningObjectives": [
-    "Define the three defining characteristics of a MicroSim: simplicity of scope and parameters, accessibility through iframe embedding on any device, and generation by language models from standardized patterns",
-    "Interpret a three-circle Venn diagram by distinguishing single-circle regions, pairwise overlaps, and the central intersection where all three sets meet",
-    "Explain why MicroSims sit only at the center, so that dropping any one of the three characteristics yields ordinary educational software rather than a MicroSim",
-    "Compare the pairwise overlap regions to describe what a tool gains and lacks when it has just two of the three characteristics",
-    "Predict which region a given educational artifact belongs to based on its scope, embeddability, and how it was authored"
-  ],
-  "bloomsTaxonomy": [
-    "Remember",
-    "Understand",
-    "Analyze"
-  ],
+  "bloomLevel": "Understand",
+  "bloomVerb": "Define, Explain, Compare",
+  "completion_status": "implemented",
+  "canvasHeight": 480,
+  "educational": {
+    "audience": "Students, educators, and instructional designers",
+    "educationLevel": "High School, Higher Education",
+    "interactivityType": "active",
+    "learningResourceType": "interactive diagram",
+    "typicalAgeRange": "14-"
+  },
   "pedagogical": {
+    "bloomLevel": "Understand",
+    "bloomVerb": "Define, Explain, Compare",
+    "learningObjective": "Students will define the three defining characteristics of a MicroSim and explain why only the center of the Venn diagram, where all three overlap, is a MicroSim.",
+    "interactionPattern": "Hover-to-reveal Venn diagram regions",
     "pattern": "demonstration",
     "bloomAlignment": [
       "understand",
@@ -72,5 +55,43 @@
       "explanatory"
     ],
     "interactionStyle": "respond"
-  }
+  },
+  "lastUpdated": "2026-12-07",
+  "bloomLevels": [
+    "Understand",
+    "Apply"
+  ],
+  "prerequisites": [
+    "Familiarity with Venn diagrams is helpful; no other prior knowledge required"
+  ],
+  "contributor": [
+    "Claude Code"
+  ],
+  "publisher": "MicroSims Educational Platform",
+  "educationalLevel": "High School, College",
+  "learningResourceType": "simulation",
+  "audience": "Students, Educators",
+  "version": "1.0.0",
+  "concepts": [
+    "MicroSim Uniqueness Interactive Venn Diagram"
+  ],
+  "visualizationType": [
+    "animation",
+    "diagram",
+    "interactive-demo",
+    "map",
+    "simulation"
+  ],
+  "learningObjectives": [
+    "Define the three defining characteristics of a MicroSim: simplicity of scope and parameters, accessibility through iframe embedding on any device, and generation by language models from standardized patterns",
+    "Interpret a three-circle Venn diagram by distinguishing single-circle regions, pairwise overlaps, and the central intersection where all three sets meet",
+    "Explain why MicroSims sit only at the center, so that dropping any one of the three characteristics yields ordinary educational software rather than a MicroSim",
+    "Compare the pairwise overlap regions to describe what a tool gains and lacks when it has just two of the three characteristics",
+    "Predict which region a given educational artifact belongs to based on its scope, embeddability, and how it was authored"
+  ],
+  "bloomsTaxonomy": [
+    "Remember",
+    "Understand",
+    "Analyze"
+  ]
 }

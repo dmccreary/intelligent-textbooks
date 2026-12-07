@@ -48,7 +48,8 @@ body {
     border: 1px solid #ddd;
     border-top: none;
     padding: 15px;
-    min-height: 100px;
+    height: 220px;
+    overflow-y: auto;
 }
 
 .details-panel h3 {
@@ -60,6 +61,10 @@ body {
 .details-content {
     font-size: 0.9em;
     line-height: 1.5;
+}
+
+.details-content ul {
+    padding-left: 22px;
 }
 
 .details-content h4 {

@@ -34,8 +34,8 @@ fetch('data.json')
       const degree = outDegree[node.id];
 
       // Scale font size and margin based on out-degree
-      const fontSize = 12 + (degree * 2);
-      const margin = 6 + (degree * 4);
+      const fontSize = 12 + Math.round(degree * 0.8);
+      const margin = 4 + Math.round(degree * 1.2);
       const backgroundColor = getLevelColor(node.level);
 
       return {
@@ -81,8 +81,9 @@ fetch('data.json')
               enabled: true,
               direction: 'LR',
               sortMethod: 'directed',
-              levelSeparation: 250,
-              nodeSpacing: 70
+              levelSeparation: 230,
+              nodeSpacing: 38,
+              treeSpacing: 26
             }
           },
           physics: { enabled: false }

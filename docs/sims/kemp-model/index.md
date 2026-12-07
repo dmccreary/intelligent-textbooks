@@ -1,45 +1,97 @@
 ---
 title: "Kemp Instructional Design Model MicroSim"
-description: "Interactive infographic MicroSim of the Kemp Design Model, developed by Jerrold Kemp in 1977, offers a flexible, holistic approach to instructional design.  The diagram is a circle of tasks."
-image: "sims/kemp-model/kemp-model.png"
-og:image: "/sims/kemp-model/kemp-model.png"
+description: "Interactive infographic of the Kemp Design Model, developed by Jerrold Kemp in 1977. Nine interdependent instructional design elements are arranged in a circle so designers can start at any point and move in any direction."
+image: /sims/kemp-model/kemp-model.png
+og:image: /sims/kemp-model/kemp-model.png
+twitter:image: /sims/kemp-model/kemp-model.png
 social:
-   cards: false
-hide:
-  - toc
+  cards: false
+quality_score: 100
 ---
 # Kemp Instructional Design Model MicroSim
 
-Use these templates to create a MicroSim that can
-be added to any website with just a single ```iframe``` HTML element.
+<iframe src="main.html" width="100%" height="714px" scrolling="no"></iframe>
 
-<iframe src="./main.html" width="620px" height="550px" scrolling="no"
-  style="overflow: hidden;"></iframe>
+[Run Kemp Instructional Design Model Fullscreen](main.html){ .md-button .md-button--primary }
+[Edit in the p5.js Editor](https://editor.p5js.org/dmccreary/sketches/dJq4nTXE4)
+
+Copy this iframe to your website:
 
 ```html
-<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/kemp-modelME/mains.html" width="600px" height="450px" scrolling="no"
-  style="overflow: hidden;"></iframe>
+<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/kemp-model/main.html" width="100%" height="714px" scrolling="no"></iframe>
 ```
 
-[Run the MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
-
-[Edit this MicroSim](https://editor.p5js.org/dmccreary/sketches/dJq4nTXE4)
-
-[Run Kemp Model](./main.html)
-
-## Overview
+## Description
 
 The Kemp Design Model, developed by Jerrold Kemp in 1977, offers a flexible, holistic approach to instructional design. Unlike linear models like ADDIE or iterative models like SAM, Kemp presents nine interdependent elements arranged in a circle, emphasizing that designers can start at any point and move in any direction based on project needs. This interactive MicroSim helps you explore the Kemp model's flexibility and understand how all elements interconnect.
 
-## Learning Objectives
+### Interactive Features
 
-After using this MicroSim, you will be able to:
+- **Clickable Elements**: Click any of the nine circular elements to see detailed information
+- **Element Details Panel**: View description and examples for each selected element
+- **Show All Connections**: Toggle to see how all elements interconnect
+- **Animate Connections**: Watch connections flow to visualize relationships
+- **Flexible Navigation**: Select elements in any order to emphasize model flexibility
+- **Visual Indicators**: Color-coding and icons for each element
+- **Hover Effects**: Element highlights when mouse hovers over it
 
-- Identify the nine elements of the Kemp Design Model
-- Explain how Kemp differs from linear and iterative models
-- Understand the flexible, non-sequential nature of the model
-- Recognize how elements interconnect and influence each other
-- Apply Kemp's holistic approach to instructional design projects
+### How to Use
+
+#### Exploration Mode
+
+1. Click on different elements to explore each one
+2. Read the descriptions and examples in the details panel
+3. Notice that you can click elements in any order
+4. Close the panel by clicking the × button
+
+#### Connection Visualization
+
+1. Click "Show All Connections" to see interconnectedness
+2. Enable "Animate Connections" to watch data flow
+3. Select a single element to see its specific connections
+4. Observe how one element relates to all others
+
+#### Understanding Flexibility
+
+1. Try clicking elements in different orders
+2. Notice there's no required starting point
+3. Recognize you can revisit elements as needed
+4. Understand that real projects jump between elements
+
+## Lesson Plan
+
+### Learning Objectives
+
+After using this MicroSim, students will be able to:
+
+- **Identify** the nine elements of the Kemp Design Model
+- **Explain** how Kemp differs from linear models such as ADDIE and iterative models such as SAM
+- **Describe** the flexible, non-sequential nature of the model and how its elements interconnect
+- **Apply** Kemp's holistic approach by choosing an appropriate starting element for a given project
+
+### Target Audience
+
+Undergraduate students in instructional design, educational technology, or teacher preparation, and practicing instructional designers and corporate trainers.
+
+### Prerequisites
+
+- Basic understanding of instructional design
+- Familiarity with at least one other design model (ADDIE recommended)
+- Understanding of learning objectives and assessment
+
+### Activities
+
+1. **Explore (5 min):** Click each of the nine elements in any order and read the details panel for each one.
+2. **Connect (5 min):** Turn on **Show All Connections** and **Animate Connections**, then select a single element to see which others it influences.
+3. **Sequence (10 min):** In pairs, click elements in the order Objectives, Evaluation, Learners, Problems and justify why that order might suit a real project.
+4. **Compare (10 min):** Discuss the *Kemp vs. ADDIE* and *Kemp vs. SAM* sections below, then pick a project where each model fits best.
+
+### Assessment
+
+- Ask students to name the starting element they would choose for three different project scenarios and justify each choice.
+- Have students explain how changing one element (for example, Learner Characteristics) affects the others.
+- Ask students to compare Kemp with ADDIE or SAM for a specific scenario.
+- Use the Discussion Questions and the *Try This Challenge* section below as exit tickets.
 
 ## The Nine Elements of Kemp
 
@@ -48,6 +100,7 @@ After using this MicroSim, you will be able to:
 **Focus**: Identify what learners need to know or be able to do
 
 **Key Questions**:
+
 - What gaps exist in current performance?
 - What learning needs must be addressed?
 - What problems will instruction solve?
@@ -59,6 +112,7 @@ After using this MicroSim, you will be able to:
 **Focus**: Examine who your learners are and what they bring
 
 **Key Questions**:
+
 - What prior knowledge do learners have?
 - What are their learning preferences?
 - What motivates them to learn?
@@ -70,6 +124,7 @@ After using this MicroSim, you will be able to:
 **Focus**: Determine subject content and skills to be learned
 
 **Key Questions**:
+
 - What specific content must be covered?
 - What skills need to be developed?
 - What knowledge domains are involved?
@@ -81,6 +136,7 @@ After using this MicroSim, you will be able to:
 **Focus**: State specific, measurable learning outcomes
 
 **Key Questions**:
+
 - What will learners be able to do after instruction?
 - How will success be measured?
 - What performance criteria apply?
@@ -92,6 +148,7 @@ After using this MicroSim, you will be able to:
 **Focus**: Arrange content in logical, effective order
 
 **Key Questions**:
+
 - In what order should concepts be taught?
 - What are the prerequisites?
 - How should complexity progress?
@@ -103,6 +160,7 @@ After using this MicroSim, you will be able to:
 **Focus**: Design teaching methods and learning activities
 
 **Key Questions**:
+
 - What teaching methods will be most effective?
 - What learning activities support objectives?
 - How will learners engage with content?
@@ -114,6 +172,7 @@ After using this MicroSim, you will be able to:
 **Focus**: Plan how instruction will be delivered
 
 **Key Questions**:
+
 - What delivery format is most appropriate?
 - What technology will be used?
 - How will content be distributed?
@@ -125,6 +184,7 @@ After using this MicroSim, you will be able to:
 **Focus**: Develop assessments to measure learning
 
 **Key Questions**:
+
 - How will learning be assessed?
 - What evaluation methods align with objectives?
 - When will assessment occur?
@@ -136,54 +196,12 @@ After using this MicroSim, you will be able to:
 **Focus**: Select resources and support needed
 
 **Key Questions**:
+
 - What resources are required?
 - What budget and timeline constraints exist?
 - What support services are needed?
 
 **Examples**: Budget, materials, technology, personnel, facilities, technical support
-
-## Interactive Features
-
-**Clickable Elements**: Click any of the nine circular elements to see detailed information
-
-**Element Details Panel**: View description and examples for each selected element
-
-**Show All Connections**: Toggle to see how all elements interconnect
-
-**Animate Connections**: Watch connections flow to visualize relationships
-
-**Flexible Navigation**: Select elements in any order to emphasize model flexibility
-
-**Visual Indicators**: Color-coding and icons for each element
-
-**Hover Effects**: Element highlights when mouse hovers over it
-
-## How to Use
-
-### Exploration Mode
-
-1. Click on different elements to explore each one
-2. Read the descriptions and examples in the details panel
-3. Notice that you can click elements in any order
-4. Close the panel by clicking the × button
-
-### Connection Visualization
-
-1. Click "Show All Connections" to see interconnectedness
-2. Enable "Animate Connections" to watch data flow
-3. Select a single element to see its specific connections
-4. Observe how one element relates to all others
-
-### Understanding Flexibility
-
-1. Try clicking elements in different orders
-2. Notice there's no required starting point
-3. Recognize you can revisit elements as needed
-4. Understand that real projects jump between elements
-
-## MicroSim
-
-<iframe src="main.html" width="100%" height="652" frameborder="0" scrolling="no"></iframe>
 
 ## Key Principles of the Kemp Model
 
@@ -236,42 +254,49 @@ Multiple elements explicitly consider learner needs:
 ### Kemp vs. ADDIE
 
 **ADDIE:**
+
 - Linear, sequential phases
 - Must complete each phase before next
 - Fixed starting point (Analysis)
 - Structured and systematic
 
 **Kemp:**
+
 - Circular, interconnected elements
 - Can address elements in any order
 - No fixed starting point
 - Flexible and adaptive
 
 **When to Use Each:**
+
 - ADDIE: Clear requirements, regulatory needs, traditional contexts
 - Kemp: Flexible situations, ongoing projects, complex constraints
 
 ### Kemp vs. SAM
 
 **SAM:**
+
 - Iterative cycles through design/development
 - Rapid prototyping focus
 - Time-boxed sprints
 - Agile methodology
 
 **Kemp:**
+
 - Continuous element consideration
 - Holistic system view
 - Flexible timing
 - Adaptive methodology
 
 **When to Use Each:**
+
 - SAM: Quick delivery needed, prototyping culture, unclear requirements
 - Kemp: Complex projects, multiple stakeholders, interconnected factors
 
 ### Kemp's Unique Value
 
 **What Kemp offers that others don't:**
+
 - Explicit support services element
 - Equal emphasis on all factors
 - No implied hierarchy or sequence
@@ -305,18 +330,6 @@ Multiple elements explicitly consider learner needs:
 - Subject matter experts focus on task analysis
 - Learning scientists focus on instructional strategies
 - Technology teams focus on delivery planning
-
-## Discussion Questions
-
-1. **Flexibility**: What are advantages and disadvantages of Kemp's flexibility compared to ADDIE's structure?
-
-2. **Starting Point**: For a corporate training project on new software, which Kemp element would you start with? Why?
-
-3. **Interconnections**: How might changes to "Learner Characteristics" affect other elements in the model?
-
-4. **Application**: Describe a project where Kemp's flexibility would be especially valuable.
-
-5. **Comparison**: When might ADDIE's structure be preferable to Kemp's flexibility?
 
 ## Using Kemp in Practice
 
@@ -371,6 +384,7 @@ Jump between elements based on information availability and project needs
 **Problem**: Team feels lost without clear structure
 
 **Solution**:
+
 - Use Kemp for planning but create project timeline
 - Define which elements to address in each project phase
 - Set milestones for element completion
@@ -380,6 +394,7 @@ Jump between elements based on information availability and project needs
 **Problem**: Some elements neglected due to flexibility
 
 **Solution**:
+
 - Create checklist of all nine elements
 - Regularly review which elements need attention
 - Assign responsibility for each element
@@ -389,6 +404,7 @@ Jump between elements based on information availability and project needs
 **Problem**: Elements don't align due to independent development
 
 **Solution**:
+
 - Regular integration reviews
 - Alignment matrices showing element relationships
 - Iterative consistency checking
@@ -398,6 +414,7 @@ Jump between elements based on information availability and project needs
 **Problem**: Stakeholders expect linear ADDIE process
 
 **Solution**:
+
 - Explain Kemp's advantages for their project
 - Show how flexibility serves project needs
 - Provide regular updates on all elements
@@ -407,6 +424,7 @@ Jump between elements based on information availability and project needs
 **Project**: Employee safety training for manufacturing
 
 **Why Kemp Was Chosen**:
+
 - Existing content (task analysis already done)
 - Diverse learner population (characteristics crucial)
 - Strict regulations (evaluation requirements predefined)
@@ -447,6 +465,18 @@ Using the MicroSim:
 
 4. Compare accessing elements sequentially vs. randomly. How does Kemp accommodate both?
 
+## Discussion Questions
+
+1. **Flexibility**: What are advantages and disadvantages of Kemp's flexibility compared to ADDIE's structure?
+
+2. **Starting Point**: For a corporate training project on new software, which Kemp element would you start with? Why?
+
+3. **Interconnections**: How might changes to "Learner Characteristics" affect other elements in the model?
+
+4. **Application**: Describe a project where Kemp's flexibility would be especially valuable.
+
+5. **Comparison**: When might ADDIE's structure be preferable to Kemp's flexibility?
+
 ## Related Concepts
 
 - [ADDIE Model](../addie-workflow/index.md) - Linear systematic approach
@@ -454,17 +484,12 @@ Using the MicroSim:
 - [Systems Thinking Textbook](https://dmccreary.github.io/systems-thinking/) - Holistic perspective
 - [Instructional Design Fundamentals](../../concepts/instructional-design.md) - Core principles
 
-## References
-
-- Kemp, J. E., Morrison, G. R., & Ross, S. M. (1998). *Designing Effective Instruction* (3rd ed.). Prentice Hall.
-- Morrison, G. R., Ross, S. J., Morrison, J. R., & Kalman, H. K. (2019). *Designing Effective Instruction* (8th ed.). Wiley.
-- Branch, R. M., & Dousay, T. A. (2015). *Survey of Instructional Design Models* (5th ed.). Association for Educational Communications and Technology.
-
 ## The Kemp Philosophy
 
 **"Good instructional design is not linear—it's holistic, flexible, and responsive to real-world constraints."**
 
 The Kemp model acknowledges that:
+
 - Projects don't always start the same way
 - Information becomes available at different times
 - Constraints change during development
@@ -475,3 +500,12 @@ This MicroSim helps you experience and understand this flexible, adaptive approa
 ## Credits
 
 This MicroSim was created to support the Intelligent Textbooks project and demonstrate the Kemp Design Model interactively. The circular visualization emphasizes the model's non-linear, holistic nature and allows exploration of element interconnections.
+
+## References
+
+1. Morrison, G. R., Ross, S. J., Morrison, J. R., & Kalman, H. K. - *Designing Effective Instruction* (8th ed.) - 2019 - Wiley - the current edition of the textbook that presents the Kemp model.
+2. Kemp, J. E., Morrison, G. R., & Ross, S. M. - 1998 - Prentice Hall - *Designing Effective Instruction* (3rd ed.); the classic description of the nine-element model.
+3. Branch, R. M., & Dousay, T. A. - 2015 - Association for Educational Communications and Technology - *Survey of Instructional Design Models* (5th ed.); compares Kemp with ADDIE, SAM and others.
+4. [Instructional design](https://en.wikipedia.org/wiki/Instructional_design) - Wikipedia - overview of instructional design models and their history.
+5. [ADDIE model](https://en.wikipedia.org/wiki/ADDIE_model) - Wikipedia - the linear model that Kemp is contrasted with.
+6. [p5.js Reference](https://p5js.org/reference/) - p5.js Contributors - documentation for the library used to build this MicroSim.

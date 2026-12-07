@@ -1,4 +1,5 @@
 // Levels of Interactivity in Intelligent Textbooks MicroSim
+// CANVAS_HEIGHT: 627
 // Dan McCreary
 // May 16th, 2025
 // Adds a progress bar (one segment per level the learner has explored) and a
@@ -96,7 +97,7 @@ function setup() {
   resetButton.style('margin', '6px 10px');
   resetButton.mousePressed(resetProgress);
   
-  describe('An interactive infographic showing the six levels of interactivity in intelligent textbooks arranged in a pyramid with the most advanced levels at the top. Hover over each level to see more details.', LABEL);
+  describe('An interactive infographic showing the six levels of interactivity in intelligent textbooks arranged in a pyramid with the most advanced levels at the top. Hover over each level to see more details.');
 }
 
 function draw() {

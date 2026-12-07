@@ -1,0 +1,38 @@
+{
+  "title": "The Accelerating Pace of AI",
+  "description": "An interactive timeline of AI milestones from the 1956 Dartmouth Conference to vibe coding in 2025, with a scale slider that shifts from linear to logarithmic time to show how fast breakthroughs are accelerating.",
+  "creator": "Dan McCreary",
+  "date": "2025-03-31",
+  "subject": [
+    "artificial intelligence",
+    "history of AI",
+    "timeline",
+    "exponential growth",
+    "logarithmic scale"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/ai-pace-accelerating/",
+  "library": "p5.js",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Interpret, Analyze",
+  "completion_status": "implemented",
+  "canvasHeight": 470,
+  "educational": {
+    "audience": "High school and college students, teachers, professionals",
+    "educationLevel": "Secondary, Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive timeline",
+    "typicalAgeRange": "14-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Interpret, Analyze",
+    "learningObjective": "Students will interpret a timeline on linear and compressed scales and analyze event spacing to evaluate the claim that AI progress is accelerating.",
+    "interactionPattern": "Hover-for-detail timeline with a scale slider"
+  },
+  "dateModified": "2026-12-07",
+  "lastUpdated": "2026-12-07"
+}

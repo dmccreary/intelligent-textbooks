@@ -178,3 +178,10 @@ h1 {
         font-size: 10px;
     }
 }
+
+/* Header cell must keep the dark header background (overrides .level-col) */
+.header-row .level-col {
+    background: #2c3e50;
+    padding: 12px 4px;
+    font-size: 12px;
+}

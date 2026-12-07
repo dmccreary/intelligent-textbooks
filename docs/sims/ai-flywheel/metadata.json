@@ -1,52 +1,32 @@
 {
   "title": "The AI Flywheel",
-  "description": "An infographic MicroSim of the AI Flywheel causal loop.",
-  "subject": "Mathematics",
-  "topic": "The AI Flywheel",
-  "gradeLevel": "6-12",
-  "bloomsTaxonomy": [
-    "Understand",
-    "Apply"
+  "description": "An infographic MicroSim of the AI Flywheel causal loop in which Data creates a Model, the Model makes Predictions, Predictions generate Feedback, and Feedback provides more Data.",
+  "creator": "Dan McCreary",
+  "date": "2025-05-22",
+  "subject": [
+    "artificial intelligence",
+    "AI flywheel",
+    "causal loop diagram",
+    "feedback loops",
+    "machine learning"
   ],
-  "author": "Dan McCreary",
-  "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
-  "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
   "type": "Interactive Simulation",
-  "framework": "p5.js",
-  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/ai-flywheel/",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
   "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/ai-flywheel/",
-  "_source": {
-    "repo": "intelligent-textbooks",
-    "sim": "ai-flywheel",
-    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/ai-flywheel",
-    "auto_generated": true,
-    "generation_date": "2026-01-23"
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Explain, Trace",
+  "completion_status": "implemented",
+  "canvasHeight": 470,
+  "educational": {
+    "audience": "High school and college students, business and technology professionals",
+    "educationLevel": "Secondary, Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive infographic",
+    "typicalAgeRange": "14-"
   },
-  "subjects": [
-    "Mathematics",
-    "Physics",
-    "Computer Science",
-    "Chemistry",
-    "Engineering"
-  ],
-  "visualizationType": [
-    "simulation",
-    "graph",
-    "diagram",
-    "interactive-demo",
-    "network"
-  ],
-  "learningObjectives": [
-    "Identify the four components of the AI flywheel: Data, Model, Prediction, and Feedback",
-    "Trace the causal loop in which data creates a model, the model creates predictions, predictions generate feedback, and feedback provides more data",
-    "Explain why the AI flywheel is a self-reinforcing cycle in which each pass through the loop improves the system",
-    "Describe the function of each component by hovering over its node and reading the infobox description",
-    "Predict how weakening one link, such as losing user feedback, would slow the entire flywheel"
-  ],
   "pedagogical": {
     "pattern": "guided-discovery",
     "bloomAlignment": [
@@ -68,6 +48,52 @@
       "immediate",
       "corrective"
     ],
-    "interactionStyle": "construct"
-  }
+    "interactionStyle": "construct",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Explain, Trace",
+    "learningObjective": "Students will trace the AI flywheel loop (Data, Model, Prediction, Feedback) and explain why it is a self-reinforcing cycle.",
+    "interactionPattern": "Hover-to-reveal infographic"
+  },
+  "topic": "The AI Flywheel",
+  "gradeLevel": "9-12, Higher Education",
+  "bloomsTaxonomy": [
+    "Understand",
+    "Apply"
+  ],
+  "author": "Dan McCreary",
+  "dateCreated": "2025-05-22",
+  "dateModified": "2026-12-07",
+  "version": "1.0.0",
+  "license": "CC BY-NC-SA 4.0",
+  "framework": "p5.js",
+  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/ai-flywheel/",
+  "_source": {
+    "repo": "intelligent-textbooks",
+    "sim": "ai-flywheel",
+    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/ai-flywheel",
+    "auto_generated": true,
+    "generation_date": "2026-01-23"
+  },
+  "subjects": [
+    "artificial intelligence",
+    "AI flywheel",
+    "causal loop diagram",
+    "feedback loops",
+    "machine learning"
+  ],
+  "visualizationType": [
+    "simulation",
+    "graph",
+    "diagram",
+    "interactive-demo",
+    "network"
+  ],
+  "learningObjectives": [
+    "Identify the four components of the AI flywheel: Data, Model, Prediction, and Feedback",
+    "Trace the causal loop in which data creates a model, the model creates predictions, predictions generate feedback, and feedback provides more data",
+    "Explain why the AI flywheel is a self-reinforcing cycle in which each pass through the loop improves the system",
+    "Describe the function of each component by hovering over its node and reading the infobox description",
+    "Predict how weakening one link, such as losing user feedback, would slow the entire flywheel"
+  ],
+  "lastUpdated": "2026-12-07"
 }

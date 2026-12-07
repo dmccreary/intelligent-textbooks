@@ -1,24 +1,48 @@
 {
   "title": "Terms to Enterprise Knowledge Graph",
   "description": "Interactive infographic MicroSim of the ten steps to move from a simple list of business terms to an agentic EKG",
-  "subject": "Mathematics",
+  "creator": "Dan McCreary",
+  "date": "2025-10-06",
+  "subject": [
+    "knowledge graphs",
+    "ontologies",
+    "taxonomies",
+    "controlled vocabulary",
+    "business glossary",
+    "enterprise knowledge graph",
+    "data governance"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/terms-to-ekg/",
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Sequence, Distinguish",
+  "completion_status": "implemented",
+  "canvasHeight": 620,
+  "educational": {
+    "audience": "Business analysts, data governance staff, information architects and students",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive infographic",
+    "typicalAgeRange": "18-"
+  },
   "topic": "Terms to Enterprise Knowledge Graph",
-  "gradeLevel": "6-12",
+  "gradeLevel": "Higher Education",
   "bloomsTaxonomy": [
+    "Remember",
     "Understand",
     "Apply"
   ],
   "author": "Dan McCreary",
-  "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
+  "dateCreated": "2025-10-06",
+  "dateModified": "2026-12-07",
   "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
-  "type": "Interactive Simulation",
+  "license": "CC BY-NC-SA 4.0",
   "framework": "p5.js",
   "url": "https://dmccreary.github.io/intelligent-textbooks/sims/terms-to-ekg/",
-  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/terms-to-ekg/",
   "_source": {
     "repo": "intelligent-textbooks",
     "sim": "terms-to-ekg",
@@ -27,13 +51,10 @@
     "generation_date": "2026-01-23"
   },
   "subjects": [
-    "Mathematics",
-    "Computer Science",
-    "Chemistry",
-    "Biology",
-    "Statistics",
-    "Engineering",
-    "Economics"
+    "Knowledge Management",
+    "Information Systems",
+    "Data Governance",
+    "Computer Science"
   ],
   "visualizationType": [
     "animation",
@@ -71,6 +92,11 @@
       "corrective",
       "explanatory"
     ],
-    "interactionStyle": "construct"
-  }
+    "interactionStyle": "construct",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Sequence, Distinguish",
+    "learningObjective": "Students will sequence the ten stages from a terms list to a real-time enterprise knowledge graph and distinguish what each stage adds to the previous one.",
+    "interactionPattern": "Hover-to-reveal infographic with click-through to glossary"
+  },
+  "lastUpdated": "2026-12-07"
 }

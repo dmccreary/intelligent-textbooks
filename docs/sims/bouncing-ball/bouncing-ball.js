@@ -1,4 +1,5 @@
 // Bouncing Ball example - use as a template for other sims
+// CANVAS_HEIGHT: 430
 // This simulation shows a ball bouncing around inside a drawing region.
 // The design is width responsive so it adjusts to the width of container as it resizes.
 
@@ -40,7 +41,7 @@ let startButton;
 let isRunning = false; // default state is paused
 
 function setup() {
-  updateCanvasSize() // set the container dimensions to get the correct container width
+  updateCanvasSize(); // set the container dimensions to get the correct container width
   const canvas = createCanvas(containerWidth, containerHeight);
   var mainElement = document.querySelector('main');
   canvas.parent(mainElement);
@@ -134,6 +135,8 @@ function windowResized() {
   resizeCanvas(containerWidth, containerHeight);
   // resize the speed slider and any other sliders here
   speedSlider.size(canvasWidth - sliderLeftMargin - margin);
+  // keep the ball inside the (possibly narrower) drawing region
+  x = constrain(x, r, canvasWidth - r);
   redraw();
 }
 

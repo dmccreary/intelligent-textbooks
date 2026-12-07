@@ -1,0 +1,31 @@
+{
+  "title": "Learning Graph Viewer",
+  "description": "An interactive vis-network viewer for the 150-concept learning graph of Building Intelligent Textbooks, with concept search, category filters and live node and edge statistics.",
+  "creator": "Dan McCreary",
+  "date": "2026-06-02",
+  "subject": ["learning graph", "concept dependencies", "prerequisites", "network visualization", "intelligent textbooks"],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/graph-viewer/",
+  "library": "vis-network",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Identify, Trace, Compare",
+  "completion_status": "implemented",
+  "canvasHeight": 600,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "Instructional designers, teachers and college students",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive graph viewer",
+    "typicalAgeRange": "16-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Identify, Trace, Compare",
+    "learningObjective": "Students will trace prerequisite paths through a learning graph and compare the structure of concept categories.",
+    "interactionPattern": "Search, filter by category, pan and zoom"
+  }
+}

@@ -1,4 +1,5 @@
 // Curriculum Development Pipeline Interactive Infographic
+// CANVAS_HEIGHT: 600
 // Updated: Adds clickable boxes that open URLs in a new tab and changes
 // cursor to a pointer when hovering over a box with an associated URL.
 // Responsive design that adapts to different screen sizes.
@@ -88,7 +89,7 @@ function updateLayout() {
             color: 'orange',
             tcolor: 'black',
             description: "Apply the 2001 Bloom's Taxonomy to categorize learning objectives across six cognitive levels: Remember, Understand, Apply, Analyze, Evaluate, and Create. This scaffolds progressive skill development.",
-            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/course-description/'
+            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/bloom-taxonomy/'
         },
         {
             x: containerWidth * 0.41,
@@ -110,7 +111,7 @@ function updateLayout() {
             color: 'green',
             tcolor: 'white',
             description: "Define learning‑order relationships between concepts. These dependencies establish a structured sequence where foundational concepts precede advanced topics.",
-            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/concept-depenencies/'
+            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/concept-dependency/'
         },
         {
             x: containerWidth * 0.77,
@@ -172,7 +173,7 @@ function updateLayout() {
             color: 'lightblue',
             tcolor: 'black',
             description: 'Visualize key concepts sized by importance or frequency, providing a quick overview of course themes.',
-            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/word-cloud/'
+            url: 'https://dmccreary.github.io/intelligent-textbooks/prompts/word-cloud/'
         },
         {
             x: containerWidth * (lm + 3 * pcw),
@@ -193,8 +194,7 @@ function updateLayout() {
             label: 'Summaries',
             color: 'lightblue',
             tcolor: 'black',
-            description: 'Concise distillations of each major topic highlighting key takeaways to support review and reinforce learning objectives.',
-            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/summaries/'
+            description: 'Concise distillations of each major topic highlighting key takeaways to support review and reinforce learning objectives.'
         },
         // Row 3
         {
@@ -216,7 +216,8 @@ function updateLayout() {
             label: 'Interactive\nInfographics',
             color: 'lightgreen',
             tcolor: 'black',
-            description: 'Dynamic visuals that respond to user interaction, allowing exploration of data and concepts for hands‑on learning.'
+            description: 'Dynamic visuals that respond to user interaction, allowing exploration of data and concepts for hands‑on learning.',
+            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/interactive-infographics/'
         },
         {
             x: containerWidth * (lm + 2 * pcw),
@@ -227,7 +228,7 @@ function updateLayout() {
             color: 'lightgreen',
             tcolor: 'black',
             description: 'Small‑scale simulations where students experiment with variables and observe outcomes, providing experiential learning.',
-            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/microsims/'
+            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/microsim/'
         },
         {
             x: containerWidth * (lm + 3 * pcw),
@@ -248,8 +249,7 @@ function updateLayout() {
             label: 'Assessments',
             color: 'lightgreen',
             tcolor: 'black',
-            description: 'Quizzes, projects, and performance tasks that measure student understanding and progress across Bloom\'s levels.',
-            url: 'https://dmccreary.github.io/intelligent-textbooks/workflow/assessments/'
+            description: 'Quizzes, projects, and performance tasks that measure student understanding and progress across Bloom\'s levels.'
         }
     ];
 }

@@ -1,32 +1,31 @@
 ---
-title: History of Intelligent Textbooks & Interactive Learning Timeline
-description: An interactive vis-timeline tracing the key ideas behind intelligent textbooks, MicroSims, and interactive digital learning — from Piaget's constructivism, the Dynabook, and knowledge spaces through generative AI, Claude Code, and the 100th open intelligent textbook. Filter by Theory of Learning, Learning Graphs, Generative AI, and Science Fiction.
-image: sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
+title: "History of Intelligent Textbooks & Interactive Learning Timeline"
+description: "An interactive vis-timeline tracing the key ideas behind intelligent textbooks, MicroSims, and interactive digital learning — from Piaget's constructivism, the Dynabook, and knowledge spaces through generative AI, Claude Code, and the 100th open intelligent textbook. Filter by Theory of Learning, Learning Graphs, Generative AI, and Science Fiction."
+image: /sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
 og:image: /sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
 twitter:image: /sims/intelligent-textbook-timeline/intelligent-textbook-timeline.png
 social:
   cards: false
-hide:
-  - toc
 library: vis-timeline
+quality_score: 100
 ---
 # History of Intelligent Textbooks & Interactive Learning
 
-<iframe src="main.html" width="100%" height="726" scrolling="no"></iframe>
+<iframe src="main.html" width="100%" height="728px" scrolling="no"></iframe>
 
 [Run the Timeline Fullscreen](main.html){ .md-button .md-button--primary }
+
+Copy this iframe to your website:
+
+```html
+<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/intelligent-textbook-timeline/main.html" width="100%" height="728px" scrolling="no"></iframe>
+```
 
 !!! note "Scrolling and zooming"
     Scroll **horizontally** over the timeline — a sideways two-finger swipe on a
     trackpad, or hold **Shift** while turning the mouse wheel — to **zoom in and out**.
     **Vertical** scrolling is never trapped: it scrolls the page as usual. You can also
     click and drag to pan, or press **Fit All** to reset the view.
-
-To include this MicroSim on your own web page, copy the following line of HTML:
-
-```html
-<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/intelligent-textbook-timeline/main.html" width="100%" height="726" scrolling="no"></iframe>
-```
 
 ## About This Timeline
 
@@ -93,15 +92,35 @@ The category filter buttons themselves carry the track colors, so they double as
 
 ## Lesson Plan
 
-**Learning objective:** Students will *trace* (Bloom L2 — Understand) the intellectual lineage
-of intelligent textbooks and *analyze* (Bloom L4 — Analyze) how each idea built on the ones
-before it to promote critical thinking.
+### Learning Objectives
+
+After using this MicroSim, students will be able to:
+
+- **Trace** (Bloom L2 - Understand) the intellectual lineage of intelligent textbooks from constructivism to generative AI
+- **Analyze** (Bloom L4 - Analyze) how each idea built on the ones before it to promote critical thinking
+- **Connect** events across the Theory of Learning, Learning Graphs, Generative AI, and Science Fiction tracks
+
+### Target Audience
+
+High school and adult learners, educators, instructional designers, and textbook authors.
+
+### Prerequisites
+
+No technical prerequisites. A general awareness of what a textbook and a learning theory are is helpful.
+
+### Activities
 
 1. **Warm-up (5 min).** Ask: "What is the difference between a textbook that *tells* you facts and one that *helps you think*?" Record answers.
-2. **Explore the three tracks (15 min).** In small groups, assign each group one filter — Theory of Learning, Learning Graphs, or Generative AI. Each group clicks through its events and summarizes the "big idea" of its track.
-3. **Connect the tracks (10 min).** As a class, draw arrows between events from different tracks (e.g., Knowledge Space Theory → learning graphs → AI that generates them). Discuss how theory, data structures, and AI tools depend on one another.
+2. **Explore the tracks (15 min).** In small groups, assign each group one filter - Theory of Learning, Learning Graphs, or Generative AI. Each group clicks through its events and summarizes the "big idea" of its track.
+3. **Connect the tracks (10 min).** As a class, draw arrows between events from different tracks (e.g., Knowledge Space Theory to learning graphs to AI that generates them). Discuss how theory, data structures, and AI tools depend on one another.
 4. **Critical-thinking discussion (10 min).** For each event, ask: "How did this move learners from *receiving* knowledge toward *building* it?"
 5. **Extension.** Have students propose the *next* event on the timeline (2027+) and justify which track it belongs to.
+
+### Assessment
+
+- Ask each group to present its track's three most influential events and justify the choice.
+- Ask students to write a short paragraph explaining how one event depended on an earlier event.
+- Evaluate the proposed 2027+ event for plausibility and for a clear link to critical thinking.
 
 ## Customizing the Timeline
 
@@ -118,7 +137,7 @@ All event data lives inline in `intelligent-textbook-timeline.js` in the `items`
   link: 'https://optional-source-url' }
 ```
 
-The `cat` field must be one of `Theory of Learning`, `Learning Graphs`, or `Generative AI` so
+The `cat` field must be one of `Theory of Learning`, `Learning Graphs`, `Generative AI`, or `Science Fiction` so
 the event picks up the correct color and filter.
 
 ## References

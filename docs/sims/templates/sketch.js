@@ -1,4 +1,5 @@
 // Circle Radius MicroSim
+// CANVAS_HEIGHT: 450
 let containerWidth;
 let containerHeight = 450;  // 400 for drawing + 50 for controls
 let drawHeight = 400;

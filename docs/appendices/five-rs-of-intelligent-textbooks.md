@@ -31,7 +31,7 @@ Each right builds on the one before it: you cannot revise a resource you cannot 
 
 The MicroSim below shows the workflow as an interactive diagram, including a proposed 6th R (Regenerate) discussed later in this appendix. Hover any step for a quick tip, or click it for a detailed explanation.
 
-<iframe src="../../sims/five-rs-oer/main.html" height="802px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/five-rs-oer/main.html" height="804px" width="100%" scrolling="no"></iframe>
 
 [Run the 5Rs of OER Workflow MicroSim Fullscreen](../sims/five-rs-oer/main.html){ .md-button .md-button--primary }
 

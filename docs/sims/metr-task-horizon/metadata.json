@@ -1,7 +1,62 @@
 {
   "title": "AI Task Completion Time Doubling Every 5-7 Months",
-  "description": "Interactive visualization of AI task completion capabilities showing the 5-7 month doubling time in METR's Time Horizon 1.1 data, with an optional regression extrapolation to 2030.",
-  "subject": "Mathematics",
+  "description": "Interactive Chart.js scatter plot of METR Time Horizon 1.1 results showing how long a task (in human-expert time) frontier AI models complete with 50% success, with linear/log scales and an optional regression extrapolation to 2030.",
+  "creator": "Dan McCreary",
+  "date": "2025-11-29",
+  "subject": [
+    "AI capabilities",
+    "METR",
+    "task horizon",
+    "exponential growth",
+    "forecasting"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "MIT",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/metr-task-horizon/",
+  "library": "Chart.js",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Interpret, Compare, Evaluate",
+  "completion_status": "implemented",
+  "canvasHeight": 483,
+  "educational": {
+    "audience": "High school and adult learners; educators and instructional designers",
+    "educationLevel": "Secondary, Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive chart",
+    "typicalAgeRange": "14-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Interpret, Compare, Evaluate",
+    "learningObjective": "Students will interpret METR's task-horizon data, compare linear and logarithmic views of exponential growth, and evaluate the assumptions behind extrapolating the trend to 2030.",
+    "interactionPattern": "Chart with scale toggle, extrapolation checkbox, and hover tooltips",
+    "pattern": "reference",
+    "bloomAlignment": [
+      "understand",
+      "apply"
+    ],
+    "bloomVerbs": [
+      "summarize",
+      "illustrate"
+    ],
+    "pacing": "self-paced",
+    "supportsPrediction": false,
+    "dataVisibility": "medium",
+    "feedbackType": [
+      "immediate",
+      "delayed"
+    ],
+    "interactionStyle": "observe"
+  },
+  "lastUpdated": "2026-12-07",
+  "learningObjectives": [
+    "Explain the METR task-horizon metric: the duration of a human task an AI system can complete with 50% probability of success",
+    "Interpret the roughly 6-month doubling time from data points spanning GPT-2 (about 3 seconds, 2019) to Claude Mythos Preview (about 17 hours, 2026)",
+    "Compare the linear and logarithmic scale views to explain why exponential growth appears as a straight line on a log axis",
+    "Evaluate the assumptions behind extrapolating the trend line to 2030 using the extrapolation toggle"
+  ],
   "topic": "METR Task Horizon Growth",
   "gradeLevel": "6-12",
   "bloomsTaxonomy": [
@@ -13,12 +68,8 @@
   "dateModified": "2026-01-23",
   "version": "1.0.0",
   "license": "MIT",
-  "language": "en",
-  "format": "text/html",
-  "type": "Interactive Simulation",
   "framework": "chart.js",
   "url": "https://dmccreary.github.io/intelligent-textbooks/sims/metr-task-horizon/",
-  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/metr-task-horizon/",
   "_source": {
     "repo": "intelligent-textbooks",
     "sim": "metr-task-horizon",
@@ -40,30 +91,5 @@
     "graph",
     "interactive-demo",
     "map"
-  ],
-  "learningObjectives": [
-    "Explain the METR task-horizon metric: the duration of a human task an AI system can complete with 50% probability of success",
-    "Interpret the 7-month doubling time from data points spanning GPT-2 (2.4 minutes, 2019) to GPT-5 (137 hours, 2025)",
-    "Compare the linear and logarithmic scale views to explain why exponential growth appears as a straight line on a log axis",
-    "Predict task-horizon values through 2030 using the projection toggle and evaluate the assumptions behind extrapolating the trend"
-  ],
-  "pedagogical": {
-    "pattern": "reference",
-    "bloomAlignment": [
-      "understand",
-      "apply"
-    ],
-    "bloomVerbs": [
-      "summarize",
-      "illustrate"
-    ],
-    "pacing": "self-paced",
-    "supportsPrediction": false,
-    "dataVisibility": "medium",
-    "feedbackType": [
-      "immediate",
-      "delayed"
-    ],
-    "interactionStyle": "observe"
-  }
+  ]
 }

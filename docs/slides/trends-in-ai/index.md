@@ -44,7 +44,7 @@ skills will be important in an AI dominated future.
 
 ## AI Flywheel
 
-<iframe src="../../sims/ai-flywheel/main.html" width="100%" height="470px" scrolling="no"></iframe>
+<iframe src="../../sims/ai-flywheel/main.html" width="100%" height="474px" scrolling="no"></iframe>
 
 ## Traditional AI Benchmarks
 

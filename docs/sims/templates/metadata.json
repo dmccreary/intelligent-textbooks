@@ -1,7 +1,12 @@
 {
-  "title": "Workflow for Generating Intelligent Textbooks",
-  "description": "Interactive infographic MicroSim of the workflow used in intelligent book creation",
-  "subject": "Mathematics",
+  "title": "MicroSim Templates",
+  "description": "A starter p5.js MicroSim template with a drawing area, a control strip and a responsive canvas, ready to copy and adapt into your own simulation.",
+  "subject": [
+    "MicroSim template",
+    "p5.js",
+    "responsive canvas",
+    "intelligent textbooks"
+  ],
   "topic": "Workflow for Generating Intelligent Textbooks",
   "gradeLevel": "6-12",
   "bloomsTaxonomy": [
@@ -13,7 +18,7 @@
   "dateModified": "2026-01-23",
   "version": "1.0.0",
   "license": "MIT",
-  "language": "en",
+  "language": "en-US",
   "format": "text/html",
   "type": "Interactive Simulation",
   "framework": "p5.js",
@@ -61,6 +66,26 @@
     "feedbackType": [
       "none"
     ],
-    "interactionStyle": "construct"
+    "interactionStyle": "construct",
+    "bloomLevel": "Apply",
+    "bloomVerb": "Adapt, Design",
+    "learningObjective": "Learners will adapt the standard MicroSim template to build a new p5.js simulation with a drawing area and a control strip.",
+    "interactionPattern": "Slider-driven parameter exploration"
+  },
+  "creator": "Dan McCreary",
+  "date": "2024-12-05",
+  "rights": "CC BY-NC-SA 4.0",
+  "library": "p5.js",
+  "bloomLevel": "Apply",
+  "bloomVerb": "Adapt, Design",
+  "completion_status": "implemented",
+  "canvasHeight": 450,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "Teachers, instructional designers and student developers building MicroSims",
+    "educationLevel": "Secondary, Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "template",
+    "typicalAgeRange": "14-"
   }
 }

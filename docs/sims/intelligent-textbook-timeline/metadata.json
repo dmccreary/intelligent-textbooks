@@ -1,6 +1,6 @@
 {
   "title": "History of Intelligent Textbooks & Interactive Learning Timeline",
-  "description": "An interactive vis-timeline tracing the key ideas behind intelligent textbooks, MicroSims, and interactive digital learning \u2014 from Piaget's constructivism and knowledge spaces through generative AI, Claude Code, and the 100th open intelligent textbook \u2014 with filters for Theory of Learning, Learning Graphs, and Generative AI.",
+  "description": "An interactive vis-timeline tracing the key ideas behind intelligent textbooks, MicroSims, and interactive digital learning — from Piaget's constructivism and knowledge spaces through generative AI, Claude Code, and the 100th open intelligent textbook — with filters for Theory of Learning, Learning Graphs, and Generative AI.",
   "creator": "Dan McCreary",
   "date": "2026-06-02",
   "subject": [
@@ -37,5 +37,7 @@
       "Generative AI",
       "Science Fiction"
     ]
-  }
+  },
+  "canvasHeight": 724,
+  "lastUpdated": "2026-12-07"
 }

@@ -9,7 +9,7 @@
 </head>
 <body>
     <div class="container">
-        <div id="network"></div>
+        <div id="network" role="img" aria-label="Directed graph of eight programming concepts: Variables, Functions, Loops, Recursion, Data Structures, Algorithms, Arrays and Sorting. Nodes change color as the depth-first search visits them."></div>
 
         <!-- Title at top center -->
         <div class="title">Three-Color DFS Algorithm</div>
@@ -33,7 +33,7 @@
         <!-- Right panel with controls, stack, and status -->
         <div class="right-panel">
             <div class="controls">
-                <div class="step-counter" id="step-counter">Step 0 / 19</div>
+                <div class="step-counter" id="step-counter">Step 0 of 19</div>
                 <button class="btn btn-primary" id="next-btn">Next Step</button>
                 <button class="btn btn-secondary" id="reset-btn">Reset</button>
             </div>
@@ -48,7 +48,7 @@
 
             <div class="status-info" id="status-info">
                 <div class="status-title">Current Action:</div>
-                <div class="status-text" id="status-text">
+                <div class="status-text" id="status-text" aria-live="polite">
                     Click "Next Step" to begin DFS traversal.
                 </div>
             </div>
@@ -56,7 +56,7 @@
             <div class="cycle-alert" id="cycle-alert">
                 <div class="cycle-alert-title">Cycle Detected!</div>
                 <div class="cycle-alert-text">
-                    Back edge: <strong>Recursion → Loops</strong><br>
+                    Back edge: <strong>Loops → Recursion</strong><br>
                     Cycle: <strong>Loops → Recursion → Loops</strong>
                 </div>
             </div>

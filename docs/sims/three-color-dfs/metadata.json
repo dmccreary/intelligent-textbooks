@@ -15,11 +15,23 @@
   "format": "text/html",
   "language": "en-US",
   "rights": "CC BY 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/three-color-dfs/",
+  "library": "vis-network",
+  "bloomLevel": "Apply",
+  "bloomVerb": "Trace, Predict",
+  "completion_status": "implemented",
+  "canvasHeight": 646,
+  "educational": {
+    "audience": "Computer science students, educators, instructional designers and developers",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "step-by-step algorithm animation",
+    "typicalAgeRange": "16-"
+  },
   "publisher": "Claude Skills Repository",
   "learningResourceType": "simulation",
   "audience": "Educators, Developers, Computer Science Students",
   "version": "1.0.0",
-  "library": "vis-network.js",
   "controls": {
     "navigation_buttons": "Zoom and pan the network view",
     "legend": "Shows the three colors (White, Gray, Black) and their meanings",
@@ -45,8 +57,7 @@
   "bloomsTaxonomy": [
     "Remember",
     "Understand",
-    "Apply",
-    "Create"
+    "Apply"
   ],
   "pedagogical": {
     "pattern": "demonstration",
@@ -70,6 +81,21 @@
       "corrective",
       "explanatory"
     ],
-    "interactionStyle": "observe"
-  }
+    "interactionStyle": "observe",
+    "bloomLevel": "Apply",
+    "bloomVerb": "Trace, Predict",
+    "learningObjective": "Students will trace the three-color depth-first search on a small prerequisite graph and predict whether a directed graph contains a cycle by locating a back edge to a Gray node.",
+    "interactionPattern": "Step-through algorithm animation with stack display"
+  },
+  "lastUpdated": "2026-12-07",
+  "dateCreated": "2025-12-02",
+  "dateModified": "2026-12-07",
+  "author": "Dan McCreary",
+  "license": "CC BY 4.0",
+  "subjects": [
+    "Computer Science",
+    "Graph Algorithms",
+    "Learning Graphs"
+  ],
+  "gradeLevel": "Higher Education"
 }

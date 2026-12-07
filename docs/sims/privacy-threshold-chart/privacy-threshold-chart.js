@@ -1,4 +1,5 @@
 // Privacy Threshold by Textbook Level - Chart.js Visualization
+// CANVAS_HEIGHT: 440
 // Shows the data collection intensity across five levels of intelligent textbooks
 
 // Data for privacy requirements by level
@@ -68,19 +69,20 @@ const thresholdLinePlugin = {
         ctx.fillText('THRESHOLD', x, yTop + 28);
         ctx.restore();
 
-        // Add zone labels below the chart
+        // Add zone labels inside the plot area, above the bars
         ctx.save();
-        ctx.font = '11px Arial';
+        ctx.font = 'bold 11px Arial';
+        ctx.textAlign = 'center';
 
         // Safe zone label (under Level 1 and 2)
-        ctx.fillStyle = 'rgba(46, 204, 113, 0.8)';
+        ctx.fillStyle = 'rgba(30, 140, 80, 1)';
         const safeX = (xAxis.getPixelForValue(0) + xAxis.getPixelForValue(1)) / 2;
-        ctx.fillText('Minimal Risk', safeX, yBottom + 35);
+        ctx.fillText('Minimal Risk', safeX, yTop + 50);
 
         // Regulated zone label (under Level 3, 4, 5)
         ctx.fillStyle = 'rgba(231, 76, 60, 0.8)';
-        const regX = (xAxis.getPixelForValue(2) + xAxis.getPixelForValue(4)) / 2;
-        ctx.fillText('Requires Regulation', regX, yBottom + 35);
+        const regX = (xAxis.getPixelForValue(2) + xAxis.getPixelForValue(3)) / 2;
+        ctx.fillText('Requires Regulation', regX, yTop + 50);
 
         ctx.restore();
     }
@@ -156,6 +158,9 @@ const chartConfig = {
 
 // Initialize chart when DOM is ready
 document.addEventListener('DOMContentLoaded', function() {
-    const ctx = document.getElementById('privacyChart').getContext('2d');
+    const canvas = document.getElementById('privacyChart');
+    canvas.setAttribute('role', 'img');
+    canvas.setAttribute('aria-label', 'Bar chart of data collection intensity by intelligent textbook level: none at Level 1, minimal at Level 2, then a sharp increase at Level 3 Adaptive, Level 4 Chatbot and Level 5 Autonomous, with a privacy threshold line between Levels 2 and 3.');
+    const ctx = canvas.getContext('2d');
     new Chart(ctx, chartConfig);
 });

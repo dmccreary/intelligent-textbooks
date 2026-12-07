@@ -1,0 +1,38 @@
+{
+  "title": "Privacy Threshold Chart",
+  "description": "Chart.js bar chart showing how student data collection escalates sharply at Level 3 (Adaptive) and above across the five levels of intelligent textbooks, with a privacy threshold line between Levels 2 and 3.",
+  "creator": "Dan McCreary",
+  "date": "2025-11-29",
+  "subject": [
+    "student privacy",
+    "FERPA",
+    "COPPA",
+    "GDPR",
+    "levels of intelligent textbooks",
+    "data collection"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/privacy-threshold-chart/",
+  "library": "Chart.js",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Compare, Explain",
+  "completion_status": "implemented",
+  "canvasHeight": 440,
+  "educational": {
+    "audience": "Educators, textbook authors, instructional designers, and administrators",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "expositive",
+    "learningResourceType": "interactive chart",
+    "typicalAgeRange": "18-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Compare, Explain",
+    "learningObjective": "Students will compare the data collection required at each of the five levels of intelligent textbooks and explain why Level 3 and above trigger privacy regulation.",
+    "interactionPattern": "Hover tooltips on a static bar chart"
+  },
+  "lastUpdated": "2026-12-07"
+}

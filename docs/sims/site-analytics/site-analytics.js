@@ -1,5 +1,5 @@
 // Intelligent Textbook Page Views - Chart.js (horizontal bar)
-// CANVAS_HEIGHT: 1690
+// CANVAS_HEIGHT: 2004
 //
 // Loads ga4-pageviews-results.csv (same directory) at runtime and renders a
 // ranked horizontal bar chart of GA4 page views over the last 90 days.
@@ -28,10 +28,11 @@ function parseCsv(text) {
     return { rows, generated };
 }
 
-// Format an ISO date (YYYY-MM-DD) as DD/MM/YYYY. Returns '' if not parseable.
+// Format an ISO date (YYYY-MM-DD) unambiguously as "D Mon YYYY". Returns '' if not parseable.
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 function formatDate(iso) {
     const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || '');
-    return m ? `${m[3]}/${m[2]}/${m[1]}` : '';
+    return m ? `${parseInt(m[3], 10)} ${MONTHS[parseInt(m[2], 10) - 1]} ${m[1]}` : '';
 }
 
 function renderChart(rows, generated) {
@@ -62,7 +63,7 @@ function renderChart(rows, generated) {
             </div>
             ${lastUpdateHtml}
             <div style="position: relative; height: ${chartPx}px;">
-                <canvas id="pageViews"></canvas>
+                <canvas id="pageViews" role="img" aria-label="Horizontal bar chart of Google Analytics page views over the last 90 days, one bar per intelligent textbook, sorted from most to least visited"></canvas>
             </div>
         </div>
     `;

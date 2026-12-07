@@ -1,4 +1,5 @@
 // Knowledge Graph Evolution Interactive Infographic
+// CANVAS_HEIGHT: 620
 // Shows the progression from simple terms list to Real-Time EKG
 // Hover over boxes to see descriptions, click to visit glossary
 

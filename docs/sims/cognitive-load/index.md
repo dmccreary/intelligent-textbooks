@@ -1,40 +1,34 @@
 ---
-title: "Cognitive Load Visualizer MicroSims"
-description: "Interactive infographic MicroSim of the factors that fill working memory"
-image: sims/cognitive-load/cognitive-load.png
+title: "Cognitive Load Visualizer MicroSim"
+description: "Interactive p5.js infographic that shows how intrinsic, extraneous, and germane cognitive load fill working memory, with good and bad instructional design examples and live overload feedback."
+image: /sims/cognitive-load/cognitive-load.png
 og:image: /sims/cognitive-load/cognitive-load.png
+twitter:image: /sims/cognitive-load/cognitive-load.png
 social:
-   cards: false
-hide:
-  - toc
+  cards: false
+quality_score: 100
 ---
 # Cognitive Load Visualizer MicroSim
 
-<iframe src="./main.html" height="550px" 
-   scrolling="no" style="overflow: hidden;">
-</iframe>
+<iframe src="main.html" width="100%" height="604" scrolling="no"></iframe>
 
-[Run the Cognitive Load MicroSim Full Screen](main.html)
-<br/>
-[Edit on P5.js](https://editor.p5js.org/dmccreary/sketches/ueWljgjNV)
+[Run Cognitive Load Visualizer Fullscreen](main.html){ .md-button .md-button--primary }
 
-## Overview
+[Edit in the p5.js Editor](https://editor.p5js.org/dmccreary/sketches/ueWljgjNV)
+
+Copy this iframe to your website:
+
+```html
+<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/cognitive-load/main.html" width="100%" height="604" scrolling="no"></iframe>
+```
+
+## Description
 
 Cognitive Load Theory explains how our working memory has limited capacity and how different types of mental effort affect learning. This interactive MicroSim helps you explore the three types of cognitive load and understand how instructional design choices impact learning effectiveness.
 
-## Learning Objectives
+### The Three Types of Cognitive Load
 
-After using this MicroSim, you will be able to:
-
-- Identify the three types of cognitive load (intrinsic, extraneous, and germane)
-- Explain how each type of load affects learning
-- Recognize when total cognitive load exceeds working memory capacity
-- Apply cognitive load principles to improve instructional design
-- Evaluate design choices based on their cognitive load impact
-
-## The Three Types of Cognitive Load
-
-### Intrinsic Load (Yellow)
+#### Intrinsic Load (Yellow)
 
 The inherent difficulty of the content being learned. This depends on:
 
@@ -46,7 +40,7 @@ The inherent difficulty of the content being learned. This depends on:
 
 **Designer Control**: Limited - but can be managed through prerequisites and chunking
 
-### Extraneous Load (Red)
+#### Extraneous Load (Red)
 
 Mental effort wasted on poor instructional design. Caused by:
 
@@ -59,7 +53,7 @@ Mental effort wasted on poor instructional design. Caused by:
 
 **Designer Control**: High - this is what good instructional design minimizes!
 
-### Germane Load (Green)
+#### Germane Load (Green)
 
 Mental effort devoted to learning processes. Includes:
 
@@ -72,48 +66,58 @@ Mental effort devoted to learning processes. Includes:
 
 **Designer Control**: High - good design maximizes this productive load
 
-## Interactive Features
+### Interactive Features
 
 **Three Load Sliders**: Adjust the amount of each type of cognitive load independently
 
 **Working Memory Visualization**: Watch the "brain" fill up as total load increases
 
-**Load Bars**: See the relative contributions of each load type
+**Load Bars**: See the relative contributions of each load type, plus the total
 
 **Real-time Feedback**: Get immediate guidance on whether the current load is optimal
 
-**Example Buttons**: 
+**Example Buttons**:
+
 - **Good Design Example** - Shows optimal balance with low extraneous load
-- **Bad Design Example** - Shows cognitive overload with high extraneous load
+- **Bad Design Example 1** - Shows cognitive overload from high extraneous load, high intrinsic load, and low germane load
+- **Bad Design Example 2** - Shows that a clean design can still overload working memory when too much germane effort is piled on top of hard content
+- **Reset to Default** - Returns the sliders to their starting values (40%, 30%, 20%)
 
 **Visual Indicators**:
+
 - Blue fill = Manageable load
-- Orange fill = Near capacity
-- Red fill = Cognitive overload!
+- Orange fill = Near capacity (above 80%)
+- Red fill = Cognitive overload (above 100%)
 
-## How to Use
+### How to Use
 
-### Exploration Mode
+#### Exploration Mode
 
 1. Start by adjusting each slider independently
 2. Notice how the working memory visualization changes
 3. Watch for the feedback messages at different total loads
 4. Try to create a balanced load profile
 
-### Compare Examples
+#### Compare Examples
 
 1. Click "Good Design Example" to see an optimal configuration
-   - Low extraneous load (clean design)
-   - Moderate intrinsic load (appropriate difficulty)
-   - Good germane load (supports learning)
+    - Low extraneous load (clean design)
+    - Moderate intrinsic load (appropriate difficulty)
+    - Good germane load (supports learning)
 
-2. Click "Bad Design Example" to see cognitive overload
-   - High extraneous load (poor design)
-   - High intrinsic load (too complex)
-   - Low germane load (doesn't support learning)
-   - Total exceeds 100% capacity!
+2. Click "Bad Design Example 1" to see cognitive overload
+    - High extraneous load (poor design)
+    - High intrinsic load (too complex)
+    - Low germane load (doesn't support learning)
+    - Total exceeds 100% capacity!
 
-### Design Practice
+3. Click "Bad Design Example 2" to see overload without clutter
+    - Low extraneous load (clean design)
+    - High intrinsic load (hard content)
+    - Very high germane load (too much deep-processing effort at once)
+    - Total again exceeds 100% capacity
+
+#### Design Practice
 
 1. Think of a learning material you're designing
 2. Estimate its intrinsic load (content difficulty)
@@ -121,9 +125,9 @@ Mental effort devoted to learning processes. Includes:
 4. Plan for germane load (learning support)
 5. Ensure total stays under 100%
 
-## Understanding the Visualization
+### Understanding the Visualization
 
-### Working Memory Capacity
+#### Working Memory Capacity
 
 The "brain" represents working memory with a 100% capacity limit. When total load exceeds this:
 
@@ -131,7 +135,7 @@ The "brain" represents working memory with a 100% capacity limit. When total loa
 - Information may not be processed
 - Learners become frustrated and overwhelmed
 
-### The Goal
+#### The Goal
 
 Effective instructional design aims to:
 
@@ -140,9 +144,40 @@ Effective instructional design aims to:
 3. **Optimize germane load** - Support meaningful learning
 4. **Keep total under capacity** - Enable successful processing
 
-## MicroSim
+## Lesson Plan
 
-<iframe src="main.html" width="100%" height="652" frameborder="0" scrolling="no"></iframe>
+### Learning Objectives
+
+After using this MicroSim, students will be able to:
+
+- **Identify** the three types of cognitive load (intrinsic, extraneous, and germane)
+- **Explain** how each type of load affects learning
+- **Recognize** when total cognitive load exceeds working memory capacity
+- **Apply** cognitive load principles to improve instructional design
+- **Evaluate** design choices based on their cognitive load impact
+
+### Target Audience
+
+Undergraduate students in education, instructional design, or psychology; teachers, textbook authors, and MicroSim designers who want to reduce wasted mental effort in their learning materials.
+
+### Prerequisites
+
+- A basic understanding of how learning works
+- Familiarity with instructional design concepts (helpful, not required)
+
+### Activities
+
+1. **Warm-up (3 min).** Ask students to recall a time they felt overwhelmed by a lesson. Record whether the cause was the content itself or how it was presented.
+2. **Guided exploration (5 min).** Click through the Good Design Example and both Bad Design Examples. For each one, name which load type is the main problem.
+3. **Predict and test (5 min).** In pairs, take turns setting the sliders to make a prediction ("this will turn orange"), then check the visualization and feedback message.
+4. **Try This Challenge (5 min).** See the challenge below, then compare solutions with a neighbor.
+5. **Design critique (10 min).** Apply the three load types to a real page of a textbook or slide deck and list changes that would reduce extraneous load.
+
+### Assessment
+
+- Ask students to identify which type of load each design element in a sample page creates.
+- Ask students to justify load estimates for specific learning materials, and to explain how the estimates would change for a novice versus an expert.
+- Have students redesign a high-load page so extraneous load falls and germane load rises while the total stays under 100%.
 
 ## Key Principles
 
@@ -216,15 +251,15 @@ Not all cognitive load is bad! Germane load includes:
 
 ## Common Design Mistakes
 
-**❌ Overload**: Trying to teach too much at once (high intrinsic load)
+**Overload**: Trying to teach too much at once (high intrinsic load)
 
-**❌ Clutter**: Unnecessary decorations and information (high extraneous load)
+**Clutter**: Unnecessary decorations and information (high extraneous load)
 
-**❌ Passive**: No opportunities for active processing (low germane load)
+**Passive**: No opportunities for active processing (low germane load)
 
-**❌ Complexity**: Confusing navigation or instructions (high extraneous load)
+**Complexity**: Confusing navigation or instructions (high extraneous load)
 
-**✓ Instead**: Simple, focused, interactive, and supportive design
+**Instead**: Simple, focused, interactive, and supportive design
 
 ## Reflection
 
@@ -234,19 +269,6 @@ Consider your own experiences as a learner:
 - What design choices contributed to the overload?
 - How could better design have helped?
 - What strategies do you use when facing high cognitive load?
-
-## Related Concepts
-
-- Multimedia Learning Principles - Applying cognitive load theory to media
-- Chunking Strategies - Breaking content into manageable pieces
-- Scaffolding - Providing support to manage load
-- Working Memory - Understanding the underlying capacity limits
-
-## References
-
-- Sweller, J., Ayres, P., & Kalyuga, S. (2011). *Cognitive Load Theory*. Springer.
-- Mayer, R. E. (2021). *Multimedia Learning* (3rd ed.). Cambridge University Press.
-- van Merriënboer, J. J. G., & Sweller, J. (2005). Cognitive load theory and complex learning. *Educational Psychology Review, 17*(2), 147-177.
 
 ## Try This Challenge
 
@@ -259,6 +281,22 @@ Can you create a configuration where:
 
 Use the sliders to experiment and discover how different configurations feel!
 
+## Related Concepts
+
+- Multimedia Learning Principles - Applying cognitive load theory to media
+- Chunking Strategies - Breaking content into manageable pieces
+- Scaffolding - Providing support to manage load
+- Working Memory - Understanding the underlying capacity limits
+
 ## Credits
 
 This MicroSim was created to support the Intelligent Textbooks project and demonstrate cognitive load theory interactively. The visualization helps make abstract cognitive science concepts concrete and explorable.
+
+## References
+
+1. [Cognitive load](https://en.wikipedia.org/wiki/Cognitive_load) - Wikipedia - overview of Cognitive Load Theory and the intrinsic, extraneous, and germane load types
+2. Sweller, J., Ayres, P., & Kalyuga, S. (2011). *Cognitive Load Theory*. Springer - the standard book-length treatment of the theory
+3. Mayer, R. E. (2021). *Multimedia Learning* (3rd ed.). Cambridge University Press - design principles for reducing extraneous load in text and graphics
+4. van Merriënboer, J. J. G., & Sweller, J. (2005). Cognitive load theory and complex learning. *Educational Psychology Review, 17*(2), 147-177 - review of load management in complex learning
+5. Paas, F., Renkl, A., & Sweller, J. (2003). Cognitive load theory and instructional design: Recent developments. *Educational Psychologist, 38*(1), 1-4 - overview of the three load types in instructional design
+6. [p5.js Reference](https://p5js.org/reference/) - p5.js - documentation for the library that draws this MicroSim

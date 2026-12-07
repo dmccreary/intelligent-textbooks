@@ -1,4 +1,5 @@
 // Five Levels of Intelligent Textbooks Infographics (Updated)
+// CANVAS_HEIGHT: 617
 // Adds a red dashed rectangle around the top three layers with a label "Highly Regulated Textbooks".
 // Adds a concept progress bar (one segment per level the learner has explored) and a
 // pair of confetti cannons that fire when all five levels have been explored.

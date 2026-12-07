@@ -1,6 +1,6 @@
 # Levels of Interactivity in Intelligent Textbooks
 
-<iframe src="../../sims/levels-of-interactivity/main.html" width="620px" height="550px" scrolling="no"
+<iframe src="../../sims/levels-of-interactivity/main.html" width="620px" height="631px" scrolling="no"
   style="overflow: hidden;"></iframe>
 
 1.  **Static Content Level** - Basic text with minimal formatting

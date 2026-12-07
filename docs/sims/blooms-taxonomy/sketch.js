@@ -1,4 +1,5 @@
 // global variables for width and height
+// CANVAS_HEIGHT: 600
 let containerWidth; // calculated by container
 let containerHeight = 600; // fixed height on page
 
@@ -32,7 +33,7 @@ function setup() {
             level: "Apply",
             color: "green",
             tcolor: "black",
-            description: "Apply: Carrying out or using procedures in given situations, including executing and implementing learned material in new contexts. Your collection of MicroSims appears particularly strong in supporting this level through interactive demonstrations."
+            description: "Apply: Carrying out or using procedures in given situations, including executing and implementing learned material in new contexts. MicroSims support this level well by letting students run a procedure with different inputs and observe the results."
         },
         {
             level: "Analyze",
@@ -44,7 +45,7 @@ function setup() {
             level: "Evaluate",
             color: "orange",
             tcolor: "black",
-            description: "Evaluate: Making judgments based on criteria and standards, including checking and critiquing. Your learning graphs can help students understand how concepts interconnect at this level."
+            description: "Evaluate: Making judgments based on criteria and standards, including checking and critiquing. Learning graphs can help students see how concepts interconnect and judge which connections matter most."
         },
         {
             level: "Create",

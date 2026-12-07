@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>High School Course Dependency Graph</title>
   <link rel="stylesheet" href="style.css" />
   <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
@@ -9,9 +10,9 @@
 <body>
   <header>
     <h1>High School Course Dependency Graph</h1>
-    <p>Arrows point from a course to a more advanced course that typically comes later.  The number of outgoing arrows determine the size and color of each node.</p>
+    <p>Arrows point from a course to a more advanced course that typically comes later.  The number of outgoing arrows determines the size of each node, and its course level determines its color.</p>
   </header>
-  <div class="controls">
+  <div class="controls" role="radiogroup" aria-label="Graph layout">
     <label>Layout:</label>
     <label class="radio-option">
       <input type="radio" name="layout" value="hierarchical" checked>
@@ -23,7 +24,7 @@
     </label>
   </div>
   <main>
-    <div id="network"></div>
+    <div id="network" role="img" aria-label="Network graph of 39 high school courses with arrows from each course to the more advanced courses that follow it"></div>
   </main>
   <script src="script.js"></script>
 </body>

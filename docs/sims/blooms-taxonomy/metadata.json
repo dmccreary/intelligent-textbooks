@@ -1,49 +1,32 @@
 {
-  "title": "MicroSim Folder index.md Template",
-  "description": "<iframe src=\"./main.html\" height=\"600px\" width=\"600px\" scrolling=\"no\" style=\"overflow: hidden\"></iframe>",
-  "subject": "Mathematics",
-  "topic": "MicroSim Folder index.md Template",
-  "gradeLevel": "6-12",
-  "bloomsTaxonomy": [
-    "Understand",
-    "Apply"
+  "title": "Bloom's Taxonomy",
+  "description": "An interactive pyramid of the six levels of the 2001 revised Bloom's Taxonomy (Remember, Understand, Apply, Analyze, Evaluate, Create) with a hover description of each level in the context of intelligent textbooks.",
+  "creator": "Dan McCreary",
+  "date": "2025-03-11",
+  "subject": [
+    "Bloom's Taxonomy",
+    "learning objectives",
+    "cognitive levels",
+    "instructional design",
+    "intelligent textbooks"
   ],
-  "author": "Dan McCreary",
-  "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
-  "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
   "type": "Interactive Simulation",
-  "framework": "p5.js",
-  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/blooms-taxonomy/",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
   "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/blooms-taxonomy/",
-  "_source": {
-    "repo": "intelligent-textbooks",
-    "sim": "blooms-taxonomy",
-    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/blooms-taxonomy",
-    "auto_generated": true,
-    "generation_date": "2026-01-23"
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Identify, Classify",
+  "completion_status": "implemented",
+  "canvasHeight": 600,
+  "educational": {
+    "audience": "Teachers, instructional designers, curriculum authors, students",
+    "educationLevel": "Secondary, Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive infographic",
+    "typicalAgeRange": "14-"
   },
-  "subjects": [
-    "Mathematics",
-    "Computer Science",
-    "Chemistry",
-    "Statistics"
-  ],
-  "visualizationType": [
-    "graph",
-    "interactive-demo",
-    "network",
-    "map"
-  ],
-  "learningObjectives": [
-    "Identify the six levels of the 2001 Bloom's Taxonomy (Remember, Understand, Apply, Analyze, Evaluate, Create) and their order in the cognitive pyramid",
-    "Explain the cognitive skills each Bloom level requires, from recalling facts and terminology to reorganizing elements into new structures",
-    "Distinguish lower-order levels such as Remember and Understand from higher-order levels such as Analyze, Evaluate, and Create",
-    "Classify a learning activity or MicroSim interaction by the Bloom level it targets, using the hover descriptions on each pyramid section"
-  ],
   "pedagogical": {
     "pattern": "demonstration",
     "bloomAlignment": [
@@ -65,6 +48,50 @@
       "immediate",
       "explanatory"
     ],
-    "interactionStyle": "construct"
-  }
+    "interactionStyle": "construct",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Identify, Classify",
+    "learningObjective": "Students will identify the six levels of the 2001 Bloom's Taxonomy and classify learning activities by level.",
+    "interactionPattern": "Hover-to-reveal pyramid"
+  },
+  "topic": "Bloom's Taxonomy",
+  "gradeLevel": "9-12, Higher Education",
+  "bloomsTaxonomy": [
+    "Understand",
+    "Apply"
+  ],
+  "author": "Dan McCreary",
+  "dateCreated": "2025-03-11",
+  "dateModified": "2026-12-07",
+  "version": "1.0.0",
+  "license": "CC BY-NC-SA 4.0",
+  "framework": "p5.js",
+  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/blooms-taxonomy/",
+  "_source": {
+    "repo": "intelligent-textbooks",
+    "sim": "blooms-taxonomy",
+    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/blooms-taxonomy",
+    "auto_generated": true,
+    "generation_date": "2026-01-23"
+  },
+  "subjects": [
+    "Bloom's Taxonomy",
+    "learning objectives",
+    "cognitive levels",
+    "instructional design",
+    "intelligent textbooks"
+  ],
+  "visualizationType": [
+    "graph",
+    "interactive-demo",
+    "network",
+    "map"
+  ],
+  "learningObjectives": [
+    "Identify the six levels of the 2001 Bloom's Taxonomy (Remember, Understand, Apply, Analyze, Evaluate, Create) and their order in the cognitive pyramid",
+    "Explain the cognitive skills each Bloom level requires, from recalling facts and terminology to reorganizing elements into new structures",
+    "Distinguish lower-order levels such as Remember and Understand from higher-order levels such as Analyze, Evaluate, and Create",
+    "Classify a learning activity or MicroSim interaction by the Bloom level it targets, using the hover descriptions on each pyramid section"
+  ],
+  "lastUpdated": "2026-12-07"
 }

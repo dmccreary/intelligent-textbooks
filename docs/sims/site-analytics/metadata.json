@@ -1,42 +1,80 @@
 {
   "title": "Intelligent Textbook Page Views",
+  "description": "Interactive Chart.js horizontal bar chart of Google Analytics (GA4) page views over the last 90 days for every published intelligent textbook, ranked from most to least visited and loaded at runtime from a CSV file.",
   "creator": "Dan McCreary",
-  "subject": "Building Intelligent Textbooks With AI",
-  "description": "Interactive MicroSim for intelligent textbook page views",
   "date": "2026-06-18",
+  "subject": [
+    "intelligent textbooks",
+    "web analytics",
+    "Google Analytics 4",
+    "page views",
+    "data literacy",
+    "bar charts"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/site-analytics/",
+  "library": "Chart.js",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Interpret, Compare, Estimate",
+  "completion_status": "implemented",
+  "canvasHeight": 2004,
   "educational": {
     "gradeLevel": [
       "Undergraduate"
     ],
-    "subjectArea": "Computer Science",
-    "topic": "Intelligent Textbook Page Views",
+    "subjectArea": "Data Literacy",
+    "topic": "Reading a ranked horizontal bar chart of page views",
     "learningObjectives": [
-      "TODO: Add learning objectives"
+      "Interpret a ranked horizontal bar chart to identify the most-visited and least-visited intelligent textbooks",
+      "Estimate a bar's value from the axis and verify it against the labeled page-view count",
+      "Explain at least three factors besides content quality that can cause page-view totals to differ between textbooks"
     ],
-    "bloomsTaxonomy": "Understand",
-    "duration": "10-15 minutes",
+    "bloomsTaxonomy": "Analyze",
+    "duration": "5-10 minutes",
     "prerequisites": [],
-    "standards": []
+    "standards": [],
+    "audience": "Educators, textbook authors and data-literacy learners",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "data visualization",
+    "typicalAgeRange": "16-"
   },
   "technical": {
     "framework": "Chart.js",
     "version": "1.0",
     "canvasDimensions": {
       "width": "responsive",
-      "height": 450
+      "height": 2004
     },
     "responsive": true,
-    "dependencies": [],
+    "dependencies": [
+      "Chart.js 4.4.4",
+      "chartjs-plugin-datalabels 2.2.0",
+      "ga4-pageviews-results.csv"
+    ],
     "accessibility": {
-      "hasAltText": false,
+      "hasAltText": true,
       "keyboardNavigable": false
     }
   },
   "pedagogical": {
     "teachingStrategy": "Interactive exploration",
-    "keyQuestions": [],
+    "keyQuestions": [
+      "Which textbooks receive the most and fewest page views?",
+      "What factors besides quality could explain the differences?"
+    ],
     "commonMisconceptions": [],
-    "assessmentOpportunities": []
+    "assessmentOpportunities": [
+      "Ask learners to list the top three and bottom three textbooks and estimate a mid-range value before hovering"
+    ],
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Interpret, Compare, Estimate",
+    "learningObjective": "Learners will interpret a ranked horizontal bar chart of page views, estimate bar values from the axis, and explain why traffic differs between textbooks.",
+    "interactionPattern": "Hover for exact values on a data-driven ranked bar chart"
   },
+  "lastUpdated": "2026-12-07",
   "chapter": ""
 }

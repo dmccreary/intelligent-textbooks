@@ -1,42 +1,74 @@
 {
   "title": "Book Concept Count Histogram",
+  "description": "Chart.js histogram of the distribution of concept counts across 55 intelligent textbooks, binned into 15 equal-width ranges, with hover tooltips that list the books in each bin.",
   "creator": "Dan McCreary",
-  "subject": "Building Intelligent Textbooks With AI",
-  "description": "Interactive MicroSim for book concept count histogram",
   "date": "2026-05-03",
+  "subject": [
+    "histograms",
+    "data literacy",
+    "learning graphs",
+    "concept counts",
+    "intelligent textbooks"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/concept-count-histogram/",
+  "library": "Chart.js",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Interpret, Compare, Analyze",
+  "completion_status": "implemented",
+  "canvasHeight": 454,
+  "lastUpdated": "2026-12-07",
   "educational": {
     "gradeLevel": [
       "Undergraduate"
     ],
-    "subjectArea": "Computer Science",
-    "topic": "Book Concept Count Histogram",
+    "subjectArea": "Data Literacy",
+    "topic": "Histograms of textbook concept counts",
     "learningObjectives": [
-      "TODO: Add learning objectives"
+      "Interpret a histogram by relating bin ranges and bar heights to the number of books in each range",
+      "Identify the most common concept-count range and the outliers",
+      "Compare the mean and median and explain why the mean is larger for a right-skewed distribution",
+      "Analyze what the spread of concept counts says about the scope of the textbooks in the collection"
     ],
     "bloomsTaxonomy": "Analyze",
     "duration": "10-15 minutes",
     "prerequisites": [],
-    "standards": []
+    "standards": [],
+    "audience": "Undergraduate students, educators, and textbook authors",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive chart",
+    "typicalAgeRange": "18-"
   },
   "technical": {
     "framework": "Chart.js",
     "version": "1.0",
     "canvasDimensions": {
       "width": "responsive",
-      "height": 450
+      "height": 454
     },
     "responsive": true,
     "dependencies": [],
     "accessibility": {
-      "hasAltText": false,
+      "hasAltText": true,
       "keyboardNavigable": false
     }
   },
   "pedagogical": {
     "teachingStrategy": "Interactive exploration",
-    "keyQuestions": [],
+    "keyQuestions": [
+      "Which concept-count range is most common?",
+      "Why is the mean larger than the median?"
+    ],
     "commonMisconceptions": [],
-    "assessmentOpportunities": []
+    "assessmentOpportunities": [],
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Interpret, Compare, Analyze",
+    "learningObjective": "Students will interpret a histogram of textbook concept counts and explain the right skew using the mean and median.",
+    "interactionPattern": "Hover tooltips on histogram bins reveal the books in each bin"
   },
   "chapter": ""
 }

@@ -1,0 +1,31 @@
+{
+  "title": "Learning Graph Data and Viewer",
+  "description": "The original learning graph viewer and data files for Building Intelligent Textbooks, a vis-network diagram of the top concepts and their prerequisite dependencies, color coded by taxonomy category.",
+  "creator": "Dan McCreary",
+  "date": "2024-12-06",
+  "subject": ["learning graph", "concept dependencies", "prerequisites", "network visualization", "intelligent textbooks"],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/learning-graph/",
+  "library": "vis-network",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Describe, Identify, Analyze",
+  "completion_status": "implemented",
+  "canvasHeight": 820,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "Instructional designers, teachers and college students",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive graph viewer",
+    "typicalAgeRange": "16-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Understand",
+    "bloomVerb": "Describe, Identify, Analyze",
+    "learningObjective": "Students will describe what nodes and edges represent in a learning graph and identify its foundational and goal concepts.",
+    "interactionPattern": "Pan, zoom and drag nodes"
+  }
+}

@@ -1,24 +1,46 @@
 {
   "title": "Intelligent Textbook Ecosystem Dynamics",
   "description": "A causal loop diagram showing how AI capabilities, MicroSims, faceted search, and teacher adoption interact to transform educational publishing.",
-  "subject": "Mathematics",
+  "creator": "Dan McCreary",
+  "date": "2025-11-29",
+  "subject": [
+    "systems thinking",
+    "causal loop diagram",
+    "feedback loops",
+    "intelligent textbooks",
+    "educational publishing",
+    "AI adoption"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/textbook-ecosystem-cld/",
+  "library": "vis-network",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Trace, Analyze",
+  "completion_status": "implemented",
+  "canvasHeight": 878,
+  "educational": {
+    "audience": "Educators, instructional designers, education technology leaders and publishers",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive causal loop diagram",
+    "typicalAgeRange": "18-"
+  },
   "topic": "Intelligent Textbook Ecosystem Dynamics",
-  "gradeLevel": "6-12",
+  "gradeLevel": "Higher Education",
   "bloomsTaxonomy": [
     "Understand",
-    "Apply"
+    "Analyze"
   ],
   "author": "Dan McCreary",
-  "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
+  "dateCreated": "2025-11-29",
+  "dateModified": "2026-12-07",
   "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
-  "type": "Interactive Simulation",
+  "license": "CC BY-NC-SA 4.0",
   "framework": "vis-network",
   "url": "https://dmccreary.github.io/intelligent-textbooks/sims/textbook-ecosystem-cld/",
-  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/textbook-ecosystem-cld/",
   "_source": {
     "repo": "intelligent-textbooks",
     "sim": "textbook-ecosystem-cld",
@@ -27,13 +49,9 @@
     "generation_date": "2026-01-23"
   },
   "subjects": [
-    "Mathematics",
-    "Physics",
-    "Computer Science",
-    "Chemistry",
-    "Biology",
-    "Statistics",
-    "Economics"
+    "Systems Thinking",
+    "Education Technology",
+    "Publishing Economics"
   ],
   "visualizationType": [
     "animation",
@@ -72,6 +90,11 @@
       "corrective",
       "explanatory"
     ],
-    "interactionStyle": "observe"
-  }
+    "interactionStyle": "observe",
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Trace, Analyze",
+    "learningObjective": "Students will trace the reinforcing and balancing feedback loops in the intelligent textbook ecosystem and analyze how leverage points such as faceted search change the system's behavior.",
+    "interactionPattern": "Click-to-explore causal loop diagram with detail panel"
+  },
+  "lastUpdated": "2026-12-07"
 }

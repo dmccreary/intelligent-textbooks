@@ -1,4 +1,5 @@
 // SAM (Successive Approximation Model) Process MicroSim
+// CANVAS_HEIGHT: 670
 // Educational tool to explore the agile instructional design approach
 
 // Canvas dimensions - REQUIRED structure
@@ -25,6 +26,8 @@ let particles = [];
 // Visual elements
 let centerX, centerY;
 let spiralRadius = 180;
+// Total spiral sweep: the preparation quarter-turn plus one full turn per iteration
+let spiralTotalAngle;   // set in setup() once maxIterations is known
 let phaseColors = {
   preparation: '#4A90E2',
   design: '#F5A623',
@@ -73,11 +76,13 @@ let phaseInfo = {
 };
 
 function setup() {
+  updateCanvasSize();
   const canvas = createCanvas(canvasWidth, canvasHeight);
   canvas.parent(document.querySelector('main'));
   
   centerX = canvasWidth / 2;
   centerY = drawHeight / 2;
+  spiralTotalAngle = HALF_PI + TWO_PI * maxIterations;
   
   createControls();
   
@@ -111,44 +116,38 @@ function createControls() {
   resetButton.position(360, yPos);
   resetButton.mousePressed(resetSimulation);
   
-  // Speed slider
+  // Speed slider (its label is drawn each frame in drawControlLabels)
   yPos += 40;
-  fill('black');
-  noStroke();
-  textSize(14);
-  textAlign(LEFT, CENTER);
-  text('Iteration Speed:', 20, yPos + 5);
   
   speedSlider = createSlider(0.005, 0.03, 0.015, 0.005);
   speedSlider.position(sliderLeftMargin, yPos);
-  speedSlider.size(canvasWidth - sliderLeftMargin - margin);
-  
-  // Info text
-  yPos += 35;
-  textSize(12);
-  fill('#666');
-  text('Watch how quality improves with each iteration through Design and Development phases', 20, yPos + 5);
+  speedSlider.size(canvasWidth - sliderLeftMargin - margin - 45); // leave room for the value readout
+}
+
+// True once the final iteration's Development phase has been reached
+function isFinished() {
+  return currentPhase === 'development' && iterationCount >= maxIterations;
 }
 
 function startNextIteration() {
+  if (isFinished()) return;   // nothing left to advance to
   if (currentPhase === 'preparation') {
     currentPhase = 'design';
     iterationCount = 1;
   } else if (currentPhase === 'design') {
     currentPhase = 'development';
   } else if (currentPhase === 'development') {
-    if (iterationCount < maxIterations) {
-      currentPhase = 'design';
-      iterationCount++;
-    }
+    currentPhase = 'design';
+    iterationCount++;
   }
   
   animating = true;
   iterationProgress = 0;
   
-  // Increase quality with each iteration (with diminishing returns)
-  if (currentPhase === 'design' || currentPhase === 'development') {
-    let qualityIncrease = 15 - (iterationCount * 2); // Diminishing returns
+  // Increase quality once per iteration (when it enters Design), with
+  // diminishing returns: +13, +11, +9, +7, +5 points for iterations 1-5
+  if (currentPhase === 'design') {
+    let qualityIncrease = 15 - (iterationCount * 2);
     qualityScore = min(98, qualityScore + qualityIncrease);
   }
   
@@ -224,7 +223,7 @@ function draw() {
       iterationProgress = 0;
       
       // Continue if auto-play is on
-      if (autoPlay && iterationCount < maxIterations) {
+      if (autoPlay && !isFinished()) {
         setTimeout(() => {
           if (autoPlay) {
             startNextIteration();
@@ -266,8 +265,8 @@ function drawSpiralProcess() {
   strokeWeight(3);
   
   beginShape();
-  for (let angle = 0; angle < TWO_PI * 3; angle += 0.1) {
-    let r = map(angle, 0, TWO_PI * 3, 30, spiralRadius);
+  for (let angle = 0; angle < spiralTotalAngle; angle += 0.1) {
+    let r = map(angle, 0, spiralTotalAngle, 30, spiralRadius);
     let x = cos(angle) * r;
     let y = sin(angle) * r;
     vertex(x, y);
@@ -276,7 +275,7 @@ function drawSpiralProcess() {
   
   // Draw phase sections on spiral
   drawPhaseOnSpiral(0, PI / 2, 'preparation');
-  drawPhaseOnSpiral(PI / 2, TWO_PI * 3, 'design');
+  drawPhaseOnSpiral(PI / 2, spiralTotalAngle, 'design');
   
   // Draw current position indicator
   if (currentPhase !== 'preparation') {
@@ -285,10 +284,10 @@ function drawSpiralProcess() {
     
     if (currentPhase === 'design') {
       currentAngle = PI / 2 + ((iterationCount - 1) * TWO_PI + iterationProgress * PI);
-      currentRadius = map(currentAngle, 0, TWO_PI * 3, 30, spiralRadius);
+      currentRadius = map(currentAngle, 0, spiralTotalAngle, 30, spiralRadius);
     } else { // development
       currentAngle = PI / 2 + ((iterationCount - 1) * TWO_PI + PI + iterationProgress * PI);
-      currentRadius = map(currentAngle, 0, TWO_PI * 3, 30, spiralRadius);
+      currentRadius = map(currentAngle, 0, spiralTotalAngle, 30, spiralRadius);
     }
     
     let x = cos(currentAngle) * currentRadius;
@@ -333,8 +332,8 @@ function drawPhaseIndicators() {
   // Draw arrows between phases
   stroke('#999');
   strokeWeight(2);
-  drawArrow(startX + 80, startY + 30, startX + 80, startY + spacing - 10);
-  drawArrow(startX + 80, startY + spacing + 30, startX + 80, startY + spacing * 2 - 10);
+  drawArrow(startX + 90, startY + 62, startX + 90, startY + spacing - 2);
+  drawArrow(startX + 90, startY + spacing + 62, startX + 90, startY + spacing * 2 - 2);
   
   // Draw iteration loop arrow
   if (iterationCount > 0) {
@@ -347,7 +346,7 @@ function drawPhaseIndicators() {
 }
 
 function drawPhaseBox(x, y, phase, active) {
-  let boxWidth = 160;
+  let boxWidth = 180;
   let boxHeight = 60;
   
   // Box
@@ -373,14 +372,14 @@ function drawPhaseBox(x, y, phase, active) {
   textAlign(LEFT, CENTER);
   text(phaseInfo[phase].icon, x + 10, y + boxHeight/2);
   
-  textSize(14);
-  text(phaseInfo[phase].name, x + 40, y + boxHeight/2);
+  textSize(13);
+  text(phaseInfo[phase].name, x + 40, y + boxHeight/2 - ((phase !== 'preparation' && iterationCount > 0) ? 6 : 0));
   
   // Iteration count for design/development
   if ((phase === 'design' || phase === 'development') && iterationCount > 0) {
     textSize(11);
     fill(active ? 'white' : '#999');
-    text(`Iteration ${iterationCount}`, x + 40, y + boxHeight/2 + 15);
+    text(`Iteration ${iterationCount}`, x + 40, y + boxHeight/2 + 10);
   }
 }
 
@@ -456,7 +455,7 @@ function drawPhaseInfoPanel() {
   if (currentPhase === 'preparation' && iterationCount === 0) return;
   
   let panelX = margin + 20;
-  let panelY = drawHeight - 230;
+  let panelY = drawHeight - 250;
   let panelWidth = 220;
   let panelHeight = 95;
   
@@ -484,17 +483,16 @@ function drawPhaseInfoPanel() {
 }
 
 function drawIterationCounter() {
-  let counterX = width - 200;
-  let counterY = drawHeight - 80;
+  let rightX = width - 30;
+  let counterY = drawHeight - 85;
   
   fill('black');
   noStroke();
   textSize(18);
   textAlign(RIGHT, CENTER);
-  text(`Iteration: ${iterationCount} / ${maxIterations}`, counterX, counterY);
+  text(`Iteration: ${iterationCount} / ${maxIterations}`, rightX, counterY);
   
-  // Visual iteration dots
-  let dotStartX = counterX - 180;
+  // Visual iteration dots (one per iteration), right-aligned below the counter
   for (let i = 1; i <= maxIterations; i++) {
     if (i <= iterationCount) {
       fill('#7ED321');
@@ -502,7 +500,7 @@ function drawIterationCounter() {
       fill('#ddd');
     }
     noStroke();
-    circle(dotStartX + (i-1) * 25, counterY, 15);
+    circle(rightX - 8 - (maxIterations - i) * 25, counterY + 28, 15);
   }
 }
 
@@ -534,9 +532,15 @@ function drawControlLabels() {
   textSize(14);
   textAlign(LEFT, CENTER);
   
+  text('Iteration Speed:', 20, drawHeight + 55);
+
   let speedValue = speedSlider.value();
   let speedText = `${nf(speedValue, 1, 3)}`;
   text(speedText, sliderLeftMargin + speedSlider.width + 10, drawHeight + 55);
+
+  textSize(12);
+  fill('#666');
+  text('Watch how quality improves with each iteration through Design and Development phases', 20, drawHeight + 90);
 }
 
 function windowResized() {
@@ -550,7 +554,7 @@ function updateCanvasSize() {
     canvasWidth = container.offsetWidth;
     
     if (typeof speedSlider !== 'undefined') {
-      speedSlider.size(canvasWidth - sliderLeftMargin - margin);
+      speedSlider.size(canvasWidth - sliderLeftMargin - margin - 45); // leave room for the value readout
     }
   }
 }

@@ -1,51 +1,32 @@
 {
-  "title": "Book Levels MicroSim",
-  "description": "Use this MicroSim to create an interactive tool to view the five levels of intelligent textbooks.",
-  "subject": "Mathematics",
-  "topic": "Book Levels MicroSim",
-  "gradeLevel": "6-12",
-  "bloomsTaxonomy": [
-    "Understand",
-    "Apply"
+  "title": "Five Levels of Intelligent Textbooks",
+  "description": "An interactive stair-step infographic of the five levels of intelligent textbooks, from static text to autonomous AI, with a progress bar that tracks the levels you explore and a confetti celebration when all five are done.",
+  "creator": "Dan McCreary",
+  "date": "2025-03-11",
+  "subject": [
+    "intelligent textbooks",
+    "five levels of intelligent textbooks",
+    "adaptive learning",
+    "AI tutoring",
+    "student data privacy"
   ],
-  "author": "Dan McCreary",
-  "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
-  "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
   "type": "Interactive Simulation",
-  "framework": "p5.js",
-  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/book-levels/",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
   "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/book-levels/",
-  "_source": {
-    "repo": "intelligent-textbooks",
-    "sim": "book-levels",
-    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/book-levels",
-    "auto_generated": true,
-    "generation_date": "2026-01-23"
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Compare, Classify",
+  "completion_status": "implemented",
+  "canvasHeight": 617,
+  "educational": {
+    "audience": "Educators, administrators, instructional designers, authors, college students",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive infographic",
+    "typicalAgeRange": "18-"
   },
-  "subjects": [
-    "Mathematics",
-    "Computer Science",
-    "Chemistry",
-    "Economics"
-  ],
-  "visualizationType": [
-    "animation",
-    "simulation",
-    "graph",
-    "diagram",
-    "interactive-demo",
-    "network"
-  ],
-  "learningObjectives": [
-    "Identify the five levels of intelligent textbooks, from static texts through interactive, adaptive, and chatbot-enabled books to autonomous AI textbooks",
-    "Compare the features added at each level, such as embedded videos and MicroSims at Level 2 versus personalized learning pathways at Level 3",
-    "Explain how student data collection and privacy concerns increase as textbooks advance from Level 1 to Level 5",
-    "Classify a given textbook or courseware product into one of the five levels based on its interactive and AI capabilities"
-  ],
   "pedagogical": {
     "pattern": "guided-discovery",
     "bloomAlignment": [
@@ -68,6 +49,52 @@
       "corrective",
       "explanatory"
     ],
-    "interactionStyle": "construct"
-  }
+    "interactionStyle": "construct",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Compare, Classify",
+    "learningObjective": "Students will identify and compare the five levels of intelligent textbooks and explain how data privacy concerns grow with each level.",
+    "interactionPattern": "Hover-or-tap exploration with progress tracking"
+  },
+  "topic": "Five Levels of Intelligent Textbooks",
+  "gradeLevel": "9-12, Higher Education",
+  "bloomsTaxonomy": [
+    "Understand",
+    "Apply"
+  ],
+  "author": "Dan McCreary",
+  "dateCreated": "2025-03-11",
+  "dateModified": "2026-12-07",
+  "version": "1.0.0",
+  "license": "CC BY-NC-SA 4.0",
+  "framework": "p5.js",
+  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/book-levels/",
+  "_source": {
+    "repo": "intelligent-textbooks",
+    "sim": "book-levels",
+    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/book-levels",
+    "auto_generated": true,
+    "generation_date": "2026-01-23"
+  },
+  "subjects": [
+    "intelligent textbooks",
+    "five levels of intelligent textbooks",
+    "adaptive learning",
+    "AI tutoring",
+    "student data privacy"
+  ],
+  "visualizationType": [
+    "animation",
+    "simulation",
+    "graph",
+    "diagram",
+    "interactive-demo",
+    "network"
+  ],
+  "learningObjectives": [
+    "Identify the five levels of intelligent textbooks, from static texts through interactive, adaptive, and chatbot-enabled books to autonomous AI textbooks",
+    "Compare the features added at each level, such as embedded videos and MicroSims at Level 2 versus personalized learning pathways at Level 3",
+    "Explain how student data collection and privacy concerns increase as textbooks advance from Level 1 to Level 5",
+    "Classify a given textbook or courseware product into one of the five levels based on its interactive and AI capabilities"
+  ],
+  "lastUpdated": "2026-12-07"
 }

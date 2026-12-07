@@ -1,4 +1,5 @@
 // ADDIE Workflow Interactive MicroSim
+// CANVAS_HEIGHT: 720
 // Educational tool to explore the ADDIE instructional design model
 
 // Canvas dimensions - REQUIRED structure
@@ -33,7 +34,7 @@ let animateButton;
 let speedSlider;
 
 function setup() {
-  updateCanvasSize()
+  updateCanvasSize();
   const canvas = createCanvas(canvasWidth, canvasHeight);
   canvas.parent(document.querySelector('main'));
   

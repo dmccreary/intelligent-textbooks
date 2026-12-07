@@ -1,52 +1,32 @@
 {
   "title": "Workflow for Generating Intelligent Textbooks",
-  "description": "Interactive infographic MicroSim of the workflow used in intelligent book creation",
-  "subject": "Mathematics",
-  "topic": "Workflow for Generating Intelligent Textbooks",
-  "gradeLevel": "6-12",
-  "bloomsTaxonomy": [
-    "Understand",
-    "Apply"
+  "description": "An interactive infographic of the workflow used to create an intelligent textbook, from the course description through concept enumeration and the learning graph to chapters, glossary, FAQ, MicroSims and assessments.",
+  "creator": "Dan McCreary",
+  "date": "2025-05-02",
+  "subject": [
+    "intelligent textbooks",
+    "textbook generation workflow",
+    "learning graph",
+    "generative AI",
+    "course description"
   ],
-  "author": "Dan McCreary",
-  "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
-  "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
   "type": "Interactive Simulation",
-  "framework": "p5.js",
-  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/book-gen-workflow/",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
   "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/book-gen-workflow/",
-  "_source": {
-    "repo": "intelligent-textbooks",
-    "sim": "book-gen-workflow",
-    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/book-gen-workflow",
-    "auto_generated": true,
-    "generation_date": "2026-01-23"
+  "library": "p5.js",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Trace, Describe",
+  "completion_status": "implemented",
+  "canvasHeight": 600,
+  "educational": {
+    "audience": "Educators, instructional designers, textbook authors, students",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive infographic",
+    "typicalAgeRange": "18-"
   },
-  "subjects": [
-    "Mathematics",
-    "Physics",
-    "Computer Science",
-    "Chemistry"
-  ],
-  "visualizationType": [
-    "animation",
-    "simulation",
-    "chart",
-    "graph",
-    "diagram",
-    "interactive-demo",
-    "network"
-  ],
-  "learningObjectives": [
-    "Trace the textbook-generation pipeline from course description through Bloom's Taxonomy alignment and concept enumeration to the learning graph",
-    "Identify the book-level and chapter-level outputs a learning graph powers, including chapters, glossary, FAQ, assessments, and MicroSims",
-    "Explain why a detailed course description (audience, prerequisites, objectives, scope) must come first in the workflow",
-    "Describe how the 2001 Bloom's Taxonomy is applied to categorize learning objectives across six cognitive levels early in the pipeline"
-  ],
   "pedagogical": {
     "pattern": "assessment",
     "bloomAlignment": [
@@ -70,6 +50,53 @@
       "corrective",
       "explanatory"
     ],
-    "interactionStyle": "construct"
-  }
+    "interactionStyle": "construct",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Trace, Describe",
+    "learningObjective": "Students will trace the textbook-generation pipeline from course description to learning graph and identify the outputs a learning graph powers.",
+    "interactionPattern": "Hover-for-detail workflow diagram with click-through links"
+  },
+  "topic": "Workflow for Generating Intelligent Textbooks",
+  "gradeLevel": "9-12, Higher Education",
+  "bloomsTaxonomy": [
+    "Understand",
+    "Apply"
+  ],
+  "author": "Dan McCreary",
+  "dateCreated": "2025-05-02",
+  "dateModified": "2026-12-07",
+  "version": "1.0.0",
+  "license": "CC BY-NC-SA 4.0",
+  "framework": "p5.js",
+  "url": "https://dmccreary.github.io/intelligent-textbooks/sims/book-gen-workflow/",
+  "_source": {
+    "repo": "intelligent-textbooks",
+    "sim": "book-gen-workflow",
+    "github_url": "https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/book-gen-workflow",
+    "auto_generated": true,
+    "generation_date": "2026-01-23"
+  },
+  "subjects": [
+    "intelligent textbooks",
+    "textbook generation workflow",
+    "learning graph",
+    "generative AI",
+    "course description"
+  ],
+  "visualizationType": [
+    "animation",
+    "simulation",
+    "chart",
+    "graph",
+    "diagram",
+    "interactive-demo",
+    "network"
+  ],
+  "learningObjectives": [
+    "Trace the textbook-generation pipeline from course description through Bloom's Taxonomy alignment and concept enumeration to the learning graph",
+    "Identify the book-level and chapter-level outputs a learning graph powers, including chapters, glossary, FAQ, assessments, and MicroSims",
+    "Explain why a detailed course description (audience, prerequisites, objectives, scope) must come first in the workflow",
+    "Describe how the 2001 Bloom's Taxonomy is applied to categorize learning objectives across six cognitive levels early in the pipeline"
+  ],
+  "lastUpdated": "2026-12-07"
 }

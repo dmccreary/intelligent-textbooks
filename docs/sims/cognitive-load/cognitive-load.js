@@ -1,5 +1,6 @@
 // Cognitive Load Visualizer MicroSim
 // Educational tool to explore cognitive load theory and working memory
+// CANVAS_HEIGHT: 600
 
 // Canvas dimensions - REQUIRED structure
 let canvasWidth = 800;              // Initial width (responsive)
@@ -41,6 +42,7 @@ let targetFill = 0;
 let showingExample = null; // 'good' or 'bad' or null
 
 function setup() {
+  updateCanvasSize(); // get the container width before creating the canvas
   const canvas = createCanvas(canvasWidth, canvasHeight);
   canvas.parent(document.querySelector('main'));
   
@@ -52,6 +54,10 @@ function setup() {
   
   // Create controls
   createControls();
+  
+  // Start the working memory meter at the current total so it is not empty on load
+  targetFill = intrinsicLoad + extraneousLoad + germaneLoad;
+  fillAnimation = targetFill;
   
   describe('Interactive cognitive load visualizer showing three types of load (intrinsic, extraneous, germane) and their impact on working memory capacity. Adjust sliders to see effects on learning.', LABEL);
 }
@@ -140,7 +146,8 @@ function loadBadExample() {
 }
 
 function loadBadExample2() {
-  // Bad design: high extraneous, high intrinsic, low germane
+  // Overload from the other direction: clean design (low extraneous) but so much
+  // germane effort on top of a hard topic that the total still exceeds capacity
   intrinsicLoad = 50;
   extraneousLoad = 10;
   germaneLoad = 60;
@@ -149,7 +156,7 @@ function loadBadExample2() {
   extraneousSlider.value(extraneousLoad);
   germaneSlider.value(germaneLoad);
   
-  showingExample = 'bad';
+  showingExample = 'bad2';
   targetFill = intrinsicLoad + extraneousLoad + germaneLoad;
   animating = true;
 }
@@ -330,7 +337,7 @@ function drawBar(x, y, value, color, label) {
   // Bar fill
   noStroke();
   fill(color);
-  let fillWidth = map(value, 0, maxCapacity, 0, barWidth);
+  let fillWidth = map(min(value, maxCapacity), 0, maxCapacity, 0, barWidth);
   rect(x, y, fillWidth, barHeight, 3);
   
   // Label
@@ -374,7 +381,7 @@ function drawLegend() {
   noStroke();
   rect(legendX, legendY, boxSize, boxSize);
   fill('black');
-  text('Extraneous Load: Number of unnessary UI elements', legendX + boxSize + 8, legendY + boxSize/2);
+  text('Extraneous Load: Number of unnecessary UI elements', legendX + boxSize + 8, legendY + boxSize/2);
   
   // Germane Load
   legendY += lineHeight;
@@ -386,16 +393,11 @@ function drawLegend() {
 }
 
 function drawExampleExplanation() {
-  let panelX = canvasWidth/2;
+  // Keep the panel to the right of the legend text so the two never overlap
+  let panelX = max(canvasWidth/2, 395);
   let panelY = 335;
-  let panelWidth = 300;
-  let panelHeight = 100;
-  
-  // Adjust for narrow screens
-  if (canvasWidth < 700) {
-    panelX = 10;
-    panelY = 80;
-  }
+  let panelWidth = min(300, canvasWidth - panelX - 10);
+  let panelHeight = 105;
   
   // Panel background
   if (showingExample === 'good') {
@@ -422,6 +424,9 @@ function drawExampleExplanation() {
     desc = 'Low extraneous load from clean design. ' +
            'Moderate intrinsic load matches content. ' +
            'High germane load supports learning.';
+  } else if (showingExample === 'bad2') {
+    desc = 'Clean design (low extraneous load), but heavy germane effort on top of hard content. ' +
+           'Even productive load overloads working memory when the total exceeds capacity!';
   } else {
     desc = 'High extraneous load from clutter. ' +
            'High intrinsic load overwhelms. ' +

@@ -1,6 +1,6 @@
 # The Five Levels of Intelligent Textbooks
 
-<iframe src="../../sims/book-levels/main.html" width="600px" height="520px" scrolling="no"
+<iframe src="../../sims/book-levels/main.html" width="600px" height="621px" scrolling="no"
   style="overflow: hidden;"></iframe>
 
 ## The Case for a Classification System

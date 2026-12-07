@@ -1,4 +1,33 @@
 {
+  "title": "Cognitive Load Visualizer",
+  "description": "Interactive visualization demonstrating the three types of cognitive load (intrinsic, extraneous, and germane) and their impact on working memory capacity. Users can adjust sliders to see how different load combinations affect learning effectiveness and explore optimal instructional design configurations.",
+  "creator": "Dan McCreary",
+  "date": "2025-10-21",
+  "subject": [
+    "cognitive load theory",
+    "working memory",
+    "instructional design",
+    "educational psychology",
+    "learning science"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/cognitive-load/",
+  "library": "p5.js",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "Distinguish, Predict, Evaluate",
+  "completion_status": "implemented",
+  "canvasHeight": 600,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "Undergraduate students, instructional designers, and educators",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive simulation",
+    "typicalAgeRange": "18-"
+  },
   "microsim": {
     "title": "Cognitive Load Visualizer",
     "description": "Interactive visualization demonstrating the three types of cognitive load (intrinsic, extraneous, and germane) and their impact on working memory capacity. Users can adjust sliders to see how different load combinations affect learning effectiveness and explore optimal instructional design configurations.",
@@ -33,12 +62,12 @@
     "author": "Intelligent Textbooks Project",
     "version": "1.0",
     "created_date": "2025-10-21",
-    "last_modified": "2025-10-21",
+    "last_modified": "2026-12-07",
     "license": "CC BY-SA 4.0",
     "framework": "p5.js",
     "canvas_dimensions": {
       "width": 800,
-      "height": 650,
+      "height": 600,
       "responsive": true
     },
     "controls": [
@@ -83,9 +112,15 @@
       },
       {
         "type": "button",
-        "name": "Bad Design Example",
-        "description": "Load an example showing cognitive overload",
+        "name": "Bad Design Example 1",
+        "description": "Load an example of overload caused by high extraneous and high intrinsic load",
         "action": "load_bad_example"
+      },
+      {
+        "type": "button",
+        "name": "Bad Design Example 2",
+        "description": "Load an example where a clean design still overloads working memory because germane effort is too high",
+        "action": "load_bad_example_2"
       },
       {
         "type": "button",
@@ -203,7 +238,7 @@
     "references": [
       "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer.",
       "Mayer, R. E. (2021). Multimedia Learning (3rd ed.). Cambridge University Press.",
-      "van Merri\u00ebnboer, J. J. G., & Sweller, J. (2005). Cognitive load theory and complex learning. Educational Psychology Review, 17(2), 147-177.",
+      "van Merriënboer, J. J. G., & Sweller, J. (2005). Cognitive load theory and complex learning. Educational Psychology Review, 17(2), 147-177.",
       "Paas, F., Renkl, A., & Sweller, J. (2003). Cognitive load theory and instructional design: Recent developments. Educational Psychologist, 38(1), 1-4."
     ],
     "file_structure": {
@@ -211,6 +246,26 @@
       "javascript": "cognitive-load.js",
       "documentation": "index.md",
       "metadata": "metadata.json"
+    },
+    "dublinCore": {
+      "title": "Cognitive Load Visualizer",
+      "description": "Interactive visualization demonstrating the three types of cognitive load (intrinsic, extraneous, and germane) and their impact on working memory capacity. Users can adjust sliders to see how different load combinations affect learning effectiveness and explore optimal instructional design configurations.",
+      "creator": [
+        "Dan McCreary"
+      ],
+      "date": "2025-10-21",
+      "subject": [
+        "cognitive load theory",
+        "working memory",
+        "instructional design",
+        "educational psychology",
+        "learning science"
+      ],
+      "type": "Interactive Simulation",
+      "format": "text/html",
+      "language": "en-US",
+      "rights": "CC BY-SA 4.0",
+      "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/cognitive-load/"
     }
   },
   "visualizationType": [
@@ -255,6 +310,10 @@
       "corrective",
       "explanatory"
     ],
-    "interactionStyle": "manipulate"
+    "interactionStyle": "manipulate",
+    "bloomLevel": "Analyze",
+    "bloomVerb": "Distinguish, Predict, Evaluate",
+    "learningObjective": "Students will distinguish intrinsic, extraneous, and germane cognitive load and evaluate whether a combination of loads exceeds working memory capacity.",
+    "interactionPattern": "Three load sliders plus good and bad design example buttons that drive a working memory capacity meter"
   }
 }

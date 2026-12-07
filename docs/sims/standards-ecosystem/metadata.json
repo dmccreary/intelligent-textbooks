@@ -1,24 +1,48 @@
 {
   "title": "Educational Technology Standards Ecosystem",
   "description": "Interactive diagram showing how xAPI, LRS, LTI, IEEE, and IMS standards interrelate for intelligent textbooks.",
-  "subject": "Mathematics",
+  "creator": "Dan McCreary",
+  "date": "2025-11-29",
+  "subject": [
+    "educational technology standards",
+    "xAPI",
+    "learning record store",
+    "LTI",
+    "IEEE LOM",
+    "FERPA and GDPR",
+    "intelligent textbooks"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/standards-ecosystem/",
+  "library": "vis-network",
+  "bloomLevel": "Understand",
+  "bloomVerb": "Classify, Explain",
+  "completion_status": "implemented",
+  "canvasHeight": 520,
+  "educational": {
+    "audience": "Instructional designers, educators, textbook authors and technology leaders",
+    "educationLevel": "Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "interactive network diagram",
+    "typicalAgeRange": "18-"
+  },
   "topic": "Educational Technology Standards Ecosystem",
-  "gradeLevel": "6-12",
+  "gradeLevel": "Higher Education",
   "bloomsTaxonomy": [
     "Understand",
-    "Apply"
+    "Analyze",
+    "Evaluate"
   ],
   "author": "Dan McCreary",
-  "dateCreated": "2026-01-23",
-  "dateModified": "2026-01-23",
+  "dateCreated": "2025-11-29",
+  "dateModified": "2026-12-07",
   "version": "1.0.0",
-  "license": "MIT",
-  "language": "en",
-  "format": "text/html",
-  "type": "Interactive Simulation",
+  "license": "CC BY-NC-SA 4.0",
   "framework": "vis-network",
   "url": "https://dmccreary.github.io/intelligent-textbooks/sims/standards-ecosystem/",
-  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/standards-ecosystem/",
   "_source": {
     "repo": "intelligent-textbooks",
     "sim": "standards-ecosystem",
@@ -27,11 +51,10 @@
     "generation_date": "2026-01-23"
   },
   "subjects": [
-    "Mathematics",
-    "Physics",
-    "Chemistry",
-    "Biology",
-    "Engineering"
+    "Educational Technology",
+    "Computer Science",
+    "Information Systems",
+    "Data Privacy"
   ],
   "visualizationType": [
     "animation",
@@ -68,6 +91,11 @@
       "immediate",
       "corrective"
     ],
-    "interactionStyle": "observe"
-  }
+    "interactionStyle": "observe",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Classify, Explain",
+    "learningObjective": "Students will classify the major educational technology standards and explain how learning data flows from an intelligent textbook through xAPI to a learning record store under FERPA and GDPR constraints.",
+    "interactionPattern": "Click-to-explore network diagram with detail panel"
+  },
+  "lastUpdated": "2026-12-07"
 }

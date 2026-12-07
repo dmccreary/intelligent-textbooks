@@ -1,8 +1,8 @@
 {
   "title": "Bouncing Ball",
-  "description": "Interactive simulation demonstrating basic physics concepts of motion, velocity, and collision detection. Features a ball bouncing within boundaries with user-controllable speed parameter.",
+  "description": "A \"Hello World\" MicroSim of a ball bouncing inside a drawing region, with a start/pause button and a speed slider. Demonstrates motion, velocity, and collision detection.",
   "creator": "Dan McCreary",
-  "date": "2024-07-10",
+  "date": "2026-05-02",
   "subject": [
     "Physics",
     "Motion",
@@ -13,21 +13,18 @@
   "type": "Interactive Simulation",
   "format": "text/html",
   "language": "en-US",
-  "rights": "CC BY 4.0",
+  "rights": "CC BY-NC-SA 4.0",
   "contributor": [
     "ChatGPT",
     "Claude Code"
   ],
-  "identifier": "https://dmccreary.github.io/microsims/sims/bouncing-ball/",
-  "publisher": "MicroSims Educational Platform",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/bouncing-ball/",
+  "publisher": "Intelligent Textbooks",
   "educationalLevel": "Middle School, High School",
   "learningResourceType": "simulation",
   "audience": "Students, Educators",
   "version": "1.0.0",
-  "bloomLevel": [
-    "Understand",
-    "Apply"
-  ],
+  "bloomLevel": "Understand",
   "concepts": [
     "Motion",
     "Velocity",
@@ -79,6 +76,36 @@
       "immediate",
       "corrective"
     ],
-    "interactionStyle": "manipulate"
-  }
+    "interactionStyle": "manipulate",
+    "bloomLevel": "Understand",
+    "bloomVerb": "Describe, Predict, Explain, Trace",
+    "learningObjective": "Students will describe how a ball's position updates each frame from its velocity components and predict its new direction after a wall collision.",
+    "interactionPattern": "Start/pause button and speed slider that manipulate a running animation"
+  },
+  "bloomVerb": "Describe, Predict, Explain",
+  "completion_status": "implemented",
+  "canvasHeight": 430,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "Middle school and high school students; educators learning to build MicroSims",
+    "educationLevel": "Middle School, High School",
+    "interactivityType": "active",
+    "learningResourceType": "simulation",
+    "typicalAgeRange": "11-18"
+  },
+  "controls": [
+    {
+      "id": "startButton",
+      "type": "button",
+      "label": "Start/Pause"
+    },
+    {
+      "id": "speedSlider",
+      "type": "slider",
+      "label": "Speed",
+      "min": 0,
+      "max": 20,
+      "default": 3
+    }
+  ]
 }

@@ -1,104 +1,32 @@
 ---
 title: "Successive Approximation Model MicroSim"
-description: "Interactive infographic MicroSim of Successive Approximation Model (SAM) used in instructional design."
-image: "sims/sam-process/sam-process.png"
-og:image: "/sims/sam-process/sam-process.png"
+description: "Interactive infographic MicroSim of the Successive Approximation Model (SAM), an agile, iterative approach to instructional design, showing how quality improves with each iteration."
+image: /sims/sam-process/sam-process.png
+og:image: /sims/sam-process/sam-process.png
+twitter:image: /sims/sam-process/sam-process.png
 social:
-   cards: false
-hide:
-  - toc
+  cards: false
+quality_score: 100
 ---
 # SAM: Successive Approximation Model MicroSim
 
-<iframe src="./main.html" height="650px" scrolling="no"
-  style="overflow: hidden;"></iframe>
+<iframe src="main.html" width="100%" height="674" scrolling="no"></iframe>
 
-[Run Fullscreen](./main.html){ .md-button .md-button--primary }
+[Run SAM Fullscreen](main.html){ .md-button .md-button--primary }
 
 [Edit the SAM MicroSim with the p5.js editor](https://editor.p5js.org/dmccreary/sketches/opmBkr_Nt)
 
-Copy the following line to include this MicroSim in your website:
+Copy this iframe to your website:
 
 ```html
-<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sam-process/main.html" height="650px" scrolling="no"
-  style="overflow: hidden;"></iframe>
+<iframe src="https://dmccreary.github.io/intelligent-textbooks/sims/sam-process/main.html" width="100%" height="674" scrolling="no"></iframe>
 ```
 
-## Overview
+## Description
 
 The Successive Approximation Model (SAM) is an agile, iterative approach to instructional design developed by Michael Allen. Unlike the linear ADDIE model, SAM emphasizes rapid prototyping, frequent iteration, and continuous improvement through stakeholder feedback. This interactive MicroSim demonstrates how SAM works and why it's particularly effective for modern instructional design projects.
 
-## Learning Objectives
-
-After using this MicroSim, you will be able to:
-
-- Identify the three phases of the SAM process
-- Explain how SAM differs from traditional ADDIE
-- Understand the value of iterative design and development
-- Recognize how quality improves through successive iterations
-- Apply SAM principles to instructional design projects
-
-## The Three Phases of SAM
-
-### 1. Preparation Phase (Blue)
-
-The foundation phase where you gather essential information:
-
-**Activities:**
-- Gather information about learners and context
-- Identify instructional problems and needs
-- Define project scope and constraints
-- Brainstorm potential solutions with stakeholders
-
-**Duration:** Short and focused (typically 1-2 days)
-
-**Deliverable:** Project brief and initial design ideas
-
-### 2. Iterative Design Phase (Orange)
-
-Rapid cycles of prototyping and refinement:
-
-**Activities:**
-- Create quick prototypes (paper, sketches, mockups)
-- Review with stakeholders in Savvy Start sessions
-- Gather immediate feedback
-- Refine design based on input
-
-**Duration:** Multiple short cycles (each 1-3 days)
-
-**Deliverable:** Validated design ready for development
-
-### 3. Iterative Development Phase (Green)
-
-Building and testing with real learners:
-
-**Activities:**
-- Build functional content incrementally
-- Test with actual learners
-- Collect performance data and feedback
-- Implement improvements immediately
-
-**Duration:** Multiple sprints (each 1-2 weeks)
-
-**Deliverable:** Continuously improved learning solution
-
-## Key Differences from ADDIE
-
-### ADDIE Approach
-- Linear progression through phases
-- Complete each phase before starting next
-- Extensive upfront planning and documentation
-- Testing happens late in the process
-- Changes are expensive after development begins
-
-### SAM Approach
-- Cyclical, iterative progression
-- Rapid prototyping from the start
-- Minimal documentation, maximum collaboration
-- Testing throughout the entire process
-- Changes are expected and welcomed
-
-## Interactive Features
+### Interactive Features
 
 **Next Iteration Button**: Advance through the SAM process one step at a time
 
@@ -116,23 +44,23 @@ Building and testing with real learners:
 
 **Current Activities Panel**: View specific tasks happening in each phase
 
-## How to Use
+### How to Use
 
-### Manual Mode (Default)
+#### Manual Mode (Default)
 
 1. Click "Next Iteration" to move through each phase
 2. Observe the spiral visualization showing your progress
 3. Watch the quality meter improve with each iteration
 4. Read the current activities panel to understand what's happening
 
-### Auto-play Mode
+#### Auto-play Mode
 
 1. Check "Auto-play Iterations" to start automatic progression
 2. Adjust the "Iteration Speed" slider to control pacing
 3. Watch as the process cycles through all iterations
 4. Observe how quality increases with each cycle
 
-### Understanding the Visualization
+#### Understanding the Visualization
 
 **Spiral Path**: Represents the iterative journey from start to finish
 
@@ -140,14 +68,114 @@ Building and testing with real learners:
 
 **Iteration Dots**: Visual progress indicator (5 total iterations)
 
-**Quality Meter**: 
+**Quality Meter**:
+
+
 - Red (0-50%): Initial rough draft
 - Orange (50-75%): Improving with feedback
 - Green (75-100%): High-quality final product
 
-## MicroSim
+## Lesson Plan
 
-<iframe src="main.html" width="100%" height="672" frameborder="0" scrolling="no"></iframe>
+### Learning Objectives
+
+After using this MicroSim, you will be able to:
+
+1. **Identify** the three phases of the SAM process (Preparation, Iterative Design, Iterative Development).
+2. **Explain** how SAM differs from the traditional, linear ADDIE model.
+3. **Describe** the value of iterative design and development.
+4. **Recognize** how quality improves, with diminishing returns, through successive iterations.
+5. **Apply** SAM principles to an instructional design project of your own.
+
+### Target Audience
+
+Undergraduate students and professionals learning instructional design, plus instructors and training developers. Estimated time: 12-15 minutes.
+
+### Prerequisites
+
+- Basic understanding of instructional design
+- Familiarity with the ADDIE model (recommended)
+- Understanding of project development workflows
+
+### Activities
+
+1. **Predict (2 min)**: Ask learners how many review cycles a project needs before quality stops improving noticeably.
+2. **Explore (5 min)**: Step through all five iterations with *Next Iteration*, noting the quality value and current activities after each step.
+3. **Auto-play (3 min)**: Turn on *Auto-play Iterations*, adjust the speed slider and watch the spiral, phase boxes and iteration dots.
+4. **Compare (5 min)**: Complete the "Try This Challenge" below and compare SAM with ADDIE for the same project.
+
+### Assessment
+
+- Learners compare SAM and ADDIE for a specific project scenario.
+- Learners identify which phase specific activities belong to.
+- Learners explain when to use SAM versus ADDIE.
+- Learners describe how quality improves through the iterations and when to stop.
+- Learners plan a SAM project with specific iteration goals.
+
+## The Three Phases of SAM
+
+### 1. Preparation Phase (Blue)
+
+The foundation phase where you gather essential information:
+
+**Activities:**
+
+- Gather information about learners and context
+- Identify instructional problems and needs
+- Define project scope and constraints
+- Brainstorm potential solutions with stakeholders
+
+**Duration:** Short and focused (typically 1-2 days)
+
+**Deliverable:** Project brief and initial design ideas
+
+### 2. Iterative Design Phase (Orange)
+
+Rapid cycles of prototyping and refinement:
+
+**Activities:**
+
+- Create quick prototypes (paper, sketches, mockups)
+- Review with stakeholders in Savvy Start sessions
+- Gather immediate feedback
+- Refine design based on input
+
+**Duration:** Multiple short cycles (each 1-3 days)
+
+**Deliverable:** Validated design ready for development
+
+### 3. Iterative Development Phase (Green)
+
+Building and testing with real learners:
+
+**Activities:**
+
+- Build functional content incrementally
+- Test with actual learners
+- Collect performance data and feedback
+- Implement improvements immediately
+
+**Duration:** Multiple sprints (each 1-2 weeks)
+
+**Deliverable:** Continuously improved learning solution
+
+## Key Differences from ADDIE
+
+### ADDIE Approach
+
+- Linear progression through phases
+- Complete each phase before starting next
+- Extensive upfront planning and documentation
+- Testing happens late in the process
+- Changes are expensive after development begins
+
+### SAM Approach
+
+- Cyclical, iterative progression
+- Rapid prototyping from the start
+- Minimal documentation, maximum collaboration
+- Testing throughout the entire process
+- Changes are expected and welcomed
 
 ## Key SAM Principles
 
@@ -230,12 +258,14 @@ Consider alternatives when:
 A key SAM component is the Savvy Start - an intensive collaborative design session:
 
 **Participants:**
+
 - Subject matter experts
 - Instructional designers
 - Project stakeholders
 - Technical team members
 
 **Activities:**
+
 - Brainstorm solutions
 - Create rough prototypes
 - Test ideas immediately
@@ -249,9 +279,11 @@ A key SAM component is the Savvy Start - an intensive collaborative design sessi
 
 Notice in the MicroSim that quality improvements decrease with each iteration:
 
-- **Early iterations**: Large quality jumps (15-20% increase)
-- **Middle iterations**: Moderate improvements (10-15% increase)
-- **Late iterations**: Fine-tuning (5-10% increase)
+- **Early iterations**: Large quality jumps (+13 and +11 percentage points in iterations 1 and 2)
+- **Middle iterations**: Moderate improvements (+9 points in iteration 3)
+- **Late iterations**: Fine-tuning (+7 and +5 points in iterations 4 and 5)
+
+Starting from 40% quality, the meter therefore moves 53%, 64%, 73%, 80% and 85% across the five iterations. The numbers are illustrative, not measured project data.
 
 **This teaches an important lesson:** Know when to stop iterating and ship!
 
@@ -298,16 +330,19 @@ Notice in the MicroSim that quality improvements decrease with each iteration:
 Track these indicators of SAM effectiveness:
 
 **Time Metrics:**
+
 - Time from start to first prototype
 - Time from start to first learner testing
 - Total development time vs. ADDIE
 
 **Quality Metrics:**
+
 - Stakeholder satisfaction scores
 - Learner performance improvements
 - Error rates and confusion points
 
 **Efficiency Metrics:**
+
 - Number of major changes required
 - Rework time after initial delivery
 - Cost per iteration
@@ -315,18 +350,23 @@ Track these indicators of SAM effectiveness:
 ## Common Pitfalls
 
 **❌ Insufficient Stakeholder Involvement**
+
 - Solution: Schedule regular review sessions
 
 **❌ Analysis Paralysis**
+
 - Solution: Set time limits for each iteration
 
 **❌ Over-Iteration**
+
 - Solution: Define "good enough" criteria upfront
 
 **❌ Skipping Learner Testing**
+
 - Solution: Make testing mandatory in each cycle
 
 **❌ Poor Prototyping Tools**
+
 - Solution: Use rapid prototyping software
 
 ## Reflection
@@ -350,33 +390,30 @@ Using the MicroSim:
 ## Related Concepts
 
 - [ADDIE Model](../addie-workflow/index.md) - Traditional instructional design approach
-- [Agile Development (SAM Process)](../sam-process/index.md) - Software development methodology inspiring SAM
+- [Kemp Model](../kemp-model/index.md) - Another instructional design model
 - Rapid Prototyping - Quick mockup creation
 - Formative Evaluation - Testing during development
 
-## References
+## Illustrative Scenario: Employee Onboarding Program
 
-- Allen, M. W., & Sites, R. (2012). *Leaving ADDIE for SAM: An Agile Model for Developing the Best Learning Experiences*. ASTD Press.
-- Allen, M. W. (2016). *Designing Successful e-Learning: Forget What You Know About Instructional Design and Do Something Interesting*. Pfeiffer.
-- Hnatiuk, J. (2021). *SAM for Instructional Designers*. ATD Press.
-
-## Case Study: Real SAM Project
-
-**Project**: Employee onboarding program for 500-person company
+**Project** (hypothetical example): Employee onboarding program for a 500-person company
 
 **ADDIE Approach Would Have Been:**
+
 - 2 months analysis and design
 - 3 months development
 - 1 month implementation
 - Total: 6 months
 
-**SAM Approach Was:**
+**SAM Approach Would Be:**
+
 - 2 days Savvy Start workshop
 - 3 two-week design/development iterations
 - Deployed partial solution after iteration 2
 - Total: 7 weeks to full deployment
 
-**Results:**
+**Illustrative Results:**
+
 - 5 months faster
 - Higher satisfaction (stakeholders involved throughout)
 - Better quality (tested with real employees early)
@@ -385,3 +422,11 @@ Using the MicroSim:
 ## Credits
 
 This MicroSim was created to support the Intelligent Textbooks project and demonstrate the SAM instructional design process interactively. The visualization shows how agile approaches can accelerate and improve instructional design.
+
+## References
+
+1. Allen, M. W., & Sites, R. (2012). *Leaving ADDIE for SAM: An Agile Model for Developing the Best Learning Experiences*. ASTD Press - the book that introduced SAM and its Savvy Start, iterative design and iterative development phases.
+2. Allen, M. W. (2007). *Designing Successful e-Learning: Forget What You Know About Instructional Design and Do Something Interesting*. Pfeiffer - Michael Allen's earlier case for iterative, prototype-driven e-learning design.
+3. Branch, R. M. (2009). *Instructional Design: The ADDIE Approach*. Springer - a reference description of the linear ADDIE model that SAM is compared against.
+4. [ADDIE model](https://en.wikipedia.org/wiki/ADDIE_model) - Wikipedia - short overview of the traditional linear instructional design model.
+5. [p5.js Reference](https://p5js.org/reference/) - p5.js project - drawing, button, slider and checkbox APIs used to build this MicroSim.

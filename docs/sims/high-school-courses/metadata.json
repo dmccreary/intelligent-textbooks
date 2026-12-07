@@ -1,0 +1,45 @@
+{
+  "title": "High School Courses Dependency Graph",
+  "description": "Interactive vis-network graph of the prerequisite relationships among 39 typical high school courses, with a left-to-right hierarchical layout and a force-directed layout.",
+  "creator": "Dan McCreary",
+  "date": "2025-11-10",
+  "subject": [
+    "high school curriculum",
+    "course prerequisites",
+    "academic planning",
+    "dependency graphs",
+    "course sequencing"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/high-school-courses/",
+  "library": "vis-network",
+  "bloomLevel": "Apply",
+  "bloomVerb": "Identify, Trace, Plan",
+  "completion_status": "implemented",
+  "canvasHeight": 600,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "Middle and high school students, parents, school counselors, and curriculum planners",
+    "educationLevel": "Middle School, High School",
+    "interactivityType": "active",
+    "learningResourceType": "interactive graph",
+    "typicalAgeRange": "12-18"
+  },
+  "pedagogical": {
+    "bloomLevel": "Apply",
+    "bloomVerb": "Identify, Trace, Plan",
+    "learningObjective": "Students will trace prerequisite pathways through the high school course graph and plan a four-year course sequence that satisfies all prerequisites.",
+    "interactionPattern": "Layout toggle, node selection and dragging, and pan and zoom exploration of a directed graph"
+  },
+  "dataFile": "data.json",
+  "visualizationType": ["network", "graph"],
+  "technical": {
+    "framework": "vis-network",
+    "layouts": ["hierarchical-left-to-right", "force-directed"],
+    "nodeCount": 39,
+    "edgeCount": 37
+  }
+}

@@ -1,4 +1,5 @@
 // Question-Based Learning Graph Update Visualization
+// CANVAS_HEIGHT: 676
 // Interactive demonstration of how answering questions updates a personal learning graph
 
 // Define node colors based on learning states
@@ -36,7 +37,7 @@ let nodeData = [];
 let edgeData = [];
 
 // State tracking
-let nodeStates = {};  // 'gray', 'green', 'orange', 'red'
+let nodeStates = {};  // 'gray', 'green', 'orange', 'red', 'purple'
 let nodeCertainty = {};  // 0.0 to 1.0
 let selectedNode = null;
 let nodes, edges, network;

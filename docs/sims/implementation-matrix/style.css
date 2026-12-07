@@ -36,26 +36,31 @@ h1 {
 
 .y-axis {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 25px;
+    flex-direction: row;
+    align-items: stretch;
+    flex: 0 0 auto;
 }
 
 .y-axis .axis-label {
     writing-mode: vertical-rl;
     text-orientation: mixed;
     transform: rotate(180deg);
+    align-self: center;
+    text-align: center;
     font-size: 11px;
     font-weight: bold;
     color: #555;
-    margin-bottom: 10px;
+    margin-right: 4px;
 }
 
+/* One scale label per grid row: same row heights, gap, and padding as .grid */
 .y-axis .axis-scale {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 240px;
+    display: grid;
+    grid-template-rows: repeat(3, 80px);
+    row-gap: 4px;
+    padding: 8px 0;
+    align-items: center;
+    width: 44px;
     font-size: 10px;
     color: #888;
     text-align: right;
@@ -66,12 +71,13 @@ h1 {
 }
 
 .x-axis {
-    display: flex;
-    justify-content: space-around;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 4px;
+    padding: 6px 8px 0 8px;
     font-size: 10px;
     color: #888;
-    margin-bottom: 5px;
-    padding-left: 0;
+    text-align: center;
 }
 
 .x-label {
@@ -79,7 +85,7 @@ h1 {
     font-size: 11px;
     font-weight: bold;
     color: #555;
-    margin-top: 8px;
+    margin-top: 4px;
 }
 
 .grid {
@@ -176,29 +182,13 @@ h1 {
 }
 
 @media (max-width: 600px) {
-    .matrix {
-        flex-direction: column;
-    }
-
-    .y-axis {
-        flex-direction: row;
-        width: 100%;
-        margin-bottom: 10px;
-    }
-
-    .y-axis .axis-label {
-        writing-mode: horizontal-tb;
-        transform: none;
+    .grid {
+        grid-template-rows: repeat(3, 96px);
     }
 
     .y-axis .axis-scale {
-        flex-direction: row;
-        height: auto;
-        width: 100%;
-    }
-
-    .grid {
-        grid-template-rows: repeat(3, 70px);
+        grid-template-rows: repeat(3, 96px);
+        width: 38px;
     }
 
     .recommendations {
