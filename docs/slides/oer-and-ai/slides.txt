@@ -238,7 +238,7 @@ Power this immense demands guardrails. Open questions the OER community must own
 - The next OER is **intelligent, integrated, community-governed, and continuously improving** — not just a repository
 - Open standards (**xAPI / LRS**), a shared **learning graph**, and reusable **AI Agent skills** are the infrastructure
 - Education organizations will be evaluated on quality of their textbook generation skill library
-- Try it yourself: *"Clone Dan McCreary's iBook-skills repo to generate me a textbook from this course description..."*
+- Try it yourself: *"Clone Dan McCreary's iBook-skills repo to generate a textbook from this course description..."*
 
 **Because every child on Earth can be Nell from Diamond Age. All children deserve an AI Primer that customizes every page, infographic and MicroSim to their learning needs.**
 
