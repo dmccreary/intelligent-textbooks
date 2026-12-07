@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashcards with Spaced Repetition</title>
+  <!-- CANVAS_HEIGHT: 600 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main aria-label="Flashcards with spaced repetition">
+    <nav class="tabs" role="tablist" aria-label="Flashcard modes">
+      <button class="tab" role="tab" id="tab-study" data-mode="study" aria-selected="true">Study</button>
+      <button class="tab" role="tab" id="tab-review" data-mode="review" aria-selected="false">Spaced Review</button>
+      <button class="tab" role="tab" id="tab-create" data-mode="create" aria-selected="false">Make a Deck</button>
+      <span class="deck-name" id="deck-name" aria-live="polite"></span>
+    </nav>
+
+    <!-- Study and review share the card area -->
+    <section id="panel-cards" class="panel" aria-label="Flashcards">
+      <div class="statsrow">
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <div class="settings" id="review-settings" hidden>
+          <label class="check">New per session
+            <select id="new-limit">
+              <option value="5">5</option><option value="10" selected>10</option>
+              <option value="20">20</option><option value="9999">All</option>
+            </select>
+          </label>
+          <button class="btn link" id="reset-progress">Reset progress</button>
+        </div>
+      </div>
+
+      <div class="card-wrap">
+        <div class="card" id="card" role="button" tabindex="0" aria-pressed="false"
+             aria-label="Flashcard. Press Space or Enter to flip.">
+          <div class="inner">
+            <div class="face front"><div class="face-text" id="front-text"></div><div class="hint">Click or press Space to flip</div></div>
+            <div class="face back"><div class="face-text" id="back-text"></div></div>
+          </div>
+        </div>
+        <div class="done" id="done" hidden>
+          <h2 id="done-title">Session complete</h2>
+          <p id="done-text"></p>
+          <button class="btn primary" id="again-session">Start another session</button>
+        </div>
+      </div>
+
+      <!-- Study controls -->
+      <div class="controls" id="study-controls">
+        <button class="btn" id="prev" aria-label="Previous card">&#9664; Prev</button>
+        <span class="counter" id="counter" aria-live="polite"></span>
+        <button class="btn" id="next" aria-label="Next card">Next &#9654;</button>
+        <button class="btn" id="flip">Flip</button>
+        <label class="check"><input type="checkbox" id="shuffle"> Shuffle</label>
+      </div>
+
+      <!-- Review controls -->
+      <div class="controls" id="review-controls" hidden>
+        <button class="btn primary" id="show-answer">Show answer</button>
+        <div class="ratings" id="ratings" hidden>
+          <button class="btn r0" data-r="0">Again<small id="iv0"></small></button>
+          <button class="btn r1" data-r="1">Hard<small id="iv1"></small></button>
+          <button class="btn r2" data-r="2">Good<small id="iv2"></small></button>
+          <button class="btn r3" data-r="3">Easy<small id="iv3"></small></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deck builder -->
+    <section id="panel-create" class="panel create" aria-label="Make a deck" hidden>
+      <label for="deck-title">Deck title</label>
+      <input type="text" id="deck-title" placeholder="My flashcards" maxlength="80">
+
+      <label for="deck-text">Paste your cards</label>
+      <textarea id="deck-text" spellcheck="false"
+        placeholder="One card per line:&#10;term :: definition&#10;term | definition&#10;term,definition (CSV)&#10;&#10;or paste a JSON array:&#10;[{&quot;front&quot;: &quot;Term&quot;, &quot;back&quot;: &quot;Definition&quot;}]"></textarea>
+      <div class="msg" id="deck-msg" role="status"></div>
+
+      <div class="row">
+        <button class="btn primary" id="use-deck">Use this deck</button>
+        <label class="btn file">Load file&hellip;<input type="file" id="file" accept=".json,.csv,.txt,.tsv" hidden></label>
+        <button class="btn" id="download">Download deck (JSON)</button>
+        <button class="btn link" id="builtin">Back to the glossary deck</button>
+      </div>
+
+      <details class="ai">
+        <summary>Need help writing cards? Ask any AI chatbot</summary>
+        <p>This page runs entirely in your browser and cannot call an AI for you.
+           Copy a prompt, paste it into the AI you like, then paste its answer in the box above.</p>
+        <div class="row">
+          <select id="ai-kind" aria-label="Prompt type">
+            <option value="topic">Describe a topic</option>
+            <option value="text">Extract cards from my text</option>
+          </select>
+          <input type="text" id="ai-topic" placeholder="e.g. capitals of Europe" aria-label="Topic">
+          <button class="btn" id="copy-prompt">Copy prompt</button>
+        </div>
+        <div class="msg" id="ai-msg" role="status"></div>
+      </details>
+    </section>
+  </main>
+  <noscript>This MicroSim needs JavaScript.</noscript>
+  <script src="flashcards.js"></script>
+</body>
+</html>

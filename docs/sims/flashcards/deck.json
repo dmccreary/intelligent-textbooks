@@ -1,0 +1,206 @@
+{
+ "title": "Building Intelligent Textbooks: Glossary",
+ "description": "Key terms from the glossary of this book.",
+ "cards": [
+  {
+   "front": "Admonition",
+   "back": "A section of text that is separate from the main flow of text."
+  },
+  {
+   "front": "Automatic Build",
+   "back": "Using an automatic process that generates HTML from the markdown files."
+  },
+  {
+   "front": "Code Highlighting",
+   "back": "The process of rendering source code with visually distinct styles to enhance readability and comprehension."
+  },
+  {
+   "front": "Concept Graph",
+   "back": "A structured representation of concepts and their interrelationships, typically organized as nodes connected by edges."
+  },
+  {
+   "front": "Deep Linking",
+   "back": "The ability to send a link to another person in a chat or e-mail that links directly to a subsection of a document."
+  },
+  {
+   "front": "Embedding",
+   "back": "A numeric vector representation of text that encodes semantic meaning, enabling large language models and semantic search systems to compare and rank content based on conceptual similarity rather than just keyword matching."
+  },
+  {
+   "front": "Favicon",
+   "back": "A small icon associated with a webpage, displayed by web browsers in tabs, bookmarks, or address bars."
+  },
+  {
+   "front": "Formulas",
+   "back": "Mathematical expressions that represent relationships between variables, constants, and functions."
+  },
+  {
+   "front": "GitHub Actions",
+   "back": "Scripts that perform build processes on GitHub servers."
+  },
+  {
+   "front": "Glossary",
+   "back": "A controlled vocabulary that lists specialized terms and their definitions to ensure consistent understanding."
+  },
+  {
+   "front": "Hyper-Personalization",
+   "back": "The ability for a textbook to be customized to the needs of an individual learner."
+  },
+  {
+   "front": "Edit Icon",
+   "back": "The ability to add an \"Edit Icon\" to the top of each page in a textbook."
+  },
+  {
+   "front": "Keyword Search",
+   "back": "A retrieval method that matches documents against user-supplied words or phrases to identify relevant content."
+  },
+  {
+   "front": "Glossary of Terms",
+   "back": "A dedicated section that provides definitions and explanations of key terms, jargon, and acronyms used throughout the documentation. *Serves as a quick reference to ensure consistent understanding of terminology across readers.*"
+  },
+  {
+   "front": "Edit from GitHub",
+   "back": "An integrated link within the documentation that directs users to the corresponding source file on GitHub."
+  },
+  {
+   "front": "Intelligent Textbook",
+   "back": "A textbook that has tha ability to respond to the needs of each student."
+  },
+  {
+   "front": "ISO Definition",
+   "back": "A term definition is considered to be consistent with ISO metadata registry guideline ISO/IEC 11179 if it meets the following criteria:"
+  },
+  {
+   "front": "Learning Graph",
+   "back": "A directed graph of concepts that reflects the order that concepts should be learned to master a new concept."
+  },
+  {
+   "front": "Levels of Intelligent Textbooks",
+   "back": "A five level classification of intelligent textbooks."
+  },
+  {
+   "front": "License",
+   "back": "A legal instrument specifying permissions, conditions, and restrictions for using, modifying, or redistributing content or software."
+  },
+  {
+   "front": "Link Checker",
+   "back": "A tool that verifies the validity and accessibility of hyperlinks within a given set of documents or webpages."
+  },
+  {
+   "front": "Markdown",
+   "back": "A lightweight markup language with plain text formatting syntax designed to be easy to read and write. It is primarily used for creating formatted documents and web content, converting plain text to structured formats such as HTML or PDF through a rendering process."
+  },
+  {
+   "front": "Material",
+   "back": "A popular theme for the mkdocs build system."
+  },
+  {
+   "front": "Mkdocs",
+   "back": "A documentation build system that leverages Markdown syntax for generating textbooks and websites."
+  },
+  {
+   "front": "MicroSim",
+   "back": "A small-scale, embedded interactive simulation designed to illustrate a concept interactively within educational content."
+  },
+  {
+   "front": "MicroSite",
+   "back": "A website that runs on a web server with no need for complex heavy APIs to expensive services such as a search engine."
+  },
+  {
+   "front": "Navigation",
+   "back": "In our textbooks we focus on left-side navigation systems since these are the default navigation system and they are both intuitive and familiar by our users. Our users also tend to be using screens that are wide landscape displays. We discourage top navigation."
+  },
+  {
+   "front": "Pedagogical Agent",
+   "back": "A visual mascot character embedded in a textbook or learning environment that guides students through activities, provides encouragement, and makes abstract content feel more approachable."
+  },
+  {
+   "front": "Persona Effect",
+   "back": "The finding that the mere presence of a lifelike character in an interactive learning environment improves learner engagement and perception of the learning experience, even when the character is not expressive. Coined by James C. Lester in a 1997 CHI study of 100 middle school students interacting with an animated pedagogical agent."
+  },
+  {
+   "front": "p5.js",
+   "back": "The JavaScript library most commonly used to render MicroSims."
+  },
+  {
+   "front": "Quiz Management",
+   "back": "Allow pages to contain self-assessments where the answers are hidden until the user clicks on a \"Show Answer\" control."
+  },
+  {
+   "front": "Scaffolding",
+   "back": "An instructional strategy where support is provided to learners at the beginning of a learning process and then gradually removed as they gain confidence and competence."
+  },
+  {
+   "front": "Scroll Hijacking",
+   "back": "The unintentional capture of a reader's scroll events by an embedded iframe, causing the page to stop scrolling when the pointer enters the iframe boundary."
+  },
+  {
+   "front": "Search",
+   "back": "Create a search function as part of the build process."
+  },
+  {
+   "front": "Seed Prompt",
+   "back": "A formally structured generative instruction that specifies the foundational scope, conceptual domain, audience characteristics, learning objectives, and structural constraints required to produce a complete textbook artifact."
+  },
+  {
+   "front": "Semantic Search",
+   "back": "A retrieval method that interprets the contextual meaning of search terms to improve the relevance of search results."
+  },
+  {
+   "front": "Social Media Previews",
+   "back": "Summaries automatically generated when a webpage link is shared on social platforms, often including a title, description, and image."
+  },
+  {
+   "front": "Table of Contents",
+   "back": "A structured list of document sections and headings, enabling users to locate and navigate to specific topics easily."
+  },
+  {
+   "front": "Vis.js",
+   "back": "A JavaScript library for rendering graph networks."
+  },
+  {
+   "front": "Website Analytics",
+   "back": "The process of analyzing who is coming to your website, when they are visiting and what pages are being accessed."
+  },
+  {
+   "front": "Terms List",
+   "back": "A simple inventory of business terms and acronyms without definitions. This is typically the starting point - a raw collection of vocabulary used within an organization, often inconsistently defined or understood by different teams."
+  },
+  {
+   "front": "Business Glossary",
+   "back": "Terms with informal, human-readable definitions. These definitions may vary between departments and lack the precision needed for technical implementation, but they establish a common understanding of business vocabulary."
+  },
+  {
+   "front": "Controlled Vocabulary",
+   "back": "Terms with approved, standardized definitions following ISO-11179 naming conventions. Each term has a single, authoritative definition that everyone in the organization agrees to use, reducing ambiguity and improving communication."
+  },
+  {
+   "front": "Taxonomy",
+   "back": "A hierarchical classification system where terms have broader/narrower relationships. This creates a tree-like structure showing how concepts relate in terms of generalization and specialization, making it easier to navigate and understand the conceptual landscape."
+  },
+  {
+   "front": "Ontology",
+   "back": "A formal representation of concepts with more detailed relationships including synonyms, related terms, and part-whole relationships. This richer structure captures the complexity of how business concepts interconnect beyond simple hierarchies."
+  },
+  {
+   "front": "Semantic Ontology",
+   "back": "All relationships between terms have formally approved types with clear semantics. Each connection has a defined meaning (e.g., 'partOf', 'causedBy', 'requires'), enabling precise logical reasoning about concepts and their relationships."
+  },
+  {
+   "front": "Knowledge Graph",
+   "back": "A formal, typed graph of concepts optimized for graph traversal algorithms. This structure enables powerful queries and analytics, allowing you to discover insights by exploring paths and patterns across interconnected concepts."
+  },
+  {
+   "front": "Enterprise Knowledge Graph (EKG)",
+   "back": "Concepts used consistently by both people and AI agents across the entire enterprise, governed by a central data governance process. This ensures organizational alignment and enables enterprise-wide analytics and decision-making."
+  },
+  {
+   "front": "AI Enhanced EKG",
+   "back": "An EKG that is continuously created, enhanced, and monitored by AI agents. Machine learning systems automatically discover new relationships, suggest improvements, and maintain quality, dramatically accelerating knowledge graph evolution."
+  },
+  {
+   "front": "Real-Time EKG",
+   "back": "A dynamic knowledge graph that continuously monitors products, customers, sales, competitors, and market changes. This empowers real-time AI agents to provide instant insights and recommendations, enabling rapid response to market opportunities and threats."
+  }
+ ]
+}

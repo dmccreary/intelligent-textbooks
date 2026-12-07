@@ -67,11 +67,11 @@ learning graph tools, and data visualizations.
 
     An interactive stair-step infographic of the five levels of intelligent textbooks, from static text to autonomous AI, with a progress bar that tracks the levels you explore and a confetti celebration when all five are done.
 
--   **[Flashcards and Spaced Repetition](./flashcards/index.md)**
+-   **[Flashcards with Spaced Repetition](./flashcards/index.md)**
 
-    ![Flashcards and Spaced Repetition](./flashcards/flashcards.png)
+    ![Flashcards with Spaced Repetition](./flashcards/flashcards.png)
 
-    Resources for building AI-generated flashcards for intelligent textbooks, including a React flashcard app source, a sample generation prompt and a tutorial on spaced repetition algorithms.
+    A free, no-server flashcard MicroSim that runs in any browser. Flip through a deck of book glossary terms, review with a spaced repetition scheduler, or paste in your own deck.
 
 -   **[High School Courses Dependency Graph](./high-school-courses/index.md)**
 

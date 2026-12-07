@@ -1,0 +1,31 @@
+{
+  "title": "Flashcards with Spaced Repetition",
+  "description": "A free, no-server flashcard MicroSim that runs in any browser. Flip through a deck of book glossary terms, review with a spaced repetition scheduler, or paste in your own deck.",
+  "creator": "Dan McCreary",
+  "date": "2026-02-04",
+  "subject": ["flashcards", "spaced repetition", "retrieval practice", "study skills", "glossary"],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/intelligent-textbooks/sims/flashcards/",
+  "library": "vanilla-js",
+  "bloomLevel": "Remember",
+  "bloomVerb": "Recall, Create",
+  "completion_status": "implemented",
+  "canvasHeight": 600,
+  "lastUpdated": "2026-12-07",
+  "educational": {
+    "audience": "High school and college students; instructors adding retrieval practice",
+    "educationLevel": "Secondary, Higher Education, Professional Development",
+    "interactivityType": "active",
+    "learningResourceType": "flashcard deck",
+    "typicalAgeRange": "12-"
+  },
+  "pedagogical": {
+    "bloomLevel": "Remember",
+    "bloomVerb": "Recall, Create",
+    "learningObjective": "Students will recall key terms using flashcards, apply spaced review to retain them, and create their own decks.",
+    "interactionPattern": "Flip, rate and schedule cards; paste or load custom decks"
+  }
+}
