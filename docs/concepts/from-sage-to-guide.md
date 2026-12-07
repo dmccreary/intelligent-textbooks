@@ -63,10 +63,10 @@ In the AI-augmented classroom, neither the sage nor the guide is sufficient alon
 
 This transition draws directly on several concepts discussed elsewhere in this book, including:
 
-* [Concept Dependency Graphs](concept-dependency-graphs.md)
+* [Concept Dependency Graphs](learning-graph.md)
 * [Intelligent Simulations (MicroSims)](../sims/index.md)
 * [Adaptive Assessments](adaptive-assessments.md)
-* [Knowledge Graph Foundations](knowledge-graphs.md)
+* Knowledge Graph Foundations
 
 Together, these components transform the traditional instructional design triangle—teacher, learner, content—into a **dynamic knowledge network**.
 
@@ -148,7 +148,7 @@ Intelligent textbook systems introduce new feedback loops:
 
 This is a shift from **pipeline thinking** (linear content delivery) to **systems thinking** (dynamic, interconnected learning ecosystems).
 
-See also: [Systems Thinking](../concepts/systems-thinking.md).
+See also: Systems Thinking.
 
 # 7. Ethics, Equity, and Human Flourishing
 

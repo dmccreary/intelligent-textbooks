@@ -144,6 +144,13 @@ function build() {
         footer.firstChild.textContent = DECK_TITLE;
         section.append(content, footer);
         document.body.append(section);
+        // The viewer shows one slide at a time, so a deck can pin a picture to the
+        // viewport with position: fixed. In print that repeats on every page; pin it
+        // to its own slide instead (and outside .slide-content, which may be scaled).
+        content.querySelectorAll('[style*="fixed"]').forEach(el => {
+            el.style.position = 'absolute';
+            section.append(el);
+        });
     });
 
     // A PDF cannot run a MicroSim: swap each iframe for its snapshot, linked to the live sim
@@ -403,7 +410,9 @@ def build_pdf(deck_dir, output_path):
     site_url = get_site_url()
     deck = deck_dir.relative_to(DOCS_DIR / "slides").as_posix()
     deck_url = f"{site_url}slides/{deck}/"
-    interactive_url = f"{site_url}slides/slide-viewer.html?input={deck}/index.md"
+    # Production serves the deck's slides.txt mirror (raw .md files are not published)
+    source = "slides.txt" if (deck_dir / "slides.txt").is_file() else "index.md"
+    interactive_url = f"{site_url}slides/slide-viewer.html?input={deck}/{source}"
 
     deck_title, slides = parse_slides((deck_dir / "index.md").read_text(encoding="utf-8"))
     if not slides:

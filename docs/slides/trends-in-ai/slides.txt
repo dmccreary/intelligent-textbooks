@@ -36,11 +36,11 @@ skills will be important in an AI dominated future.
 > *Within a generation the problem of creating 'artificial intelligence' will substantially be solved.*<br/>
 > Marvin Minsky (1967)
 
-[Overly Optimistic AI Claims](../../appendices/overly-optimistic-ai-claims)
+[Overly Optimistic AI Claims](https://dmccreary.github.io/tracking-ai-course/appendices/overly-optimistic-ai-claims/)
 
 ## AI Systems Thinking
 
-<iframe src="../../sims/ai-causes//main.html" width="100%" height="600px" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/tracking-ai-course/sims/shared/ai-causes/main.html" width="100%" height="600px" scrolling="no"></iframe>
 
 ## AI Flywheel
 
@@ -48,16 +48,16 @@ skills will be important in an AI dominated future.
 
 ## Traditional AI Benchmarks
 
-<iframe src="../../sims/mmlu-timeline/main.html" height="550px" scrolling="no"
+<iframe src="https://dmccreary.github.io/tracking-ai-course/sims/shared/mmlu-timeline/main.html" height="550px" scrolling="no"
   style="overflow: hidden;"></iframe>
 
-Many AI benchmarks show LLM capabilities approaching human-level skills like the [MMLU benchmark](../../sims/mmlu-timeline/index).
+Many AI benchmarks show LLM capabilities approaching human-level skills like the [MMLU benchmark](https://dmccreary.github.io/tracking-ai-course/sims/shared/mmlu-timeline/).
 
 ## Some AI Benchmark Compare LLMs with Each Other in an Arena
 
-<iframe src="https://dmccreary.github.io/tracking-ai-course/sims/lm-arena-timeline/main.html"  height="450px" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/tracking-ai-course/sims/shared/lm-arena-timeline/main.html"  height="450px" scrolling="no"></iframe>
 
-[LM Arena Benchmark](../../sims/lm-arena-timeline/index)
+[LM Arena Benchmark](https://dmccreary.github.io/tracking-ai-course/sims/shared/lm-arena-timeline/)
 
 ## METR Task Horizons
 
@@ -113,11 +113,11 @@ Boris Cherny said his desktop has 15 agents running concurrently.  10 are doing 
 - Real-Time Connected Reasoning
 - AI Agent Memory Layer
 
-[View Graph](../../sims/learning-graph/view-graph.html)
+[View Graph](../../sims/learning-graph/graph-viewer.html)
 
 ## Case Study: Interactive Intelligent Textbooks
 
-![](../../img/case-studies-large.png)
+![](https://dmccreary.github.io/tracking-ai-course/img/case-studies-large.png)
 70 intelligent interactive textbook case studies
 
 [Intelligent Textbook Case Studies](https://dmccreary.github.io/intelligent-textbooks/case-studies/)
@@ -126,9 +126,9 @@ Boris Cherny said his desktop has 15 agents running concurrently.  10 are doing 
 
 Instead of building a model of language and try to infer the world through language, build a world model directly.
 
-![World Model](../../img/world-model.png)
+![World Model](https://dmccreary.github.io/tracking-ai-course/img/world-model.png)
 
-[Yann Lecun and World Models](../../stories/yann-lecun/index)
+[Yann Lecun and World Models](https://dmccreary.github.io/tracking-ai-course/stories/yann-lecun/)
 
 ## What Does This Mean for My Career?
 

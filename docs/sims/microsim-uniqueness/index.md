@@ -39,7 +39,7 @@ Hover your mouse over different regions of the Venn diagram to learn about:
 - Pairwise combinations (two-circle overlaps)
 - The unique convergence (center where all three meet)
 
-Each region displays a tooltip explaining its significance based on the [What Makes MicroSims Unique](../../why/uniqueness.md) article.
+Each region displays a tooltip explaining its significance based on the What Makes MicroSims Unique article.
 
 ## Educational Value
 
@@ -117,7 +117,7 @@ Possible enhancements:
 
 ## References
 
-- [What Makes MicroSims Unique](../../why/uniqueness.md) - The comprehensive article this visualization is based on
+- What Makes MicroSims Unique - The comprehensive article this visualization is based on
 - [Venn Diagram on Wikipedia](https://en.wikipedia.org/wiki/Venn_diagram)
 - [Set Theory Basics](https://en.wikipedia.org/wiki/Set_theory)
 - [p5.js Blend Mode Reference](https://p5js.org/reference/#/p5/blendMode)

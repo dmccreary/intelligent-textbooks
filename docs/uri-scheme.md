@@ -164,5 +164,5 @@ gh search code "dmccreary.github.io/intelligent-textbooks/ns/textbook" --limit 1
 ## Related Resources
 
 - [Intelligent Textbooks Project](https://dmccreary.github.io/intelligent-textbooks/)
-- [MicroSim Templates](../sims/templates/)
-- [Learning Graph Viewer](../sims/learning-graph/)
+- [MicroSim Templates](sims/templates/index.md)
+- [Learning Graph Viewer](sims/learning-graph/index.md)

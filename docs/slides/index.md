@@ -6,6 +6,8 @@
 
 [TEXT: The Next Evolution of OER](./oer-and-ai/)
 
+[PDF: The Next Evolution of OER](./oer-and-ai/oer-and-ai.pdf) - static snapshots only; use the SLIDES link to run the MicroSims
+
 ## Intelligent Textbooks in 35 Minutes
 
 [SLIDES: Intelligent Textbooks in 35 Minutes](slide-viewer.html?input=ibooks-in-35-minutes/slides.txt)

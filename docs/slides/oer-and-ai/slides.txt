@@ -19,9 +19,10 @@ hide:
 - LinkedIn: [https://www.linkedin.com/in/danmccreary/](https://www.linkedin.com/in/danmccreary/)
 - Slides: [https://dmccreary.github.io/intelligent-textbooks/slides/oer-and-ai/](https://dmccreary.github.io/intelligent-textbooks/slides/oer-and-ai/)
 
-<img src="../../img/mascot/axiom-welcome.png" alt="Axiom, the intelligent textbooks mascot" style="position: fixed; left: 60px; bottom: 60px; width: 110px; height: auto; margin: 0;">
-
-<img src="./qr-code.png" alt="QR code linking to this slide deck" title="Scan to open these slides" style="position: fixed; left: calc(70% + 20px); transform: translateX(-50%); bottom: 120px; width: 220px; height: 220px; margin: 0; border-radius: 6px; background: #fff; padding: 8px;">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 1em; margin: 1em 0;">
+<img src="../../img/mascot/axiom-welcome.png" alt="Axiom, the intelligent textbooks mascot" style="width: 110px; height: auto; margin: 0;">
+<img src="./qr-code.png" alt="QR code linking to this slide deck" title="Scan to open these slides" style="width: 180px; height: 180px; margin: 0; border-radius: 6px; background: #fff; padding: 8px;">
+</div>
 
 ## About Dan McCreary
 
@@ -122,7 +123,7 @@ Same building, used differently — the whole argument of the book in one pictur
 
 Good design manages **cognitive load** — don't overwhelm a learner's working memory.
 
-<iframe src="../../sims/cognitive-load/main.html" height="550px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/cognitive-load/main.html" height="620px" width="100%" scrolling="no"></iframe>
 
 [Cognitive Load Visualizer](../../sims/cognitive-load/index.md)
 
@@ -203,10 +204,11 @@ The moment a book begins tracking individuals, privacy becomes the central desig
 
 What does a ~5-month doubling actually buy an educator?
 
-- A task that once took a team **10,000 hours** — a 1,000-page textbook with 100 interactive MicroSims — can now be produced in roughly **10 hours** of agent time
+- A task that once took a team **10,000 hours** — a 1,000-page textbook with 100 interactive MicroSims written in JavaScript — can now be produced in roughly **10 hours** using iBook Skill on Claude Code Desktop, ChatGPT Desktop, Google Antigravity Desktop or Devin
 - The pipeline: **course description → learning graph → chapters → MicroSims → glossary, FAQs, quizzes → quality report**
-- Reusable **agent skills** make each step repeatable and consistently high quality
+- Reusable and portable open **agent skills** make each step repeatable and consistently high quality
 - This is why a small team can now maintain a whole **fleet** of intelligent textbooks
+- The key factor that distinguished any academic department is the depth of their AI Agent Skills library
 
 ## 130+ Case Studies — Built with AI Agent Skills
 
@@ -220,10 +222,10 @@ What does a ~5-month doubling actually buy an educator?
 
 ## Responsible Use of AI-Native Textbooks
 
-Power this large demands guardrails. Open questions the OER community must own:
+Power this immense demands guardrails. Open questions the OER community must own:
 
-1. **Accuracy** — who verifies AI-generated content against ground truth?
-2. **Bias and equity** — does personalization close learning gaps, or widen them?  Should critical thinking be a universal attribute of content?
+1. **Accuracy** — who verifies AI-generated content against ground truth?  What if AI generates 1000x more content then you have time to review?
+2. **Bias and equity** — does personalization close learning gaps, or widen them?  Should critical thinking be a universal attribute of content generation guidelines?
 3. **Privacy** — who owns and protects detailed student learning records? Students?  Instructors? Authors? Colleges and Universities? Publishers? Hyperscalers? EdTech? Government agencies?
 4. **Transparency** — disclose when content or feedback is AI-generated
 5. **Licensing** — how do the 5 Rs apply to AI-*regenerated* content?
@@ -237,8 +239,35 @@ Power this large demands guardrails. Open questions the OER community must own:
 - Open standards (**xAPI / LRS**), a shared **learning graph**, and reusable **skills** are the infrastructure
 - Try it yourself: *"Use Dan McCreary's iBook Skills to generate me a textbook from this course description."*
 
-**Because every child on Earth can be Nell from Diamond Age.**
+**Because every child on Earth can be Nell from Diamond Age and deserves an AI Primer.**
 
 **Thank You!**
+ Dan McCreary
+ LinkedIn: [https://www.linkedin.com/in/danmccreary/](https://www.linkedin.com/in/danmccreary/)
 
-<img src="../../img/cover.png" alt="Intelligent textbook cover" style="position: fixed; right: 60px; bottom: 60px; width: 210px; height: auto; margin: 0; border-radius: 6px;">
+<img src="../../img/cover.png" alt="Intelligent textbook cover" style="display: block; width: 210px; height: auto; margin: 1em 0 1em auto; border-radius: 6px;">
+
+## References: The Intelligent Textbook Library
+
+All open, all free, all built with AI agent skills:
+
+1. **[Intelligent Textbooks](https://dmccreary.github.io/intelligent-textbooks/)** — the overview, tutorials, workflows and 130+ case studies
+2. **[iBook Skills](https://dmccreary.github.io/ibook-skills/)** — agent skills that generate a complete textbook from a course description
+3. **[Learning Graphs](https://dmccreary.github.io/learning-graphs/)** — concept dependency graphs that drive content and personalization
+4. **[MicroSims](https://dmccreary.github.io/microsims/)** — small, embeddable interactive simulations
+5. **[Automating Instructional Design](https://dmccreary.github.io/automating-instructional-design/)** — AI-assisted course and curriculum design
+6. **[Infographics](https://dmccreary.github.io/infographics/)** — AI-generated interactive infographics
+7. **[OER Evaluation](https://dmccreary.github.io/oer-evaluator/)** — scoring open educational resources for quality
+
+## References: Related Resources
+
+- **[Learning Record Store](https://dmccreary.github.io/learning-record-store/)** — storing student interaction data
+- **[xAPI for Intelligent Textbooks](https://dmccreary.github.io/xapi-course/)** — open standard for learning events
+- **[Learning Sciences](https://dmccreary.github.io/learning-sciences/)** — the research behind the design
+- **[MicroSim Search and Similarity](https://dmccreary.github.io/search-microsims/)** — finding and reusing MicroSims
+- **[Book Mascots](https://dmccreary.github.io/book-mascots/)** — characters that guide the learner
+- **[Adding Voice to Your Textbook](https://dmccreary.github.io/adding-voice-to-your-textbook/)** — text-to-speech and pronunciation
+- **[AI-Native Schools](https://dmccreary.github.io/ai-native-schools/)** — how schools adapt to AI
+- **[Token Efficiency](https://dmccreary.github.io/token-efficiency/)** — lowering the cost of generation
+
+**[Download these slides as a PDF](https://dmccreary.github.io/intelligent-textbooks/slides/oer-and-ai/oer-and-ai.pdf)** — static snapshots only; use the interactive slides to run the MicroSims

@@ -237,6 +237,19 @@
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
+        .contents-home {
+            display: inline-block;
+            margin-bottom: 15px;
+            color: #64b5f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contents-home:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
         .contents-item {
             padding: 12px 15px;
             cursor: pointer;
@@ -515,6 +528,7 @@
     <div class="contents-modal" id="contents-modal">
         <span class="close-contents" onclick="hideContents()">&times;</span>
         <div class="contents-list">
+            <a class="contents-home" href="./">&larr; Slides Home</a>
             <h2>Table of Contents</h2>
             <div id="contents-items"></div>
         </div>
