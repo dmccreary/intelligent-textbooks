@@ -10,7 +10,7 @@ hide:
 ---
 # Case Studies in Building Intelligent Textbooks
 
-This document provides 131 samples of some of the intelligent textbooks that have been created with our workflows.  This list is changing every day, so please check back
+This document provides 132 samples of some of the intelligent textbooks that have been created with our workflows.  This list is changing every day, so please check back
 frequently.
 
 <!-- This is inline CSS for the completion status icons at the end of each case study -->
@@ -395,6 +395,16 @@ document.addEventListener('click', function(e) {
     657 Concepts · 35 Chapters · 129 MicroSims · 2 Stories · 307K Words · 657 Glossary Terms · 70 FAQs · 350 Quiz Questions · 350 References
     · <span class="completion completion-4" title="Nearly Complete (4/5)"></span>
     · [:octicons-mark-github-16: Repository](https://github.com/dmccreary/coding-club)
+
+- **[College Admissions Roadmap](https://bakullberg.github.io/College-Admissions-ebook/)**
+
+    ![College Admissions Roadmap](./img/college-admissions-ebook.jpg)
+
+    A free, interactive intelligent textbook by Beth Kullberg that walks high school students through the whole college application process, from building a first college list in the summer before senior year to move-in day the following fall. Written to the student, it also works alongside a parent, guardian or school counselor, and it assumes no prior knowledge so first-generation students can follow every step. Scout the Turtle is the learning mascot.
+
+    342 Concepts · 20 Chapters · 52 MicroSims · 225K Words · 342 Glossary Terms · 87 FAQs · 200 Quiz Questions · 200 References
+    · <span class="completion completion-4" title="Nearly Complete (4/5)"></span>
+    · [:octicons-mark-github-16: Repository](https://github.com/bakullberg/College-Admissions-ebook)
 
 - **[Context Graph: How Organizations Use LLMs Cost Effectively](https://dmccreary.github.io/context-graph/)**
 
