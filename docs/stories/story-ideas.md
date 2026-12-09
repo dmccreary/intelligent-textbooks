@@ -227,8 +227,8 @@ shows a teacher today asking an AI to build a MicroSim in one afternoon.
 | **Subject** | Neal Stephenson (b. 1959, United States), whose 1995 novel *The Diamond Age* started the quest, and Dan McCreary, the reader it set in motion (autobiographical) |
 | **Theme** | A book can plant a question that takes a lifetime to answer: what would a textbook have to *know* in order to teach one student at a time? |
 | **Connection** | Timeline events *1995 - Neal Stephenson's The Diamond Age* and *Oct 2019 - Lost in [Knowledge] Space*, and, through them, almost every other event on the timeline. This story is the thread that ties the Learning Graphs, Generative AI, and Science Fiction tracks together. |
-| **Panels** | **12** - one panel per stage of the search, with the last panel deliberately left unfinished |
-| **Art style** | Contemporary and photorealistic with period elements; the look ages with the story, from 1990s paperback and CRT-monitor grain to clean modern screens, and the final panel is a pencil sketch with an empty frame |
+| **Panels** | **14** - one panel per stage of the search, with the last panel deliberately left unfinished |
+| **Art style** | Bold ink-outlined comic-book illustration with halftone shading, matching the rendering Dan supplied; warm film grain in the 1990s panels, cooler tones later, and the final panel is a pencil sketch with an empty frame |
 
 **An ongoing story.** Unlike the other stories in this list, this one has no ending yet.
 Write it as *Chapter 1 of an open-ended story*: the narrative stops at the present day, the
@@ -238,38 +238,45 @@ The Epilogue's lessons table is replaced by a short list of **open questions**. 
 panel shows an empty frame and a blank speech bubble, and the Call to Action invites the
 reader to draw the next panel, echoing the timeline's "propose the next event" activity.
 
-In 1995 a reader finishes *The Diamond Age* and cannot put down one idea: an illustrated
+In 1995 Dan McCreary finishes *The Diamond Age* and cannot put down one idea: an illustrated
 book that watches the girl who owns it, learns what she knows and what she is ready for,
 and tells her the next story she needs. (In the novel the Primer is part machine and part
-human performer, which is itself a clue about how hard the problem is.) He asks the question
-that would shape the next thirty years: *what would the knowledge base behind such a book
-have to look like?* The quest is told as a series of attempts. Each is a different way of
-representing what a student knows: tables, hierarchies, hypertext stacks, expert-system
-rules, and then, slowly, graphs of concepts and their prerequisites. Along the way he
-discovers Knowledge Space Theory and ALEKS (they had been working on the same question), a
-free hyperlinked encyclopedia, and graph databases, and then generative AI arrives and can
-finally write the pieces. The story ends in the present with a hundred open textbooks, a
-learning graph behind each, and an honest note: nobody has yet built the Primer.
+human performer, which is itself a clue about how hard the problem is.) The question that
+would shape the next thirty years: *what would the knowledge base behind such a book have to
+look like?* The quest is told through the real stops on Dan's own journey map: learning Lisp,
+signal-processing hardware and a stint at a famous computer company; the discovery that
+tables and spreadsheets cannot hold knowledge; a graph of concepts colored green, orange and
+red; the NoSQL Now! conferences (2011); the healthcare knowledge graph built with a team of
+about 150 people; a kids' coding club and a pile of motors with broken wires (2014); *Lost in
+[Knowledge] Space* (2019) and the learning graph; MicroSims, born from a yoga-mat idea of
+Valarie Lockhart's; the Five Levels and the decision to stop at level 2.99 to protect
+student privacy; and the jump from a 3,000-hour book to about ten hours. The story ends in
+the present with a hundred open textbooks, a learning graph behind each, and an honest note:
+nobody has yet built the Primer.
 
-**Beats for the 12 panels**
+**Beats for the 14 panels**
 
-1. 1995: finishing the novel and asking what the Primer must *know*
-2. The first attempts: tables and hierarchies, and why a textbook is not a list
-3. Interactive stacks and links show a book can be a web, not a line
-4. Meeting the mathematics of prerequisites (Knowledge Space Theory and ALEKS)
-5. A free encyclopedia shows concepts linking to concepts at scale
-6. The graph database years and *Lost in [Knowledge] Space* (2019)
-7. A learning graph of 300-600 concepts becomes the knowledge base of a textbook
-8. Generative AI can finally write the content (GPT-2, ChatGPT)
-9. MicroSims: the Primer's interactive illustrations are now made by prompt
-10. An agent builds and deploys whole sites, and skills make it repeatable
-11. The hundredth open textbook, and what is still missing from a true Primer
-12. The open frame: the next panel is yours
+1. 1995: finishing the novel, with young children at home, and asking how to build such a thing
+2. "How would I build an intelligent textbook?" (Dan's supplied sample image is used here)
+3. The toolbox: Lisp in graduate school, signal-processing hardware, a black-cube workstation
+4. Tables and spreadsheets are not the answer (rigid, poor at relationships, hard to evolve)
+5. Green, orange and red: a graph of concepts, with Vygotsky, Knowledge Space Theory and ALEKS
+6. 2011: the NoSQL Now! conferences
+7. The world's largest healthcare knowledge graph, built with about 150 people
+8. October 2014: broken motor wires at a kids' coding club (with the real blog post)
+9. 2019: *Lost in [Knowledge] Space* and the learning graph
+10. A yoga mat and a slider: Valarie Lockhart and the birth of MicroSims
+11. November 2024: the Five Levels, and a line drawn at 2.99 to protect student data
+12. 2025: 3,000 hours becomes 10 (ChatGPT, an AI coding agent, agent skills)
+13. June 2026: one hundred open textbooks, and "every child on Earth can be Nell"
+14. The open frame: the next panel is yours
 
-**Details only Dan can supply** (left blank on purpose; do not invent them): where he was
-and what he was working on in 1995, how he came to the book, the first thing he tried to
-build, the dead ends he remembers, any people who helped, and what he thinks the next
-step is.
+**Still to confirm with Dan** (the story is now built from Dan's June 4, 2026 talk and the
+supplied sample images; these details are not in them, so they are left undated or flagged
+rather than invented): the order of graduate school, Bell Labs and NeXT relative to 1995;
+how many children and how old; where Dan lived and worked in 1995; when Dan first met
+Knowledge Space Theory and Vygotsky; the year Dan moved from the healthcare graph to learning
+graphs; and whether Valarie Lockhart wants to be drawn.
 
 *Why this inspires:* Readers see that a good question can be worth more than a good answer, and that they are invited into a story that is still being written.
 
@@ -278,7 +285,7 @@ step is.
 [Lost in [Knowledge] Space](https://dmccreary.medium.com/lost-in-knowledge-space-14be123ea083),
 [Five Levels of Intelligent Textbooks](https://dmccreary.medium.com/five-levels-of-intelligent-textbooks-b81a4c1525a0).
 
-**Story:** [Read the full story](chasing-the-primer/index.md) (written, with image prompts; images to be generated)
+**Story:** [Read the full story](chasing-the-primer/index.md) (written, with image prompts; panel 2 uses Dan's supplied sample image and the rest are to be generated)
 
 ---
 

@@ -10,7 +10,7 @@ social:
 
 # The Concept Nobody Checked
 
-<!-- ![A girl in a green parka points at one glowing arrow in a huge concept graph while her classmates and teacher look on](./cover.png) -->
+![A girl in a green parka points at one glowing arrow in a huge concept graph while her classmates and teacher look on](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -36,7 +36,7 @@ Every year, in many classrooms, the same lesson went wrong. Students stalled on 
 
 ## Panel 1: Lesson Fourteen - Everyone Is Stuck
 
-<!-- ![A classroom full of students frowning at the same lesson on their tablets while snow falls outside](./panel-01.png) -->
+![A classroom full of students frowning at the same lesson on their tablets while snow falls outside](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -49,7 +49,7 @@ It was lesson fourteen, and the whole class was stuck on the area of a circle. M
 
 ## Panel 2: Wren's Paper Circle
 
-<!-- ![Wren cuts a paper circle into wedges and arranges them into a near-rectangle, puzzling over the study assistant's answer](./panel-02.png) -->
+![Wren cuts a paper circle into wedges and arranges them into a near-rectangle, puzzling over the study assistant's answer](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary near-future graphic-novel illustration, photorealistic-leaning with soft winter light and subtle translucent interface overlays that float above real objects depicting panel 2 of 8. Make the characters and style consistent with the prior panels.
@@ -60,7 +60,7 @@ Wren did what she always did when something didn't make sense: she made it. She 
 
 ## Panel 3: Following the Arrow
 
-<!-- ![Ms. Brooks opens the learning graph viewer and traces a prerequisite arrow that points the wrong way](./panel-03.png) -->
+![Ms. Brooks opens the learning graph viewer and traces a prerequisite arrow that points the wrong way](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary near-future graphic-novel illustration, photorealistic-leaning with soft winter light and subtle translucent interface overlays that float above real objects depicting panel 3 of 8. Make the characters and style consistent with the prior panels.
@@ -71,7 +71,7 @@ Ms. Brooks opened the learning graph, the map of every concept in the book and w
 
 ## Panel 4: Where Did the Arrow Come From?
 
-<!-- ![The class reads the edit history of the graph and finds the arrow came from an unreviewed AI draft](./panel-04.png) -->
+![The class reads the edit history of the graph and finds the arrow came from an unreviewed AI draft](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary near-future graphic-novel illustration, photorealistic-leaning with soft winter light and subtle translucent interface overlays that float above real objects depicting panel 4 of 8. Make the characters and style consistent with the prior panels.
@@ -82,7 +82,7 @@ The class read the history of the graph like detectives. Most of the arrows had 
 
 ## Panel 5: Testing the Claim
 
-<!-- ![Students test the claim with string, a paper circle and an interactive simulation of rearranging wedges](./panel-05.png) -->
+![Students test the claim with string, a paper circle and an interactive simulation of rearranging wedges](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary near-future graphic-novel illustration, photorealistic-leaning with soft winter light and subtle translucent interface overlays that float above real objects depicting panel 5 of 8. Make the characters and style consistent with the prior panels.
@@ -93,7 +93,7 @@ They did not just take Wren's word, or the book's. They measured the paper circl
 
 ## Panel 6: The Right to Revise
 
-<!-- ![The class edits the dependency in the open book, adds a note and signs it as student-checked](./panel-06.png) -->
+![The class edits the dependency in the open book, adds a note and signs it as student-checked](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary near-future graphic-novel illustration, photorealistic-leaning with soft winter light and subtle translucent interface overlays that float above real objects depicting panel 6 of 8. Make the characters and style consistent with the prior panels.
@@ -104,7 +104,7 @@ The book was openly licensed, which meant the class could do more than complain.
 
 ## Panel 7: The Ripple
 
-<!-- ![A map shows the correction spreading as glowing pulses to thousands of classrooms](./panel-07.png) -->
+![A map shows the correction spreading as glowing pulses to thousands of classrooms](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary near-future graphic-novel illustration, photorealistic-leaning with soft winter light and subtle translucent interface overlays that float above real objects depicting panel 7 of 8. Make the characters and style consistent with the prior panels.
@@ -115,7 +115,7 @@ By the next morning the correction had traveled. Teachers and students in thousa
 
 ## Panel 8: Trust, but Check
 
-<!-- ![Wren studies another suspicious arrow in the graph while Ms. Brooks smiles beside her](./panel-08.png) -->
+![Wren studies another suspicious arrow in the graph while Ms. Brooks smiles beside her](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary near-future graphic-novel illustration, photorealistic-leaning with soft winter light and subtle translucent interface overlays that float above real objects depicting panel 8 of 8. Make the characters and style consistent with the prior panels.

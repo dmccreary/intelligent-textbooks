@@ -10,7 +10,7 @@ social:
 
 # The Hundredth Book: How One Educator and an AI Built a Movement
 
-<!-- ![An educator at a desk with an AI agent as a teal spark, and a glowing world map of one hundred open books behind them](./cover.png) -->
+![An educator at a desk with an AI agent as a teal spark, and a glowing world map of one hundred open books behind them](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -34,7 +34,7 @@ It began with a single request typed into a chat window: make me a bouncing ball
 
 ## Panel 1: November 2023 - The First Bouncing Ball
 
-<!-- ![Ruth watches a first interactive simulation appear from a typed request](./panel-01.png) -->
+![Ruth watches a first interactive simulation appear from a typed request](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -47,7 +47,7 @@ In November 2023 Ruth, a retired engineer who volunteered in schools, typed a pl
 
 ## Panel 2: Sharing the Idea
 
-<!-- ![Teachers gather around a laptop to see simulations made from plain-language descriptions](./panel-02.png) -->
+![Teachers gather around a laptop to see simulations made from plain-language descriptions](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 2 of 14. Make the characters and style consistent with the prior panels.
@@ -58,7 +58,7 @@ Ruth wrote an article, "Micro-Simulations for Education," with a colleague, desc
 
 ## Panel 3: One Book by Hand
 
-<!-- ![Ruth builds the first chapter of a textbook slowly, pasting generated sections into files at night](./panel-03.png) -->
+![Ruth builds the first chapter of a textbook slowly, pasting generated sections into files at night](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 3 of 14. Make the characters and style consistent with the prior panels.
@@ -69,7 +69,7 @@ The first textbook was a slog. Ruth generated a section, pasted it, checked it, 
 
 ## Panel 4: The Learning Graph - A Map Before the Book
 
-<!-- ![Sticky notes on a wall turn into a spreadsheet of concepts and their dependencies](./panel-04.png) -->
+![Sticky notes on a wall turn into a spreadsheet of concepts and their dependencies](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 4 of 14. Make the characters and style consistent with the prior panels.
@@ -80,7 +80,7 @@ Ruth learned that a book needs a map before it needs words. For each course she 
 
 ## Panel 5: November 2024 - Five Levels
 
-<!-- ![A staircase diagram of five levels from a static book to an autonomous tutor, with Ruth standing on the lower steps](./panel-05.png) -->
+![A staircase diagram of five levels from a static book to an autonomous tutor, with Ruth standing on the lower steps](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 5 of 14. Make the characters and style consistent with the prior panels.
@@ -91,7 +91,7 @@ In November 2024 Ruth published a maturity model called the Five Levels of Intel
 
 ## Panel 6: February 2025 - An Agent That Builds Whole Books
 
-<!-- ![An AI coding agent in a terminal builds and deploys an entire textbook site while Ruth watches](./panel-06.png) -->
+![An AI coding agent in a terminal builds and deploys an entire textbook site while Ruth watches](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 6 of 14. Make the characters and style consistent with the prior panels.
@@ -102,7 +102,7 @@ In February 2025 an AI coding agent became available that could work directly in
 
 ## Panel 7: The Human Checks the Machine
 
-<!-- ![Ruth catches an error in an AI-drafted chapter and corrects it with a source open beside her](./panel-07.png) -->
+![Ruth catches an error in an AI-drafted chapter and corrects it with a source open beside her](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 7 of 14. Make the characters and style consistent with the prior panels.
@@ -113,7 +113,7 @@ The agent was fast, but it wasn't always right. One chapter said something about
 
 ## Panel 8: October 2025 - Skills: The Cookbook
 
-<!-- ![Ruth shares a folder of reusable recipes with a circle of teachers, and the agent follows them reliably](./panel-08.png) -->
+![Ruth shares a folder of reusable recipes with a circle of teachers, and the agent follows them reliably](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 8 of 14. Make the characters and style consistent with the prior panels.
@@ -124,7 +124,7 @@ In October 2025 a new feature let Ruth package her best methods as skills: reusa
 
 ## Panel 9: November 2025 - A Framework for Others to Build On
 
-<!-- ![Researchers around a table examine a printed paper describing a framework for AI-generated simulations](./panel-09.png) -->
+![Researchers around a table examine a printed paper describing a framework for AI-generated simulations](./panel-09.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 9 of 14. Make the characters and style consistent with the prior panels.
@@ -135,7 +135,7 @@ In November 2025 the idea of MicroSims was written up as a formal research paper
 
 ## Panel 10: Books in Many Voices
 
-<!-- ![Teachers in different countries adapt an open book to their own language and examples, shown on a world map](./panel-10.png) -->
+![Teachers in different countries adapt an open book to their own language and examples, shown on a world map](./panel-10.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 10 of 14. Make the characters and style consistent with the prior panels.
@@ -146,7 +146,7 @@ Because the books were open, teachers around the world could translate them, cha
 
 ## Panel 11: Number Ninety-Nine
 
-<!-- ![Ruth and a small team at a long table check the final details of the ninety-ninth book late at night](./panel-11.png) -->
+![Ruth and a small team at a long table check the final details of the ninety-ninth book late at night](./panel-11.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 11 of 14. Make the characters and style consistent with the prior panels.
@@ -157,7 +157,7 @@ By the end of May 2026 ninety-nine open intelligent textbooks were online, and t
 
 ## Panel 12: June 1, 2026 - The Hundredth Book
 
-<!-- ![The hundredth book goes live, and a celebration unfolds with a map of one hundred glowing books](./panel-12.png) -->
+![The hundredth book goes live, and a celebration unfolds with a map of one hundred glowing books](./panel-12.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 12 of 14. Make the characters and style consistent with the prior panels.
@@ -168,7 +168,7 @@ On June 1, 2026 the hundredth open intelligent textbook went live. A room full o
 
 ## Panel 13: What Is Still Missing
 
-<!-- ![Ruth stands before the five-step staircase, with the upper steps still empty and dimly drawn](./panel-13.png) -->
+![Ruth stands before the five-step staircase, with the upper steps still empty and dimly drawn](./panel-13.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 13. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 13 of 14. Make the characters and style consistent with the prior panels.
@@ -179,7 +179,7 @@ The party ended and the room grew quiet. Ruth looked at the staircase on the scr
 
 ## Panel 14: Book One Hundred and One
 
-<!-- ![A student opens the next book on a tablet in her own language while a teacher watches, hinting at the road ahead](./panel-14.png) -->
+![A student opens the next book on a tablet in her own language while a teacher watches, hinting at the road ahead](./panel-14.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 14. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary cinematic graphic-novel illustration with soft natural light, warm human scenes and a thin horizontal timeline strip with a date marker running along the bottom edge of every panel depicting panel 14 of 14. Make the characters and style consistent with the prior panels.

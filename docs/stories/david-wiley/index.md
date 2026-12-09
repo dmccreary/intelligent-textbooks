@@ -10,7 +10,7 @@ social:
 
 # The Five Rs: David Wiley and the Right to Remix
 
-<!-- ![Five hands each holding a different glowing verb card, with an open textbook at the center being passed from person to person](./cover.png) -->
+![Five hands each holding a different glowing verb card, with an open textbook at the center being passed from person to person](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -36,7 +36,7 @@ A student pays hundreds of dollars for a textbook, or for a code that unlocks it
 
 ## Panel 1: The Price at the Register
 
-<!-- ![A student stares at a very expensive textbook and an access code card at a campus bookstore](./panel-01.png) -->
+![A student stares at a very expensive textbook and an access code card at a campus bookstore](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -49,7 +49,7 @@ Maya is a first-year college student, and her first bill at the bookstore is eno
 
 ## Panel 2: The Late 1990s - A Different Kind of Content
 
-<!-- ![A young educator at a desk sketches how open software licenses could apply to learning materials](./panel-02.png) -->
+![A young educator at a desk sketches how open software licenses could apply to learning materials](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary editorial illustration with clean shapes, warm color blocking, soft paper texture and friendly hand-drawn linework depicting panel 2 of 7. Make the characters and style consistent with the prior panels.
@@ -60,7 +60,7 @@ In the late 1990s David Wiley was part of a growing group of people who saw some
 
 ## Panel 3: 2014 - The Fifth R
 
-<!-- ![Wiley writes an essay on a laptop about the compromise of temporary access, adding a fifth verb to a list on screen](./panel-03.png) -->
+![Wiley writes an essay on a laptop about the compromise of temporary access, adding a fifth verb to a list on screen](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary editorial illustration with clean shapes, warm color blocking, soft paper texture and friendly hand-drawn linework depicting panel 3 of 7. Make the characters and style consistent with the prior panels.
@@ -71,7 +71,7 @@ By 2014 Wiley saw that his list of permissions had a gap. A resource that you ma
 
 ## Panel 4: The Five Rs, One Verb at a Time
 
-<!-- ![A five-part illustration shows people performing each of the five verbs with the same open chapter](./panel-04.png) -->
+![A five-part illustration shows people performing each of the five verbs with the same open chapter](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary editorial illustration with clean shapes, warm color blocking, soft paper texture and friendly hand-drawn linework depicting panel 4 of 7. Make the characters and style consistent with the prior panels.
@@ -82,7 +82,7 @@ The five verbs are simple. Retain: keep your own copy. Reuse: teach or learn fro
 
 ## Panel 5: A Teacher Takes the Chapter and Makes It Hers
 
-<!-- ![A community-college teacher edits an open chapter, adds a local example and sends it to other schools](./panel-05.png) -->
+![A community-college teacher edits an open chapter, adds a local example and sends it to other schools](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary editorial illustration with clean shapes, warm color blocking, soft paper texture and friendly hand-drawn linework depicting panel 5 of 7. Make the characters and style consistent with the prior panels.
@@ -93,7 +93,7 @@ Ms. Alvarez teaches earth science at a community college. She finds an open text
 
 ## Panel 6: The Bookstore Again - A Different Total
 
-<!-- ![Maya walks past the register carrying a laptop, with a bus pass and groceries in her bag](./panel-06.png) -->
+![Maya walks past the register carrying a laptop, with a bus pass and groceries in her bag](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary editorial illustration with clean shapes, warm color blocking, soft paper texture and friendly hand-drawn linework depicting panel 6 of 7. Make the characters and style consistent with the prior panels.
@@ -104,7 +104,7 @@ This semester Maya's course uses an open textbook: she can download it, keep it,
 
 ## Panel 7: Why It Matters More With AI
 
-<!-- ![A teacher reviews and corrects an AI-drafted open chapter, with the right to revise highlighted on the page](./panel-07.png) -->
+![A teacher reviews and corrects an AI-drafted open chapter, with the right to revise highlighted on the page](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary editorial illustration with clean shapes, warm color blocking, soft paper texture and friendly hand-drawn linework depicting panel 7 of 7. Make the characters and style consistent with the prior panels.

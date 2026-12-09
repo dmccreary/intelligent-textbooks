@@ -1,3 +1,7 @@
+---
+hide:
+    toc
+---
 # List of Stories
 
 # [From Moldy Books to a PhD: The Great Information Reincarnation](./hadi/index.md)
@@ -38,7 +42,8 @@ These stories follow the [timeline](../sims/intelligent-textbook-timeline/index.
 
 - **[Chasing the Primer: An Unfinished Quest (ongoing)](chasing-the-primer/index.md)**
 
-    <!-- ![Chasing the Primer: An Unfinished Quest (ongoing)](./chasing-the-primer/cover.png) -->
+    ![Chasing the Primer: An Unfinished Quest (ongoing)](./chasing-the-primer/panel-02.jpg)
+    <!-- TODO: swap panel-02.jpg for cover.png once the cover image is generated -->
     A 1995 novel planted a question: what would the knowledge base behind an adaptive illustrated book have to know? This is the thirty-year search for the answer, and it is not finished.
 
 - **[The Encyclopedia Anyone Could Edit](wikipedia/index.md)**

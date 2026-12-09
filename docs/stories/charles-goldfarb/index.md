@@ -10,7 +10,7 @@ social:
 
 # Three Initials and a Tag: Charles Goldfarb and the Invention of Markup
 
-<!-- ![Three researchers beside a mainframe, with colon-and-period tags floating up from a legal document into web pages and books](./cover.png) -->
+![Three researchers beside a mainframe, with colon-and-period tags floating up from a legal document into web pages and books](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -34,7 +34,7 @@ Every time you read a web page, a textbook or an e-book, you are reading text th
 
 ## Panel 1: The Marked-Up Manuscript - Centuries of Squiggles
 
-<!-- ![An editor marks a manuscript with symbols for a typesetter in a printing house](./panel-01.png) -->
+![An editor marks a manuscript with symbols for a typesetter in a printing house](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -47,7 +47,7 @@ For centuries, editors have marked up manuscripts with symbols telling the print
 
 ## Panel 2: 1967 - Content Is Not Format
 
-<!-- ![A speaker at a conference lectern points to a slide that separates content from format](./panel-02.png) -->
+![A speaker at a conference lectern points to a slide that separates content from format](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1970s mainframe-lab modernism illustration, with harvest gold, avocado green and burnt orange accents, beige computing machines drawn with bold flat shapes, subtle paper grain and clean geometric composition depicting panel 2 of 9. Make the characters and style consistent with the prior panels.
@@ -58,7 +58,7 @@ In 1967 a printing-industry speaker named William Tunnicliffe proposed an idea t
 
 ## Panel 3: 1969 - Three Colleagues and a Law Office
 
-<!-- ![Three researchers at a table piled with printouts argue about why each program needs different codes](./panel-03.png) -->
+![Three researchers at a table piled with printouts argue about why each program needs different codes](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1970s mainframe-lab modernism illustration, with harvest gold, avocado green and burnt orange accents, beige computing machines drawn with bold flat shapes, subtle paper grain and clean geometric composition depicting panel 3 of 9. Make the characters and style consistent with the prior panels.
@@ -69,7 +69,7 @@ In 1969 Charles Goldfarb, a lawyer who had become a programmer at IBM, worked wi
 
 ## Panel 4: The Tag - What It Is, Not How It Looks
 
-<!-- ![A chalkboard shows colon-and-period tags and the circled letters G, M and L](./panel-04.png) -->
+![A chalkboard shows colon-and-period tags and the circled letters G, M and L](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1970s mainframe-lab modernism illustration, with harvest gold, avocado green and burnt orange accents, beige computing machines drawn with bold flat shapes, subtle paper grain and clean geometric composition depicting panel 4 of 9. Make the characters and style consistent with the prior panels.
@@ -80,7 +80,7 @@ Their idea was to mark each part of a document by its meaning, in a simple patte
 
 ## Panel 5: One Source, Many Looks
 
-<!-- ![One reel of tape feeds two printers producing a big book and a pocket booklet](./panel-05.png) -->
+![One reel of tape feeds two printers producing a big book and a pocket booklet](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1970s mainframe-lab modernism illustration, with harvest gold, avocado green and burnt orange accents, beige computing machines drawn with bold flat shapes, subtle paper grain and clean geometric composition depicting panel 5 of 9. Make the characters and style consistent with the prior panels.
@@ -91,7 +91,7 @@ The payoff came quickly. Because the tags said what each part was, the same text
 
 ## Panel 6: 1986 - A Standard for the World
 
-<!-- ![Delegates from many countries sit around a long table working through a large standard document](./panel-06.png) -->
+![Delegates from many countries sit around a long table working through a large standard document](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1970s mainframe-lab modernism illustration, with harvest gold, avocado green and burnt orange accents, beige computing machines drawn with bold flat shapes, subtle paper grain and clean geometric composition depicting panel 6 of 9. Make the characters and style consistent with the prior panels.
@@ -102,7 +102,7 @@ Goldfarb then spent years persuading the world to agree. As editor of the standa
 
 ## Panel 7: 1990 - The Web Borrows the Tags
 
-<!-- ![A researcher at a physics laboratory shows a first web page with angle-bracket tags on a black cube computer](./panel-07.png) -->
+![A researcher at a physics laboratory shows a first web page with angle-bracket tags on a black cube computer](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1970s mainframe-lab modernism illustration, with harvest gold, avocado green and burnt orange accents, beige computing machines drawn with bold flat shapes, subtle paper grain and clean geometric composition depicting panel 7 of 9. Make the characters and style consistent with the prior panels.
@@ -113,7 +113,7 @@ When Tim Berners-Lee built the first web pages around 1990, he borrowed the look
 
 ## Panel 8: 1998 - XML: Invent Your Own Tags
 
-<!-- ![A small working group builds a simplified standard from a huge pile of SGML manuals](./panel-08.png) -->
+![A small working group builds a simplified standard from a huge pile of SGML manuals](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1970s mainframe-lab modernism illustration, with harvest gold, avocado green and burnt orange accents, beige computing machines drawn with bold flat shapes, subtle paper grain and clean geometric composition depicting panel 8 of 9. Make the characters and style consistent with the prior panels.
@@ -124,7 +124,7 @@ In the mid-1990s a small working group set out to make SGML simple enough for th
 
 ## Panel 9: Today - A Textbook Any Machine Can Read
 
-<!-- ![One textbook chapter appears as a web page, a book, a learning graph and an AI assistant's response](./panel-09.png) -->
+![One textbook chapter appears as a web page, a book, a learning graph and an AI assistant's response](./panel-09.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1970s mainframe-lab modernism illustration, with harvest gold, avocado green and burnt orange accents, beige computing machines drawn with bold flat shapes, subtle paper grain and clean geometric composition depicting panel 9 of 9. Make the characters and style consistent with the prior panels.

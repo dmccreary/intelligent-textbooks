@@ -10,7 +10,7 @@ social:
 
 # Margie and the Mechanical Teacher: Isaac Asimov Imagines the Future Classroom
 
-<!-- ![Isaac Asimov at his typewriter while a glowing home-classroom screen of the future floats above a paper book](./cover.png) -->
+![Isaac Asimov at his typewriter while a glowing home-classroom screen of the future floats above a paper book](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -34,7 +34,7 @@ In 1951, computers filled whole rooms and a classroom still meant a human being 
 
 ## Panel 1: Boston, 1951 - The Scientist at the Typewriter
 
-<!-- ![Asimov typing in a cluttered study late at night, with stacks of paper and a clock](./panel-01.png) -->
+![Asimov typing in a cluttered study late at night, with stacks of paper and a clock](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -47,7 +47,7 @@ Isaac Asimov spent his days teaching biochemistry to medical students and his ni
 
 ## Panel 2: December 1, 1951 - The Children's Page
 
-<!-- ![A child reads a newspaper children's page at a kitchen table with breakfast](./panel-02.png) -->
+![A child reads a newspaper children's page at a kitchen table with breakfast](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in Mid-Century atomic-age pulp-magazine and newspaper-page illustration, with bold primary colors, visible halftone dots, clean confident linework and retro-futurist shapes depicting panel 2 of 6. Make the characters and style consistent with the prior panels.
@@ -58,7 +58,7 @@ On December 1, 1951, the story appeared on a children's page that newspapers acr
 
 ## Panel 3: The Imagined 2150s - A Classroom in the House
 
-<!-- ![A girl at a home desk in front of a large rounded screen that shows lessons](./panel-03.png) -->
+![A girl at a home desk in front of a large rounded screen that shows lessons](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in Mid-Century atomic-age pulp-magazine and newspaper-page illustration, with bold primary colors, visible halftone dots, clean confident linework and retro-futurist shapes depicting panel 3 of 6. Make the characters and style consistent with the prior panels.
@@ -69,7 +69,7 @@ In Asimov's imagined future, each child has a teacher built into the house. It i
 
 ## Panel 4: The Book That Stays Still
 
-<!-- ![Two children look at an old printed paper book with wonder](./panel-04.png) -->
+![Two children look at an old printed paper book with wonder](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in Mid-Century atomic-age pulp-magazine and newspaper-page illustration, with bold primary colors, visible halftone dots, clean confident linework and retro-futurist shapes depicting panel 4 of 6. Make the characters and style consistent with the prior panels.
@@ -80,7 +80,7 @@ Two children in the story find a real printed book from long ago, and it astonis
 
 ## Panel 5: The Fun They Had
 
-<!-- ![Margie daydreams of an old classroom full of children and a human teacher](./panel-05.png) -->
+![Margie daydreams of an old classroom full of children and a human teacher](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in Mid-Century atomic-age pulp-magazine and newspaper-page illustration, with bold primary colors, visible halftone dots, clean confident linework and retro-futurist shapes depicting panel 5 of 6. Make the characters and style consistent with the prior panels.
@@ -91,7 +91,7 @@ The title of the story is a clue. The children of long ago, Margie imagines, wen
 
 ## Panel 6: Seventy Years Later - The Question Comes Home
 
-<!-- ![Today, students use an adaptive tutor on tablets and then talk together around a table](./panel-06.png) -->
+![Today, students use an adaptive tutor on tablets and then talk together around a table](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in Mid-Century atomic-age pulp-magazine and newspaper-page illustration, with bold primary colors, visible halftone dots, clean confident linework and retro-futurist shapes depicting panel 6 of 6. Make the characters and style consistent with the prior panels.
