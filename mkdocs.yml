@@ -65,6 +65,7 @@ nav:
   
   - Stories:
     - Introduction: stories/index.md
+    - Story Ideas: stories/story-ideas.md
     - From Moldy Books to PhD: stories/hadi/index.md
 
   - Workflows:
