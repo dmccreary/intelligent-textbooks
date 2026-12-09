@@ -8,8 +8,10 @@ These mini-graphic novel ideas follow the same arc as the
 [History of Intelligent Textbooks & Interactive Learning Timeline](../sims/intelligent-textbook-timeline/index.md).
 Each story is about a person, an idea, or an invention that moved learners from
 *receiving* facts toward *building* knowledge, or about a plausible future where
-that movement succeeds. Each idea has a suggested panel count, and any of them can
-be generated with the book-media-generator story route.
+that movement succeeds. Each idea has a suggested panel count. The eleven new ideas have
+now been written as full stories, each with a detailed image prompt for
+every panel, and are ready for an image generator. The six existing stories
+are linked rather than duplicated.
 
 ## Selection Criteria
 
@@ -25,23 +27,23 @@ Stories were selected for:
 
 | # | Story | Subject | Year | Track | Status |
 |--:|-------|---------|:----:|-------|--------|
-| 1 | The Child Who Built the Rules | Jean Piaget | 1936 | Theory of Learning | New idea |
-| 2 | Margie and the Mechanical Teacher | Isaac Asimov | 1951 | Science Fiction | New idea |
+| 1 | The Child Who Built the Rules | Jean Piaget | 1936 | Theory of Learning | Story written |
+| 2 | Margie and the Mechanical Teacher | Isaac Asimov | 1951 | Science Fiction | Story written |
 | 3 | The Story of Bloom's Taxonomy | Benjamin Bloom | 1956 | Theory of Learning | **Existing story** |
-| 4 | Three Initials and a Tag | Charles Goldfarb | 1969 | Learning Graphs (structure) | New idea |
+| 4 | Three Initials and a Tag | Charles Goldfarb | 1969 | Learning Graphs (structure) | Story written |
 | 5 | The Personal Dynamic Medium | Alan Kay | 1972 | Theory of Learning | **Existing story** |
 | 6 | The Unfinished Symphony | Lev Vygotsky | 1978 | Theory of Learning | **Existing story** |
 | 7 | Logo and the Turtle | Seymour Papert | 1980 | Theory of Learning | **Existing story** |
-| 8 | Mapping What You Know | Doignon and Falmagne | 1985 | Learning Graphs | New idea |
-| 9 | A Stack of Cards | Bill Atkinson (HyperCard) | 1987 | Theory of Learning | New idea |
-| 10 | Chasing the Primer | Neal Stephenson and Dan McCreary | 1995-today | Science Fiction | New idea (**ongoing story**) |
-| 11 | The Encyclopedia Anyone Could Edit | Jimmy Wales and Larry Sanger | 2001 | Learning Graphs | New idea |
-| 12 | The Five Rs | David Wiley | 2014 | Theory of Learning | New idea |
+| 8 | Mapping What You Know | Doignon and Falmagne | 1985 | Learning Graphs | Story written |
+| 9 | A Stack of Cards | Bill Atkinson (HyperCard) | 1987 | Theory of Learning | Story written |
+| 10 | Chasing the Primer | Neal Stephenson and Dan McCreary | 1995-today | Science Fiction | Story written (**ongoing**) |
+| 11 | The Encyclopedia Anyone Could Edit | Jimmy Wales and Larry Sanger | 2001 | Learning Graphs | Story written |
+| 12 | The Five Rs | David Wiley | 2014 | Theory of Learning | Story written |
 | 13 | Dawn of the Conversation Revolution | ChatGPT | 2022 | Generative AI | **Existing story** |
-| 14 | The Hundredth Book | The intelligent textbook movement | 2023-2026 | Generative AI | New idea |
+| 14 | The Hundredth Book | The intelligent textbook movement | 2023-2026 | Generative AI | Story written |
 | 15 | From Moldy Books to a PhD | Hadi | 1990s-today | The movement's mission | **Existing story** |
-| 16 | The Concept Nobody Checked | Fictional (Minnesota, 2038) | Future | Learning Graphs | New idea |
-| 17 | The Primer on the Kitchen Table | Fictional (2045) | Future | Science Fiction | New idea |
+| 16 | The Concept Nobody Checked | Fictional (Minnesota, 2038) | Future | Learning Graphs | Story written |
+| 17 | The Primer on the Kitchen Table | Fictional (2045) | Future | Science Fiction | Story written |
 
 !!! note "About the existing stories"
     Clicking a link on an **existing story** card below will take you to the textbook where the
@@ -72,6 +74,8 @@ where a student drags a slider in a MicroSim and watches a model change.
 
 *Why this inspires:* Readers learn that being wrong is the raw material of learning.
 
+**Story:** [Read the full story](jean-piaget/index.md) (written, with image prompts; images to be generated)
+
 ---
 
 ### 2. Margie and the Mechanical Teacher
@@ -91,6 +95,8 @@ student works with an adaptive tutor. Dramatize how the story came to be written
 retelling its text.
 
 *Why this inspires:* Readers see that a seventy-year-old story already asked the question we are answering now.
+
+**Story:** [Read the full story](isaac-asimov/index.md) (written, with image prompts; images to be generated)
 
 ---
 
@@ -126,6 +132,8 @@ standard, inspires the tags of HTML, and is simplified by a W3C working group in
 1998, so that a textbook can be written once and read by any machine.
 
 *Why this inspires:* Readers discover that a quiet decision about labeling content is why open textbooks can be reused, remixed, and read by AI.
+
+**Story:** [Read the full story](charles-goldfarb/index.md) (written, with image prompts; images to be generated)
 
 ---
 
@@ -185,6 +193,8 @@ which is the first adaptive learning system built on that map.
 
 *Why this inspires:* Readers see that "what should I learn next?" is a question with a mathematical answer.
 
+**Story:** [Read the full story](knowledge-spaces/index.md) (written, with image prompts; images to be generated)
+
 ---
 
 ### 9. A Stack of Cards: Bill Atkinson and HyperCard
@@ -205,6 +215,8 @@ the dream that anyone can author interactive learning material does not. The las
 shows a teacher today asking an AI to build a MicroSim in one afternoon.
 
 *Why this inspires:* Readers see that the idea behind AI-authored textbooks was already being lived in classrooms in 1987.
+
+**Story:** [Read the full story](hypercard/index.md) (written, with image prompts; images to be generated)
 
 ---
 
@@ -266,6 +278,8 @@ step is.
 [Lost in [Knowledge] Space](https://dmccreary.medium.com/lost-in-knowledge-space-14be123ea083),
 [Five Levels of Intelligent Textbooks](https://dmccreary.medium.com/five-levels-of-intelligent-textbooks-b81a4c1525a0).
 
+**Story:** [Read the full story](chasing-the-primer/index.md) (written, with image prompts; images to be generated)
+
 ---
 
 ### 11. The Encyclopedia Anyone Could Edit
@@ -286,6 +300,8 @@ tides to the Moon to orbital mechanics, the kind of path a learning graph makes 
 
 *Why this inspires:* Readers learn that open collaboration can build something no single publisher could.
 
+**Story:** [Read the full story](wikipedia/index.md) (written, with image prompts; images to be generated)
+
 ---
 
 ### 12. The Five Rs
@@ -305,6 +321,8 @@ retains it, revises a diagram, remixes it with a local example, and redistribute
 three other schools.
 
 *Why this inspires:* Readers see that a few precise rights can change who gets to improve a book.
+
+**Story:** [Read the full story](david-wiley/index.md) (written, with image prompts; images to be generated)
 
 ---
 
@@ -340,6 +358,8 @@ teacher or student somewhere. Use a composite character rather than a real perso
 focus stays on the movement.
 
 *Why this inspires:* Readers see that a hundred open textbooks started with one person's first small experiment.
+
+**Story:** [Read the full story](hundredth-book/index.md) (written, with image prompts; images to be generated)
 
 ---
 
@@ -377,6 +397,8 @@ that anyone can notice and repair a mistake.
 
 *Why this inspires:* Readers learn that questioning an AI is a skill, and that a student can be the person who improves a textbook for everyone.
 
+**Story:** [Read the full story](concept-nobody-checked/index.md) (written, with image prompts; images to be generated)
+
 ---
 
 ### 17. The Primer on the Kitchen Table
@@ -397,6 +419,8 @@ Use original characters, not those of the novel. Contrast the book with the pape
 book on her grandmother's shelf, and ask what it means to be taught by a book that learns.
 
 *Why this inspires:* Readers see that the end goal of a smart textbook is a student who can write the next one.
+
+**Story:** [Read the full story](primer-on-the-kitchen-table/index.md) (written, with image prompts; images to be generated)
 
 ---
 
