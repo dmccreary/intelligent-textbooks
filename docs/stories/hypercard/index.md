@@ -10,7 +10,7 @@ social:
 
 # A Stack of Cards: Bill Atkinson and HyperCard
 
-<!-- ![A teacher and children build an interactive stack on a small black-and-white computer while cards fan out around them](./cover.png) -->
+![A teacher and children build an interactive stack on a small black-and-white computer while cards fan out around them](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -34,7 +34,7 @@ In the mid-1980s, to make a computer program that talked to a child, you needed 
 
 ## Panel 1: Cupertino, 1985 - An Engineer Looks for Something Bigger
 
-<!-- ![Bill Atkinson sits at a desk covered in sketches, imagining software that anyone can build](./panel-01.png) -->
+![Bill Atkinson sits at a desk covered in sketches, imagining software that anyone can build](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -47,7 +47,7 @@ Bill Atkinson had already helped give the Macintosh its drawing tools and its fr
 
 ## Panel 2: Cards, Buttons and Stacks
 
-<!-- ![A sketch of a stack of cards with buttons and arrows linking cards, and the first working prototype on screen](./panel-02.png) -->
+![A sketch of a stack of cards with buttons and arrows linking cards, and the first working prototype on screen](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1980s personal-computer-era illustration with warm photographic-style scenes overlaid with soft pixel-art screen details, cream and gray plastics, black-and-white computer screens and gentle film grain depicting panel 2 of 9. Make the characters and style consistent with the prior panels.
@@ -58,7 +58,7 @@ The idea was beautifully simple. A stack was a deck of cards, and each card coul
 
 ## Panel 3: Words Anyone Can Read - HyperTalk
 
-<!-- ![An engineer shows a short English-like script that makes a button take the reader to the next card](./panel-03.png) -->
+![An engineer shows a short English-like script that makes a button take the reader to the next card](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1980s personal-computer-era illustration with warm photographic-style scenes overlaid with soft pixel-art screen details, cream and gray plastics, black-and-white computer screens and gentle film grain depicting panel 3 of 9. Make the characters and style consistent with the prior panels.
@@ -69,7 +69,7 @@ To make the buttons do things, the team wrote a scripting language called HyperT
 
 ## Panel 4: The Price: Give It Away
 
-<!-- ![Atkinson makes his case to a room of executives, with a single slide reading Free with every machine](./panel-04.png) -->
+![Atkinson makes his case to a room of executives, with a single slide reading Free with every machine](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1980s personal-computer-era illustration with warm photographic-style scenes overlaid with soft pixel-art screen details, cream and gray plastics, black-and-white computer screens and gentle film grain depicting panel 4 of 9. Make the characters and style consistent with the prior panels.
@@ -80,7 +80,7 @@ Atkinson wanted HyperCard in as many hands as possible, so he made a bold reques
 
 ## Panel 5: August 11, 1987 - Boston
 
-<!-- ![A crowd at a trade show gathers around a demo of the software with colorful cards on a big screen](./panel-05.png) -->
+![A crowd at a trade show gathers around a demo of the software with colorful cards on a big screen](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1980s personal-computer-era illustration with warm photographic-style scenes overlaid with soft pixel-art screen details, cream and gray plastics, black-and-white computer screens and gentle film grain depicting panel 5 of 9. Make the characters and style consistent with the prior panels.
@@ -91,7 +91,7 @@ On August 11, 1987, HyperCard was shown to the public in Boston. Visitors watche
 
 ## Panel 6: The Teacher Who Became an Author
 
-<!-- ![A teacher and two children build a class stack about the solar system on a classroom computer](./panel-06.png) -->
+![A teacher and two children build a class stack about the solar system on a classroom computer](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1980s personal-computer-era illustration with warm photographic-style scenes overlaid with soft pixel-art screen details, cream and gray plastics, black-and-white computer screens and gentle film grain depicting panel 6 of 9. Make the characters and style consistent with the prior panels.
@@ -102,7 +102,7 @@ In classrooms, something remarkable happened. Teachers who had never programmed 
 
 ## Panel 7: Stacks on Floppy Disks - A Community
 
-<!-- ![Teachers swap boxes of floppy disks and stacks at a user group meeting](./panel-07.png) -->
+![Teachers swap boxes of floppy disks and stacks at a user group meeting](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1980s personal-computer-era illustration with warm photographic-style scenes overlaid with soft pixel-art screen details, cream and gray plastics, black-and-white computer screens and gentle film grain depicting panel 7 of 9. Make the characters and style consistent with the prior panels.
@@ -113,7 +113,7 @@ People shared what they built. Stacks traveled on floppy disks passed between te
 
 ## Panel 8: The Web Arrives
 
-<!-- ![A split scene: a classroom with a stack on one machine and a new web browser on another, the cards fading into links](./panel-08.png) -->
+![A split scene: a classroom with a stack on one machine and a new web browser on another, the cards fading into links](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1980s personal-computer-era illustration with warm photographic-style scenes overlaid with soft pixel-art screen details, cream and gray plastics, black-and-white computer screens and gentle film grain depicting panel 8 of 9. Make the characters and style consistent with the prior panels.
@@ -124,7 +124,7 @@ In the early 1990s a new thing arrived that linked pages across every kind of co
 
 ## Panel 9: Today - The Cards Come Back
 
-<!-- ![A teacher asks an AI assistant to build an interactive simulation, and it appears on screen as a stack of cards](./panel-09.png) -->
+![A teacher asks an AI assistant to build an interactive simulation, and it appears on screen as a stack of cards](./panel-09.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
 Please generate a 16:9 image in 1980s personal-computer-era illustration with warm photographic-style scenes overlaid with soft pixel-art screen details, cream and gray plastics, black-and-white computer screens and gentle film grain depicting panel 9 of 9. Make the characters and style consistent with the prior panels.

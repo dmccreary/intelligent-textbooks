@@ -10,7 +10,7 @@ social:
 
 # Mapping What You Know: Doignon, Falmagne and the Knowledge Space
 
-<!-- ![A student stands before a glowing network map of knowledge states, with one node lit and the next steps glowing](./cover.png) -->
+![A student stands before a glowing network map of knowledge states, with one node lit and the next steps glowing](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -34,7 +34,7 @@ Two students both score 70 percent on an algebra test. One has mastered the firs
 
 ## Panel 1: 1980s - A Score That Hides the Story
 
-<!-- ![A mathematician compares two test papers with the same score but very different patterns of correct answers](./panel-01.png) -->
+![A mathematician compares two test papers with the same score but very different patterns of correct answers](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -47,7 +47,7 @@ Jean-Claude Falmagne, a mathematical psychologist, kept noticing a quiet problem
 
 ## Panel 2: The Set of Things You Can Do
 
-<!-- ![A whiteboard of problems with arrows showing prerequisites, with impossible combinations crossed out](./panel-02.png) -->
+![A whiteboard of problems with arrows showing prerequisites, with impossible combinations crossed out](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary clean editorial illustration with crisp diagrammatic overlays and period-accurate details, warm paper tones and a few bright accent colors depicting panel 2 of 9. Make the characters and style consistent with the prior panels.
@@ -58,7 +58,7 @@ The two mathematicians began with a simple observation. What a student knows is 
 
 ## Panel 3: 1985 - A Map of All the Ways to Know
 
-<!-- ![Two mathematicians draw a lattice diagram of knowledge states and mail their paper across the ocean](./panel-03.png) -->
+![Two mathematicians draw a lattice diagram of knowledge states and mail their paper across the ocean](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary clean editorial illustration with crisp diagrammatic overlays and period-accurate details, warm paper tones and a few bright accent colors depicting panel 3 of 9. Make the characters and style consistent with the prior panels.
@@ -69,7 +69,7 @@ Working together, Doignon and Falmagne described the full set of possible states
 
 ## Panel 4: The Fringes - Where You Are and What Comes Next
 
-<!-- ![A glowing knowledge map with one gold node and teal nodes marking the topics ready to learn next](./panel-04.png) -->
+![A glowing knowledge map with one gold node and teal nodes marking the topics ready to learn next](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary clean editorial illustration with crisp diagrammatic overlays and period-accurate details, warm paper tones and a few bright accent colors depicting panel 4 of 9. Make the characters and style consistent with the prior panels.
@@ -80,7 +80,7 @@ The theory gave names to the two most useful parts of the map. The inner fringe 
 
 ## Panel 5: Irvine, the 1990s - Building the System
 
-<!-- ![A team of graduate students and programmers builds an early web-based adaptive learning system in a computer lab](./panel-05.png) -->
+![A team of graduate students and programmers builds an early web-based adaptive learning system in a computer lab](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary clean editorial illustration with crisp diagrammatic overlays and period-accurate details, warm paper tones and a few bright accent colors depicting panel 5 of 9. Make the characters and style consistent with the prior panels.
@@ -91,7 +91,7 @@ Falmagne and a team of students at the University of California, Irvine began tu
 
 ## Panel 6: The Pie Chart - A Student Sees Her Own Map
 
-<!-- ![A student in a computer lab studies a colorful pie chart of what she knows and what she is ready to learn](./panel-06.png) -->
+![A student in a computer lab studies a colorful pie chart of what she knows and what she is ready to learn](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary clean editorial illustration with crisp diagrammatic overlays and period-accurate details, warm paper tones and a few bright accent colors depicting panel 6 of 9. Make the characters and style consistent with the prior panels.
@@ -102,7 +102,7 @@ A student using the system saw a round chart: each slice a topic, each filled pa
 
 ## Panel 7: The Skeptics - Who Draws the Map?
 
-<!-- ![A group of experts argue about building a map by hand with piles of index cards](./panel-07.png) -->
+![A group of experts argue about building a map by hand with piles of index cards](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary clean editorial illustration with crisp diagrammatic overlays and period-accurate details, warm paper tones and a few bright accent colors depicting panel 7 of 9. Make the characters and style consistent with the prior panels.
@@ -113,7 +113,7 @@ Not everyone was convinced. Building the map took experts years of careful work,
 
 ## Panel 8: From Knowledge Spaces to Learning Graphs
 
-<!-- ![A large screen shows a learning graph of several hundred concepts with arrows for prerequisites, built with AI help](./panel-08.png) -->
+![A large screen shows a learning graph of several hundred concepts with arrows for prerequisites, built with AI help](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary clean editorial illustration with crisp diagrammatic overlays and period-accurate details, warm paper tones and a few bright accent colors depicting panel 8 of 9. Make the characters and style consistent with the prior panels.
@@ -124,7 +124,7 @@ Today the same idea lives in the learning graph of an intelligent textbook: a fe
 
 ## Panel 9: Your Place on the Map
 
-<!-- ![A student and teacher look at a personal glowing map and choose the next step together](./panel-09.png) -->
+![A student and teacher look at a personal glowing map and choose the next step together](./panel-09.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary clean editorial illustration with crisp diagrammatic overlays and period-accurate details, warm paper tones and a few bright accent colors depicting panel 9 of 9. Make the characters and style consistent with the prior panels.

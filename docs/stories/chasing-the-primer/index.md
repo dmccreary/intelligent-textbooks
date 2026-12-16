@@ -10,7 +10,7 @@ social:
 
 # Chasing the Primer: An Unfinished Quest
 
-<!-- ![Dan today and, as a faint double exposure, Dan in 1995 look at the same enormous glowing web of concepts that ends in an unfinished dashed outline of a book](./cover.png) -->
+![Dan today and, as a faint double exposure, Dan in 1995 look at the same enormous glowing web of concepts that ends in an unfinished dashed outline of a book](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -40,7 +40,7 @@ In 1995 a novel imagined a book that would learn who its reader was and teach he
 
 ## Panel 1: 1995 - The Last Page
 
-<!-- ![Dan in 1995 sits in an armchair, closes a paperback novel and stares into the dark, struck by an idea](./panel-01.png) -->
+![Dan in 1995 sits in an armchair, closes a paperback novel and stares into the dark, struck by an idea](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -64,7 +64,7 @@ The question was easy to ask and enormous to answer: how would I build such a de
 
 ## Panel 3: The Toolbox: Lisp, Signals and a Black Cube
 
-<!-- ![A three-part scene: a student at a terminal full of parentheses, an engineer at a signal-processing lab bench and a team around a black cube-shaped workstation](./panel-03.png) -->
+![A three-part scene: a student at a terminal full of parentheses, an engineer at a signal-processing lab bench and a team around a black cube-shaped workstation](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 3 of 14. Make the characters and style consistent with the prior panels.
@@ -75,7 +75,7 @@ Before and alongside the question came the tools. Graduate school at the Univers
 
 ## Panel 4: Tables Were Not the Answer
 
-<!-- ![Dan studies printouts of database tables and spreadsheets marked with red crosses beside the words rigid schema, poor relationships, hard to evolve and not adaptive](./panel-04.png) -->
+![Dan studies printouts of database tables and spreadsheets marked with red crosses beside the words rigid schema, poor relationships, hard to evolve and not adaptive](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 4 of 14. Make the characters and style consistent with the prior panels.
@@ -86,7 +86,7 @@ Dan realized very soon that the quest needed a knowledge representation that wou
 
 ## Panel 5: Green, Orange and Red
 
-<!-- ![Dan colors a graph of concepts green for known, orange for ready to learn and red for the goal, inspired by the zone of proximal development](./panel-05.png) -->
+![Dan colors a graph of concepts green for known, orange for ready to learn and red for the goal, inspired by the zone of proximal development](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 5 of 14. Make the characters and style consistent with the prior panels.
@@ -97,7 +97,7 @@ Dan studied how people actually learn: Bloom's taxonomy, Piaget and then Vygotsk
 
 ## Panel 6: 2011 - NoSQL Now!
 
-<!-- ![Dan speaks at a lectern to a packed hall at the first NoSQL Now conference about the future of data beyond tables](./panel-06.png) -->
+![Dan speaks at a lectern to a packed hall at the first NoSQL Now conference about the future of data beyond tables](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 6 of 14. Make the characters and style consistent with the prior panels.
@@ -108,7 +108,7 @@ In 2011 Dan started the NoSQL Now! conferences, bringing together people from ar
 
 ## Panel 7: The Biggest Graph in Healthcare
 
-<!-- ![Dan stands before a wall-sized glowing graph of patients, providers, claims and clinical data in an office full of about 150 engineers](./panel-07.png) -->
+![Dan stands before a wall-sized glowing graph of patients, providers, claims and clinical data in an office full of about 150 engineers](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 7 of 14. Make the characters and style consistent with the prior panels.
@@ -119,7 +119,7 @@ Graph databases were the first tool that treated connections as real data. At Un
 
 ## Panel 8: October 2014 - Wires, Motors and a Dojo
 
-<!-- ![Dan solders wires back onto small DC motors at a kids' coding club while children and a volunteer organizer look on](./panel-08.png) -->
+![Dan solders wires back onto small DC motors at a kids' coding club while children and a volunteer organizer look on](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 8 of 14. Make the characters and style consistent with the prior panels.
@@ -132,7 +132,7 @@ Dan wanted to teach kids to write code on Arduino boards. Justin, who ran the Mi
 
 ## Panel 9: 2019 - Lost in Knowledge Space
 
-<!-- ![Dan stands at a whiteboard of concept nodes beside a screen showing a half-written article and a printed learning graph](./panel-09.png) -->
+![Dan stands at a whiteboard of concept nodes beside a screen showing a half-written article and a printed learning graph](./panel-09.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 9 of 14. Make the characters and style consistent with the prior panels.
@@ -143,7 +143,7 @@ Dan experimented with early language models like GPT-2, wrote blogs about them a
 
 ## Panel 10: A Yoga Mat and a Slider
 
-<!-- ![Valarie Lockhart has an idea during yoga while Dan builds the first AI-generated simulation with sliders](./panel-10.png) -->
+![Valarie Lockhart has an idea during yoga while Dan builds the first AI-generated simulation with sliders](./panel-10.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 10 of 14. Make the characters and style consistent with the prior panels.
@@ -154,7 +154,7 @@ Valarie Lockhart, a collaborator on teaching prompt engineering to teachers, rea
 
 ## Panel 11: November 2024 - Five Levels and a Line in the Sand
 
-<!-- ![Dan draws a red line between level two and level three on a five-step staircase diagram beside a padlock labeled student data](./panel-11.png) -->
+![Dan draws a red line between level two and level three on a five-step staircase diagram beside a padlock labeled student data](./panel-11.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 11 of 14. Make the characters and style consistent with the prior panels.
@@ -165,7 +165,7 @@ Dan realized that putting information about an individual student inside a web p
 
 ## Panel 12: 2025 - 3,000 Hours Becomes 10
 
-<!-- ![A row of shrinking stacks of manuscript pages labeled 3,000 hours, 1,000 hours, 2 weeks and 10 hours, ending with Dan at a laptop with a mug](./panel-12.png) -->
+![A row of shrinking stacks of manuscript pages labeled 3,000 hours, 1,000 hours, 2 weeks and 10 hours, ending with Dan at a laptop with a mug](./panel-12.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 12 of 14. Make the characters and style consistent with the prior panels.
@@ -176,7 +176,7 @@ Writing Making Sense of NoSQL took about 3,000 hours, roughly 1.6 full-time year
 
 ## Panel 13: June 2026 - One Hundred
 
-<!-- ![Dan presents a map of one hundred glowing books to a small room of people while an inset shows a girl in a remote village school using a MicroSim on a tablet](./panel-13.png) -->
+![Dan presents a map of one hundred glowing books to a small room of people while an inset shows a girl in a remote village school using a MicroSim on a tablet](./panel-13.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 13. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 13 of 14. Make the characters and style consistent with the prior panels.
@@ -187,7 +187,7 @@ In the first days of June 2026 there were one hundred open intelligent textbooks
 
 ## Panel 14: The Next Panel Is Yours
 
-<!-- ![An unfinished pencil sketch of an empty comic frame with a blank speech bubble, a paperback and a pencil resting beside it](./panel-14.png) -->
+![An unfinished pencil sketch of an empty comic frame with a blank speech bubble, a paperback and a pencil resting beside it](./panel-14.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 14. Do not include the panel number in the image.)
 Please generate a 16:9 image in bold ink-outlined comic-book illustration with halftone-dot shading, warm saturated colors and a slightly textured paper finish, matching the supplied reference rendering, with warm film-grain tones in the 1990s panels and cooler, sharper tones in the later panels depicting panel 14 of 14. Make the characters and style consistent with the prior panels.

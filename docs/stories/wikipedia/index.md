@@ -10,7 +10,7 @@ social:
 
 # The Encyclopedia Anyone Could Edit: Wikipedia and the Web of Concepts
 
-<!-- ![Two founders look at a glowing screen as a web of linked articles blooms from a single page](./cover.png) -->
+![Two founders look at a glowing screen as a web of linked articles blooms from a single page](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -34,7 +34,7 @@ In 2000, two founders set out to build a free encyclopedia for everyone, written
 
 ## Panel 1: 2000 - The Careful Encyclopedia
 
-<!-- ![Two founders review a slow chart of the multi-step expert review process on a whiteboard](./panel-01.png) -->
+![Two founders review a slow chart of the multi-step expert review process on a whiteboard](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -47,7 +47,7 @@ Jimmy Wales and Larry Sanger began Nupedia in 2000 with a high standard: every a
 
 ## Panel 2: January 2001 - What If Anyone Could Edit?
 
-<!-- ![Sanger describes a wiki to Wales over a dinner table, with a sketch on a napkin](./panel-02.png) -->
+![Sanger describes a wiki to Wales over a dinner table, with a sketch on a napkin](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary photorealistic-leaning graphic-novel illustration with early-2000s period details, cool blue-gray office tones, glowing monitors and soft film grain depicting panel 2 of 8. Make the characters and style consistent with the prior panels.
@@ -58,7 +58,7 @@ Sanger had heard about a new kind of website called a wiki, an idea Ward Cunning
 
 ## Panel 3: January 15, 2001 - The First Edit
 
-<!-- ![The first article appears on a plain wiki page while the founders watch the screen](./panel-03.png) -->
+![The first article appears on a plain wiki page while the founders watch the screen](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary photorealistic-leaning graphic-novel illustration with early-2000s period details, cool blue-gray office tones, glowing monitors and soft film grain depicting panel 3 of 8. Make the characters and style consistent with the prior panels.
@@ -69,7 +69,7 @@ The first edit is dated January 15, 2001. The page was plain and the writing sho
 
 ## Panel 4: Strangers Start to Build
 
-<!-- ![A montage of volunteers at home computers around the world writing and linking articles](./panel-04.png) -->
+![A montage of volunteers at home computers around the world writing and linking articles](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary photorealistic-leaning graphic-novel illustration with early-2000s period details, cool blue-gray office tones, glowing monitors and soft film grain depicting panel 4 of 8. Make the characters and style consistent with the prior panels.
@@ -80,7 +80,7 @@ Within weeks, strangers began to arrive: a retired teacher, a student, a scienti
 
 ## Panel 5: The Critics - and the Rules That Answered Them
 
-<!-- ![A teacher frowns at a printout, and editors on screen revert vandalism and add citations](./panel-05.png) -->
+![A teacher frowns at a printout, and editors on screen revert vandalism and add citations](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary photorealistic-leaning graphic-novel illustration with early-2000s period details, cool blue-gray office tones, glowing monitors and soft film grain depicting panel 5 of 8. Make the characters and style consistent with the prior panels.
@@ -91,7 +91,7 @@ Many people were alarmed. If anyone could edit, couldn't anyone write nonsense? 
 
 ## Panel 6: Following the Links - A Graph of Ideas
 
-<!-- ![A student follows links from tides to the Moon to orbital mechanics, with a glowing graph blooming around her](./panel-06.png) -->
+![A student follows links from tides to the Moon to orbital mechanics, with a glowing graph blooming around her](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary photorealistic-leaning graphic-novel illustration with early-2000s period details, cool blue-gray office tones, glowing monitors and soft film grain depicting panel 6 of 8. Make the characters and style consistent with the prior panels.
@@ -102,7 +102,7 @@ For readers, the real magic was the links. A student curious about why tides com
 
 ## Panel 7: Check the Sources - A Habit of Mind
 
-<!-- ![Students verify a claim by following the footnotes of an article to a primary source](./panel-07.png) -->
+![Students verify a claim by following the footnotes of an article to a primary source](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary photorealistic-leaning graphic-novel illustration with early-2000s period details, cool blue-gray office tones, glowing monitors and soft film grain depicting panel 7 of 8. Make the characters and style consistent with the prior panels.
@@ -113,7 +113,7 @@ Something unexpected happened in classrooms. Because articles listed their sourc
 
 ## Panel 8: Today - The Reference Layer
 
-<!-- ![An open textbook page links to a free encyclopedia article and a learning graph, with students reading together](./panel-08.png) -->
+![An open textbook page links to a free encyclopedia article and a learning graph, with students reading together](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in contemporary photorealistic-leaning graphic-novel illustration with early-2000s period details, cool blue-gray office tones, glowing monitors and soft film grain depicting panel 8 of 8. Make the characters and style consistent with the prior panels.

@@ -10,7 +10,7 @@ social:
 
 # The Child Who Built the Rules: Jean Piaget and the Discovery That Learners Construct Knowledge
 
-<!-- ![Jean Piaget kneeling beside children playing marbles, with a glowing web of rules drawn in chalk on the ground](./cover.png) -->
+![Jean Piaget kneeling beside children playing marbles, with a glowing web of rules drawn in chalk on the ground](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -34,7 +34,7 @@ For centuries, teachers treated a child's wrong answer as a mistake to be erased
 
 ## Panel 1: Neuchâtel, 1907 - The Boy and the Albino Sparrow
 
-<!-- ![A boy of ten with a notebook studies an albino sparrow in a small natural history museum](./panel-01.png) -->
+![A boy of ten with a notebook studies an albino sparrow in a small natural history museum](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -47,7 +47,7 @@ Jean Piaget grew up in Neuchâtel, Switzerland, a boy so curious about nature th
 
 ## Panel 2: Paris, 1919 - The Pattern in the Wrong Answers
 
-<!-- ![Piaget sits across a small table from a child, listening carefully to an answer](./panel-02.png) -->
+![Piaget sits across a small table from a child, listening carefully to an answer](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in Early Modern (1920s-1930s) Art Deco and Swiss modernist book illustration, with hand-inked linework, flat gouache color and clean geometric forms depicting panel 2 of 8. Make the characters and style consistent with the prior panels.
@@ -58,7 +58,7 @@ In 1919 Piaget went to Paris and was asked to help standardize reasoning tests f
 
 ## Panel 3: Geneva, 1920s - The Children Who Built the Rules
 
-<!-- ![Piaget kneels in a courtyard watching children invent the rules of a marbles game](./panel-03.png) -->
+![Piaget kneels in a courtyard watching children invent the rules of a marbles game](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in Early Modern (1920s-1930s) Art Deco and Swiss modernist book illustration, with hand-inked linework, flat gouache color and clean geometric forms depicting panel 3 of 8. Make the characters and style consistent with the prior panels.
@@ -69,7 +69,7 @@ At the Jean-Jacques Rousseau Institute in Geneva, Piaget took his questions out 
 
 ## Panel 4: The Nursery Notebooks - Where Did the Toy Go?
 
-<!-- ![Piaget and his wife watch an infant reach for a toy hidden under a cloth](./panel-04.png) -->
+![Piaget and his wife watch an infant reach for a toy hidden under a cloth](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in Early Modern (1920s-1930s) Art Deco and Swiss modernist book illustration, with hand-inked linework, flat gouache color and clean geometric forms depicting panel 4 of 8. Make the characters and style consistent with the prior panels.
@@ -80,7 +80,7 @@ Piaget and his wife watched their own three babies grow and kept careful noteboo
 
 ## Panel 5: 1936 - The Origins of Intelligence
 
-<!-- ![Piaget at a desk covered with notebooks and children's drawings, writing the book that changed teaching](./panel-05.png) -->
+![Piaget at a desk covered with notebooks and children's drawings, writing the book that changed teaching](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in Early Modern (1920s-1930s) Art Deco and Swiss modernist book illustration, with hand-inked linework, flat gouache color and clean geometric forms depicting panel 5 of 8. Make the characters and style consistent with the prior panels.
@@ -91,7 +91,7 @@ In 1936 Piaget published a book on the origins of intelligence in children. Its 
 
 ## Panel 6: The Idea Meets the Classroom - and the Critics
 
-<!-- ![A split scene: a lecture hall with students listening passively, and a classroom where children build and test models](./panel-06.png) -->
+![A split scene: a lecture hall with students listening passively, and a classroom where children build and test models](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in Early Modern (1920s-1930s) Art Deco and Swiss modernist book illustration, with hand-inked linework, flat gouache color and clean geometric forms depicting panel 6 of 8. Make the characters and style consistent with the prior panels.
@@ -102,7 +102,7 @@ Teachers who read Piaget began to change their classrooms. Instead of reciting f
 
 ## Panel 7: Geneva to Cambridge - A Student Takes the Idea Further
 
-<!-- ![Piaget and the young Seymour Papert talk at a cluttered table in Geneva as a glowing turtle drawing emerges between them](./panel-07.png) -->
+![Piaget and the young Seymour Papert talk at a cluttered table in Geneva as a glowing turtle drawing emerges between them](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in Early Modern (1920s-1930s) Art Deco and Swiss modernist book illustration, with hand-inked linework, flat gouache color and clean geometric forms depicting panel 7 of 8. Make the characters and style consistent with the prior panels.
@@ -113,7 +113,7 @@ In the late 1950s a young mathematician named Seymour Papert came to Geneva to w
 
 ## Panel 8: Today - The Slider and the Model
 
-<!-- ![A teenage student drags a slider in an interactive simulation on a tablet, watching a model change](./panel-08.png) -->
+![A teenage student drags a slider in an interactive simulation on a tablet, watching a model change](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in Early Modern (1920s-1930s) Art Deco and Swiss modernist book illustration, with hand-inked linework, flat gouache color and clean geometric forms depicting panel 8 of 8. Make the characters and style consistent with the prior panels.

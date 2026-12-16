@@ -10,7 +10,7 @@ social:
 
 # The Primer on the Kitchen Table
 
-<!-- ![A little girl and her grandmother at a kitchen table as a glowing illustrated book opens, with garden-like concept flowers rising from its pages](./cover.png) -->
+![A little girl and her grandmother at a kitchen table as a glowing illustrated book opens, with garden-like concept flowers rising from its pages](./cover.png)
 <details>
 <summary>Cover Image Prompt</summary>
 (This is the Cover Image. Do not include this label in the image.)
@@ -36,7 +36,7 @@ Most books are the same for every reader. This one, a gift on a kitchen table in
 
 ## Panel 1: Age Six - The Book Arrives
 
-<!-- ![A girl and her grandmother open a soft-covered book on a kitchen table and watch ink flow into her name](./panel-01.png) -->
+![A girl and her grandmother open a soft-covered book on a kitchen table and watch ink flow into her name](./panel-01.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
 I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
@@ -49,7 +49,7 @@ On Nadia's sixth birthday, a package arrives. Inside is a thick, soft-covered bo
 
 ## Panel 2: Age Six - A Bowl of Moon
 
-<!-- ![Nadia tilts a bowl of water while the book's pages show a tiny moon pulling the tide](./panel-02.png) -->
+![Nadia tilts a bowl of water while the book's pages show a tiny moon pulling the tide](./panel-02.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 2 of 12. Make the characters and style consistent with the prior panels.
@@ -60,7 +60,7 @@ Nadia's first question was about the sea. She had never seen the ocean, only the
 
 ## Panel 3: Age Seven - The Garden of What She Knows
 
-<!-- ![The book's pages show a garden of glowing flowers, each one a concept, with some blooming and some still buds](./panel-03.png) -->
+![The book's pages show a garden of glowing flowers, each one a concept, with some blooming and some still buds](./panel-03.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 3 of 12. Make the characters and style consistent with the prior panels.
@@ -71,7 +71,7 @@ By the time she was seven, the book had begun to draw a garden of what she knew.
 
 ## Panel 4: Age Eight - When Fractions Got Hard
 
-<!-- ![The book changes its explanation after Nadia struggles, turning fractions into ribbons and a story](./panel-04.png) -->
+![The book changes its explanation after Nadia struggles, turning fractions into ribbons and a story](./panel-04.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 4 of 12. Make the characters and style consistent with the prior panels.
@@ -82,7 +82,7 @@ Then came fractions, and Nadia got stuck. The book did not repeat itself louder.
 
 ## Panel 5: Age Nine - The Waterwheel
 
-<!-- ![Nadia builds a small waterwheel in the garden stream while the book listens and asks questions](./panel-05.png) -->
+![Nadia builds a small waterwheel in the garden stream while the book listens and asks questions](./panel-05.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 5 of 12. Make the characters and style consistent with the prior panels.
@@ -93,7 +93,7 @@ When she was nine, Nadia built something. With a tin can, popsicle sticks and a 
 
 ## Panel 6: Age Ten - Who Can See This?
 
-<!-- ![Rosa and Nadia read a plain-language page about who can see her learning data, and a ribbon lock closes](./panel-06.png) -->
+![Rosa and Nadia read a plain-language page about who can see her learning data, and a ribbon lock closes](./panel-06.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 6 of 12. Make the characters and style consistent with the prior panels.
@@ -104,7 +104,7 @@ One evening, Rosa asked the book a question she asked of everything: who can see
 
 ## Panel 7: Age Eleven - Two Books, Two Paths
 
-<!-- ![Nadia and a neighbor's child compare their books' different routes up the same hill of ideas](./panel-07.png) -->
+![Nadia and a neighbor's child compare their books' different routes up the same hill of ideas](./panel-07.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 7 of 12. Make the characters and style consistent with the prior panels.
@@ -115,7 +115,7 @@ When she was eleven, Nadia compared her book with her neighbor Tomás's. The rou
 
 ## Panel 8: Age Twelve - The Book Was Wrong
 
-<!-- ![Nadia notices a mistake in the book and points to it while the book's ink thanks her and marks the correction](./panel-08.png) -->
+![Nadia notices a mistake in the book and points to it while the book's ink thanks her and marks the correction](./panel-08.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 8 of 12. Make the characters and style consistent with the prior panels.
@@ -126,7 +126,7 @@ At twelve, Nadia found a mistake. A number in the book did not match the one in 
 
 ## Panel 9: Age Thirteen - The Telescope and Mr. Park
 
-<!-- ![Nadia and a retired science teacher grind a mirror for a homemade telescope in a workshop while the book rests nearby](./panel-09.png) -->
+![Nadia and a retired science teacher grind a mirror for a homemade telescope in a workshop while the book rests nearby](./panel-09.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 9 of 12. Make the characters and style consistent with the prior panels.
@@ -137,7 +137,7 @@ At thirteen, Nadia wanted a telescope. The book could have told her how; instead
 
 ## Panel 10: Age Fourteen - Beyond the Book
 
-<!-- ![Nadia writes to a scientist and visits an archive after realizing her book's pages do not hold her question](./panel-10.png) -->
+![Nadia writes to a scientist and visits an archive after realizing her book's pages do not hold her question](./panel-10.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 10 of 12. Make the characters and style consistent with the prior panels.
@@ -148,7 +148,7 @@ At fourteen, she asked a question the book could not answer. It did not pretend.
 
 ## Panel 11: Age Fifteen - The Missing Lesson
 
-<!-- ![Nadia finds a gap in the book's chapter on coastlines and writes the missing lesson with a simulation she builds](./panel-11.png) -->
+![Nadia finds a gap in the book's chapter on coastlines and writes the missing lesson with a simulation she builds](./panel-11.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 11 of 12. Make the characters and style consistent with the prior panels.
@@ -159,7 +159,7 @@ At fifteen, Nadia found a hole in her book. The chapter on coastlines said nothi
 
 ## Panel 12: Age Sixteen - Chapter by Nadia
 
-<!-- ![Nadia shares her chapter with every reader of the book, and her little cousin opens it for the first time](./panel-12.png) -->
+![Nadia shares her chapter with every reader of the book, and her little cousin opens it for the first time](./panel-12.png)
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)
 Please generate a 16:9 image in near-future storybook illustration in warm hand-drawn watercolor and ink, with soft paper texture, and with interface elements drawn as paper, ink and gentle shimmer rather than screens depicting panel 12 of 12. Make the characters and style consistent with the prior panels.
