@@ -1,5 +1,7 @@
 # Learning Graph
 
+[Open the Learning Graph Viewer Fullscreen](../sims/graph-viewer/main.html){ .md-button .md-button--primary }
+
 ![](../img/mascot/axiom-welcome.png){ width="200px", align="right"}
 
 This section contains the learning graph for this textbook. A learning graph is
