@@ -1,6 +1,6 @@
 # Sample Presentations
 
-## One Year of Intelligent Textbooks (20 min)
+## One Year of Intelligent Textbooks (25 min)
 
 [SLIDES: One Year of Intelligent Textbooks](slide-viewer.html?input=one-year-of-progress/slides.txt)
 

@@ -1,6 +1,6 @@
 ---
 title: One Year of Intelligent Textbooks
-description: A 20-minute talk on how AI agent skills improved the quality of 130+ intelligent textbooks in 2026, and what 2027 may bring for AI-native schools.
+description: A 25-minute talk on how AI agent skills improved the quality of 130+ intelligent textbooks in 2026, and what 2027 may bring for AI-native schools.
 image: slides/one-year-of-progress/thumbnail.png
 og:image: /slides/one-year-of-progress/thumbnail.png
 twitter:image: /slides/one-year-of-progress/thumbnail.png
