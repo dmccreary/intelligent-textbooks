@@ -1,5 +1,13 @@
 # Sample Presentations
 
+## One Year of Intelligent Textbooks (20 min)
+
+[SLIDES: One Year of Intelligent Textbooks](slide-viewer.html?input=one-year-of-progress/slides.txt)
+
+[TEXT: One Year of Intelligent Textbooks](./one-year-of-progress/)
+
+[Speaker Notes](./one-year-of-progress/speaker-notes.md)
+
 ## The Next Evolution of OER (LibreTexts OER + AI Panel, 30 min)
 
 [SLIDES: The Next Evolution of OER](slide-viewer.html?input=oer-and-ai/slides.txt)
