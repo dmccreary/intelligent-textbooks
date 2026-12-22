@@ -175,6 +175,33 @@ If task length keeps doubling at this rate, it grows this much by the end of 202
 - The first **Level 3 pilots** in schools whose policies permit them
 - Content that costs almost nothing, so **trust and review** become the scarce part
 
+## Predictions for 2027: AI That Sees and Listens
+
+New models will be much faster at **recognizing what is on the screen** and **responding to your voice**.
+
+- **Already here:** OpenAI launched **Skydive** for ChatGPT in December 2026. OpenAI says it reacts to the screen **17 times faster** than ChatGPT's earlier computer use
+- It watches the screen, listens to the microphone, and can start working **while you are still talking**
+- **Next:** a student says *"make the ball go faster"* and the simulation changes
+- The AI sees the result and asks, *"What do you think will happen next?"*
+- Students who cannot easily use a mouse or keyboard gain a new way to explore
+
+[OpenAI: Meet Skydive](https://openai.com/index/meet-skydive/)
+
+## Predictions for 2027: Personal Agents Create and Review
+
+A **personal agent** does multi-step work for you, and comes back when it is done or needs a decision.
+
+<div style="display: flex; gap: 2%; align-items: stretch; margin: 1em 0;">
+<div style="flex: 1; min-width: 0; border-top: 6px solid #4a90e2; background: rgba(128, 128, 128, 0.15); border-radius: 6px; padding: 0.7em 1em;"><strong>Agents that create</strong><div style="margin-top: 0.5em;">Draft the course description</div><div style="margin-top: 0.5em;">Watch for new research and suggest updates</div><div style="margin-top: 0.5em;">Build and repair MicroSims</div><div style="margin-top: 0.5em;">Adapt examples for a local class</div></div>
+<div style="flex: 1; min-width: 0; border-top: 6px solid #ffb74d; background: rgba(128, 128, 128, 0.15); border-radius: 6px; padding: 0.7em 1em;"><strong>Agents that review</strong><div style="margin-top: 0.5em;">Check facts and references</div><div style="margin-top: 0.5em;">Read each chapter as a new student would</div><div style="margin-top: 0.5em;">Test every MicroSim on a phone and a laptop</div><div style="margin-top: 0.5em;">Look for bias and hard-to-read text</div></div>
+<div style="flex: 1; min-width: 0; border-top: 6px solid #43a047; background: rgba(128, 128, 128, 0.15); border-radius: 6px; padding: 0.7em 1em;"><strong>People who decide</strong><div style="margin-top: 0.5em;">Set the goals</div><div style="margin-top: 0.5em;">Judge what is true and what matters</div><div style="margin-top: 0.5em;">Listen to real students</div><div style="margin-top: 0.5em;">Approve what gets published</div></div>
+</div>
+
+- Five major personal agent products arrived in **2026**
+- The agent that **reviews** should not be the agent that **wrote** it
+
+[My talk on personal agents and research](https://dmccreary.github.io/ai-for-ee-research/slides/overview-microsims/)
+
 ## AI-Native Schools: Mornings With AI, Afternoons With Each Other
 
 <iframe src="https://dmccreary.github.io/ai-native-schools/sims/factory-vs-ai-native-day/main.html" height="720px" width="100%" scrolling="no"></iframe>
@@ -223,4 +250,5 @@ LinkedIn: [https://www.linkedin.com/in/danmccreary/](https://www.linkedin.com/in
 - **[Five-Level Model of Intelligent Textbooks](https://github.com/dmccreary/intelligent-textbooks/blob/main/papers/five-levels/abstract.md)** — the classification framework
 - **[Learning Record Store](https://dmccreary.github.io/learning-record-store/)** — storing evidence of learning
 - **[AI-Native Schools](https://dmccreary.github.io/ai-native-schools/)** — redesigning the school day
+- **[AI for EE Research](https://dmccreary.github.io/ai-for-ee-research/)** — working with a team of personal agents
 - **[METR Time Horizons](https://metr.org/time-horizons/)** — measuring AI agent capability

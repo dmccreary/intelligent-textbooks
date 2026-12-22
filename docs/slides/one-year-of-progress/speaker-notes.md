@@ -89,27 +89,43 @@ Read the three lines slowly. They are the structure of the talk: the books, the 
 - These are my predictions, not measurements.
 - When content is almost free, the value moves to trust, review, and relationships.
 
-## 16. AI-Native Schools (15:20)
+## 16. Predictions for 2027: AI That Sees and Listens (15:00)
+
+- Say "OpenAI reports" with the 17 times figure. It is the company's own number, not an independent test. It measures how fast the model sees new information and clicks. Whole tasks finished about 5 times faster.
+- Skydive controls whatever is on the screen. It was not built for education, but a MicroSim is on the screen too.
+- The idea to land: today a student moves a slider. Soon a student can have a conversation with a simulation.
+- If someone asks about privacy: an AI that watches the screen and listens to a student needs the same policy decisions as Level 3.
+
+## 17. Predictions for 2027: Personal Agents Create and Review (15:50)
+
+- I have been thinking about this since my 2008 paper on advocate agents.
+- Read across the three columns. Agents draft, other agents check, and a person approves.
+- AI can write far more than any of us can read. Review agents help people spend their time on the pages that need judgment.
+- An agent tends to miss its own mistakes, so use a separate agent, and ideally a different model, for review.
+- An agent that reads like a student is not a student. It can find confusing pages, but only real students can show that they learned.
+- The five products are Grok Bot, Dots, Muse, Claude Cowork, and Gemini Spark.
+
+## 18. AI-Native Schools (16:50)
 
 - Switch between the two days in the simulation.
 - "Mornings with AI, afternoons with each other."
 
-## 17. Pro-Social Time Must Be Designed (16:30)
+## 19. Pro-Social Time Must Be Designed (17:40)
 
 - The 10 percent figure comes from one worked example in the book, a school of 280 students. It is an illustration, not a study.
 - This is my answer to "AI will replace teachers."
 - The evidence for mastery learning and tutoring is stronger than the evidence for a full two-hour school day.
 
-## 18. What Still Needs People (17:50)
+## 20. What Still Needs People (18:35)
 
 - Say the first point plainly. We have not yet shown that students learn more with these books.
 - The Learning Record Store is what will let us find out.
 
-## 19. Help Us With the Next Year (19:00)
+## 21. Help Us With the Next Year (19:20)
 
 - Ask for one thing: try one MicroSim, and tell us what happened.
 - End on the last line of the slide.
 
-## 20. References
+## 22. References
 
 Leave this on screen, or use it as the video description.
